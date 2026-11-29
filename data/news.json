@@ -1,13 +1,13 @@
 {
- "updated": "2026-11-28T23:44:37.291302+00:00",
+ "updated": "2026-11-29T07:39:33.209743+00:00",
  "items": [
   {
    "category": "ai_creative",
-   "title": "Project-Based Learning With Generative AI Linked to Greater Undergraduates’ Speaking Gains",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWk9tVHpXNFl4bENUWDRKNXRwS05JYzMxQjBYdXFRckV6WHRuVnpESnYzVWhXekgzSHpiMlBtT1lnMWh0bkp6aEtiZ0doUi10RlY1eElKaWh0a1RhckNKQ21OcGxESC05Z1U4bzRHa3ZVSlN6SjYzMlVseUF5aXBMSVpSUERQQ2E3VUV4eFd0Q2dOV09uNmZRSU5RVWN5SjgzOXloeTh2bVpTS29XRDZjSmtOODE?oc=5",
+   "title": "Generative AI Accelerates Circuit Design While Reinforcement Learning Leads Optimization Efficiency",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWlBwQm5MX1FBRGdWTTd3UGpDaXFXeWI3QzhmQU5VMHdFSVFLV25yVlZoY1ZDVzVnMWUyVXdSM0xHcDVTaFh4ckU4OUt6LVF4N1NmR2dOQnFfU2I1RUVxbVhYcFBDU2h1OTBCYmh5dDcweWlfMURlczliSzNZc2NCdVhjQ0E4Qk5YVjlWbnhJbXZRRTFEUDU5WmFYWHpkS21VT1ktWFlIWC1oeHpwUUM2U1V1MV9HVzJ5V2xhelo1OU1mUQ?oc=5",
    "source": "Bioengineer.org",
    "summary": "",
-   "published": "2026-11-28T20:37:30+00:00"
+   "published": "2026-11-29T04:58:41+00:00"
   },
   {
    "category": "web3",
@@ -64,14 +64,6 @@
    "source": "CoinDesk",
    "summary": "The purchase increased Tether's total holdings by nearly 10% to 41.45 million shares, while its Class A voting stake dropped to 17.9% due to share dilution.",
    "published": "2026-11-28T16:01:54+00:00"
-  },
-  {
-   "category": "web3",
-   "title": "Trump-Backed WLFI Falls 50% as World Liberty Dumps Ethereum at a $19M Loss",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45ZkY3emZYUDVQdVI3dEFUZzFNWm5HMXhTUE0tNmVQTFFvd2owM3kzRDd4RDByYTF1UWpIbXdOazRBcUtldUk1UTZwR2RhQ2VEVWI5eXhtdnJSc3RTSXotOHFyWjZCUl9NY1dsX0lHU3dQamM?oc=5",
-   "source": "BeInCrypto",
-   "summary": "",
-   "published": "2026-11-28T15:10:53+00:00"
   },
   {
    "category": "ai_creative",
@@ -179,6 +171,14 @@
   },
   {
    "category": "ai_workflow",
+   "title": "Who Enforces The Budget When AI Agents Spend?",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYzEwdms0d25tLWRMTlVQSGhnaEdDLVJBeS10czE2TFQ5eEpjczh2aV9VWXBxblpmbjhZMk84OEc1emNRMTZneXJabjVnZ2FBak9JQ0lMcUVWM0s1ZGF4SmpZVFNzMndKWDJJaUdGSzFibk5ZcXEwSHQ2eFVvUl8tQW91ajZiYkxyQkxVSWtGMkNXREp5UGd0SWFn?oc=5",
+   "source": "Forbes",
+   "summary": "",
+   "published": "2026-11-28T00:25:41+00:00"
+  },
+  {
+   "category": "ai_workflow",
    "title": "datasette-charts 0.4a0",
    "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
    "source": "Simon Willison",
@@ -216,6 +216,14 @@
    "source": "Decrypt",
    "summary": "A draft AI-assisted proof of the Riemann Hypothesis renewed worries about the math securing Bitcoin, but K33 says no cryptographic compromise has been demonstrated.",
    "published": "2026-11-27T20:46:02+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "AI agents that shop for you are changing how retail advertising works",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX0NUMGVaTXRrNUprU3dpcC1FWnBWMU1SenFCbzFROEU3ZENITUcxRFFmc05iQTZIN1B5M2xxUUhkcVl0UVRRaGFEb2FwU19iRWxyc3EzRTZEcnpkY1JPbnAyUkVxOTQwczdVajhhYkRCaENmczBwUDdlMzFTeDhWN25wRVRyTGI3RUJYaGk3QThKOS1CS25oOWRTV1NQYVZwSkcwVTItU0k5NE1lZ3c?oc=5",
+   "source": "Marketplace.org",
+   "summary": "",
+   "published": "2026-11-27T20:17:43+00:00"
   },
   {
    "category": "web3",
@@ -280,14 +288,6 @@
    "source": "Cointelegraph",
    "summary": "China has issued new regulations governing blockchain-based digital identities, setting rules for cross-platform verification and data privacy.",
    "published": "2026-11-27T17:37:23+00:00"
-  },
-  {
-   "category": "ai_creative",
-   "title": "Paris Paloma tackles Greek mythology, generative AI in her second album 'The Fatal Flaw'",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQmZjc3dWNkpHZDBac0c5dEp6dHVZWkdFdjNNUVBrc3NOWHMxSXhxWTFCT2lGY3N0VGEtSTd1dXlfN2JrUkZYTnpvQmpJR25wWFBXT2p5SmloeFdjR0l4YllxRHFWSEVxYzdLSlJLSGpvWFkyRkdFd2VWbnowSmhGSVU0d0FtdmRtQm5MNUFDdjdOM1hvVGUwYlZDVGtWU2pLYkNZU1ExTXRCNVdEdmN6OF9RMXdIN09ULWtyVU1hd2RfbFROOXBWd2dhUEU2S29FM3pFQQ?oc=5",
-   "source": "France 24",
-   "summary": "",
-   "published": "2026-11-27T17:25:27+00:00"
   },
   {
    "category": "web3",
@@ -378,14 +378,6 @@
    "published": "2026-11-27T13:19:10+00:00"
   },
   {
-   "category": "ai_workflow",
-   "title": "AI takes a swing at physics' biggest puzzle",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdDlUOWVRcGZsN05QVDZSWnRMUmlra2tUSk1MUlliUGtuU3Jpc25McDNVOHhxT0hnQjlhc01ySl8xTnVfSC1oX1JuNUFNZDRDM0oxaEtVNFotYTVVdVY4ZE9WbERINWFTUS1WdXg3YmpoNDJwN2ZYVGRSNWtVWXQ0d3RwOA?oc=5",
-   "source": "The Rundown AI",
-   "summary": "",
-   "published": "2026-11-27T13:02:11+00:00"
-  },
-  {
    "category": "web3",
    "title": "Brazil’s stock exchange pushes stablecoin launch back to 2027",
    "link": "https://cointelegraph.com/news/brazil-b3-stablecoin-tokenization-launch-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -458,14 +450,6 @@
    "published": "2026-11-27T10:51:27+00:00"
   },
   {
-   "category": "ai_creative",
-   "title": "Ubisoft Says Generative AI Isn't Mandatory for Developers",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdm5DaVlpcVpkUlR5eW5yWFlHTEJ3ZXBKNDluajBRQUpENUYyMlNsRHRZdVNEcXUxeGJtZkxLS3NTX1RPanRlajVRMGdkSFhjWlZuSlRfdk9TM2VFamR2V3BIM0RuWXJPSzAwenE5Q0F6VmRBMS1TV1FtcWxQNXpBWkN5Y25vRjQ?oc=5",
-   "source": "80 Level",
-   "summary": "",
-   "published": "2026-11-27T10:14:24+00:00"
-  },
-  {
    "category": "web3",
    "title": "Stablecoin Platforms Face a GENIUS Act Test in January, Not 2028",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQlJYLXlvR1FCekVFX29PLXh0Um83aXhKZXlEY0RVdTdsUVBuYXBRcEhXVEY5cjR3SHA5Z194MkNUZm5FMW1qU2xfLTI0WmNEdmhpZWZkZ2RkV01zcDJyc0M2QVF1NTN0anF4a2dDd205NXJsaElyVjR1c0haQlczdkR1ZHh4cnc2NEUwcW5YdXRzOXdsNDgtRmNqOXZ4ZXhIY0ZQTGFhNjhaLXdiWDA2QkhNQ25WTlFoWEFsbUVDRENBYzY1Wlc1QW1Gemc?oc=5",
@@ -530,20 +514,12 @@
    "published": "2026-11-26T11:07:26+00:00"
   },
   {
-   "category": "ai_workflow",
-   "title": "AI agent hype has an infrastructure problem nobody wants to talk about",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTXp4cEJuN0RTMEtpM2NSR0g1WVVoMVc5VE1ZVXE2WUZpSUlDVHZNcUpzMkM3OU9qMXBQN3QwT2ZHbFd0RXVxRjBkdHI2OHVHLW03NnUyWkNidHF5cWZRckl1SUo1cElPenhEdC1ERWZsTnNFd3c0dFhQZVRjNWxLUm42QXJTUU1pbVNJMjg1Vmp3QUdDajlKQXdlRk1SZ1psSVUybFphNlgzckI5RXBTSkZ5c2drM2lzUGln?oc=5",
-   "source": "ITWeb",
+   "category": "ai_creative",
+   "title": "Why Your Next Generative AI Shoot Still Needs Real Actors — LBB",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmpNVmFIVVM4cXJudlhiOHhCNDFwVFpvVkhyNmdueElqdFZadk1CRkcyVC1wSVBIeHZudWNIRkE3a1RDQ2ZvcjdsbVVvdFVlVkpBamhvdHlJZWNWSGJRTXBVSHpjLWFlRl9neTZCTHByZVJqTWxHeUJyRk93TmxVWGJHdTNGMmVpSDdzVA?oc=5",
+   "source": "LBB - Little Black Book",
    "summary": "",
-   "published": "2026-11-26T09:02:00+00:00"
-  },
-  {
-   "category": "ai_general",
-   "title": "EXCLUSIVE: US chip curbs, distillation crackdown threaten Chinese AI model development, sources say",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSHo5VjlHR1l4UkdCSmFGNUd6WVlZNXlwZXl6Yk5oYUFnTm9ISC1ZSWdmbi1aZ3R1b1Q3bXhpaXVoSXRaNy1hcWdSWHdCd2RFVGx6WlhYN25pZXI4Q2xHWGpQVkJYN2MwTk1ma2NERnBKTHhBUXpHSElLeFdwdEpVZFZZcWhxMm1QUEVpeHRYSXczYXNJelJTUWtHdEkxSGpud2NxeV90R0VjTXVkTmE4U0JRZWVRM1RFUmt3UGhIbw?oc=5",
-   "source": "Reuters",
-   "summary": "",
-   "published": "2026-11-26T07:30:27+00:00"
+   "published": "2026-11-26T09:42:01+00:00"
   },
   {
    "category": "ai_workflow",
@@ -635,19 +611,19 @@
   },
   {
    "category": "ai_creative",
+   "title": "Tidal Just Went Further Than Spotify Ever Has On AI-Generated Music",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQjhIUk5fREF2eEpXMWxRS2pkVUdCanFJSnl3VFYyT01EbHZrVmQ0ZUo1QWRXazZGNWpMY2lSX2QzcldmM3oxUk1ON3RsV3diQ3ZTSS1hUHZOY0R6eGQzeTUyeHcyQTNpTG16dThhelh1SVA2a2Ftb252UzdDbWVyM212dHlkdw?oc=5",
+   "source": "BGR",
+   "summary": "",
+   "published": "2026-11-25T20:47:00+00:00"
+  },
+  {
+   "category": "ai_creative",
    "title": "AI could be harming your brand without you even knowing it",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLXN4eEVRV3dMLVdwYWxjb1NyTTBZeE5PSFhjaU1lM1hWd0FlcEJJMmswYjk3UTRON2tZZ2FOM2FCd1p0TkpCNTBkbnNRZ3ByYm1zX0lldkdXakVvN1I2X1h6c0JCWjlaWU45bG1XUWpkTlVuWUtPTTl1MVpBeGdZQllMcnZhQXNBbVhLTHFxT0pDMEpCQUdOaWJHTGhnQUlX?oc=5",
    "source": "www.inc.com",
    "summary": "",
    "published": "2026-11-25T20:16:26+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "AI Agents in Healthcare: 4 Lessons from HLTH 2026",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9PdUEtbWtRRGhHUmk4THdweTdPNWVYb1lwN3pHYUNnVEV3enFCdnRMeUFlc2VqYlNwdGVFZUE0VE5aZGlXMExyYzR3enFUS0RNOFJyM0MwMlI4ZGdZYVkwaHdPWQ?oc=5",
-   "source": "Sierra AI Agents",
-   "summary": "",
-   "published": "2026-11-25T20:15:59+00:00"
   },
   {
    "category": "ai_workflow",
@@ -664,14 +640,6 @@
    "source": "Simon Willison",
    "summary": "Release: datasette-charts 0.3a0 I added chart annotations to datasette-charts ! You can now render a chart and then annotate it with lines, shaded areas, labels, or a combination of the three. A chart with annotations…",
    "published": "2026-11-25T18:16:50+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "How people are using AI agents to handle annoying tasks and save money",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNTHJrdkhLR3RIdTRMUzc1UE1Haldja2xkMHNiT2JYamNVRXhPeG83SHdYUHFNWWpUMDJHb0RydGZVek5xZXY4NU1WbUx5Q3ZlcjlMQVVtcENSWDVUU0R2dlRDN3ppdmxP?oc=5",
-   "source": "CBS News",
-   "summary": "",
-   "published": "2026-11-25T16:18:40+00:00"
   },
   {
    "category": "ai_workflow",
@@ -695,15 +663,15 @@
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMW43QW5vSHpwcmR3c1hjOVFHNy1ReXRhZGhQNXpZSmlsNUVhRnRuNGZROE5BM2hkWGlQcTZsVmNDc1Jnc1ByZGlSd3h6UWJZOWtUZXRva3dFMFp0d3k3Sk9LZ2xzUVBQMnNVRDRyYkFJNzVTVnlteVZyOWc1RmZpaVRiQnMteWNIZUk2aHVqTQ?oc=5",
    "source": "CASRAI",
    "summary": "",
-   "published": "2026-11-25T10:02:48+00:00"
+   "published": "2026-11-25T09:52:23+00:00"
   },
   {
-   "category": "ai_creative",
-   "title": "AI in the Workplace: 5 Ways Companies Are Using Generative AI",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE13VUlCWi16QTc1QjRMTS1JbTlDVUxkdzlRT3p6aWhHTVBfZWxoZ29OWnBHVXpUQ01YZnY0d2hfUWU5anRWMF84cEVkMlVrTnlLVGd4ZUNJR1J2QVFKYV95SFM5bVlsMGotY2RzX0ZYMVI1Zw?oc=5",
-   "source": "Britannica",
+   "category": "ai_general",
+   "title": "Anthropic and OpenAI Staff Doubt Unreleased AI Models Can Ship Safely; Internal Use Is No Fix",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQN2JzdG1zUnpRU2xwa1d5dklpUjdSSlhGN3pwVURMbFVTN0Y5Y2VIdlRnOU1RS0ZHXzBmeWZZRU5MYTRjS29VRWx0V05OT2Q3bWFUeUdFUTVmZW1waEpuVmV4N2ZWZVBEdWhLQjZoZl96cXpaQmsyd2o5NGdIZDkzT1BxLXBJcWRhNVdqWWVxUWtEdldrYjROTEhEVm1fc1N4SnJRc3J6Z29PWWk4N215Y196cTg4b2JhREo0T1ZtZEFKaUV1eUNseVlKeEEzRjJYSGVNQUstMA?oc=5",
+   "source": "Tech Times",
    "summary": "",
-   "published": "2026-11-25T09:27:00+00:00"
+   "published": "2026-11-25T09:40:15+00:00"
   },
   {
    "category": "web3",
@@ -714,12 +682,12 @@
    "published": "2026-11-25T08:00:00+00:00"
   },
   {
-   "category": "ai_general",
-   "title": "Staff at Anthropic and Open AI sound alarm on advanced models too powerful to release",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQXpHa0RwVHVTMDFmaVpkVzZBRmNxdmJuTVlPUDV0UWl2c0xzeERhY1VyQ2x3cng4QTRpMTB2MzNnclNDOHJCNWhSNlhsY3QxMXFxU1dMYnBLNVVBa3RiamcxMFd4cVd1ZFVOcFJEcVFNR29PR051c3NMRllTczlqVUlUUzVGUDBObmZJRVplbkZTVlRVdlZFU014aEJJTEVwM1lfYWpydU9LY1BraG1vNjZoY1d1S2g3U1RsSTF1RQ?oc=5",
-   "source": "SiliconANGLE",
+   "category": "ai_creative",
+   "title": "Generative AI and Influencers navigating copyright in the age of synthetic content",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdG5XSFZjdERjc3JhYmk5S1VMNXlBQTVTc2lIZS13dHl0a213WHIyZXUza21Ca2pjYW5CMVJ0TU1ldGJPa25UTWw5UWxxeHhWdkJZZnQwcWlNdXhVWk9SVXNDOTBIZUptOUlRUlJ3UnZlRjZjdTFLWnprMWNnWkhZeWM3NzhhWS15OWVDa1hMc2FIT2Y3S1psMnJCT19MaFhNX2haNm1YaS03aW9zWk9HRg?oc=5",
+   "source": "MediaNews4U",
    "summary": "",
-   "published": "2026-11-25T01:41:00+00:00"
+   "published": "2026-11-25T06:16:42+00:00"
   },
   {
    "category": "ai_workflow",
@@ -730,20 +698,20 @@
    "published": "2026-11-25T00:00:00+00:00"
   },
   {
-   "category": "ai_creative",
-   "title": "Tidal Bans AI Music, While Apple Music Sticks to Labels",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4ySnhRU2JhSGdZWkhONFFhaVZCd2pxcUxDR2kxdzJfdGhLUFdaWGI4Xzg3ZHNNcHdqMDgwdU0yamhzSzBnQVdwU250dVFRU3dhaC1valk5UlpjbFc3QlhKa3Y0aTU3Rnc?oc=5",
-   "source": "MacRumors",
-   "summary": "",
-   "published": "2026-11-24T23:44:32+00:00"
-  },
-  {
    "category": "ai_workflow",
    "title": "Microsoft Ignite 2026: Is Your Enterprise Ready to Let AI Agents Act?",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mM2pReXVoWnZPY1U0eG5DZHdmMVF4NDVYSE9DaGQzeVQzMWVYTmJYc0NYVkU0cW1oZ2NFcnFoVEZXLXhaX1k4bVZneXRVa2NfRUktVksxaGdhWUxRX3JwWl93?oc=5",
    "source": "Bain & Company",
    "summary": "",
    "published": "2026-11-24T23:39:23+00:00"
+  },
+  {
+   "category": "ai_creative",
+   "title": "Six Trends Shaping Video Security in 2027",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZUFRYjd3Skx1aFA5TTNFY3Z3SWN4cnZCTDZxQ1lFNzhGd3hrRldkRGRPd0JRVEtFaF9MbjZMc3NKWl9GNkQ0TVpCOW9BaVdLVmFMMGFEYzNQYndBMmt2UUZka1gyNUNHN3lFd3pWNHVvNzdjZEhKNTNWRkFkdEZnX1ZBdnBNUnJERVgyRzV6Z29nR0FWVm14eEppNGFSRkpWdWZXVGcyTzZSc1E?oc=5",
+   "source": "Campus Security Today",
+   "summary": "",
+   "published": "2026-11-24T23:11:30+00:00"
   },
   {
    "category": "ai_workflow",
@@ -770,6 +738,14 @@
    "published": "2026-11-24T21:50:00+00:00"
   },
   {
+   "category": "web3",
+   "title": "PQAI #1: One hash to rule them all — Keccak-256 for Ethereum's post-quantum, post-AI era",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZVGsxYXo3dm5uRG5xQktOcmNmak5pby1OU01WVm9reXZob09RQXhTdjBvTWpDWU1SenN4T1VlV2c0bmdkNFZUNEpsUnNLWjNiWXdVOXdB?oc=5",
+   "source": "ethereum.org",
+   "summary": "",
+   "published": "2026-11-24T21:39:09+00:00"
+  },
+  {
    "category": "ai_creative",
    "title": "Tidal Is the First Streaming Service to Ban AI Music",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORlZXOThUQjZWV2kzR3EzcXREUW00dnN5aVNhUUgzMFF1VHJBSm1ZZW11RldaV2hSWTRKWmk3SVVhdkVTbmtLSlpwaUFxTkVpd3VHTUtFMUFTUjZmc1RKRFc2M2J2NE90ZUJ0dVI0Ql91OVNBaU9URDVlMjFtOE9MMDJwZ3ZiRWk4NWFxcmlSbU9vWk93UnlpVTln?oc=5",
@@ -787,19 +763,27 @@
   },
   {
    "category": "ai_workflow",
-   "title": "Delegate user access to AI agents with Amazon Cognito token exchange",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPenZEMkpCT253bW14WFhMblJGcWhZTjgwTW9NWGdNT2VTVkJSYWpvdW9RTzVPdFpkOWZZTmVxVEJ0V0JsT0dOMFdScThSSjVLZDhmZmVLVmFybGN5djhuZ3ZUNkhSX09yNDMzQWVtS1JSQXdYZHh2NHJIX2V3TmtsMmxaTVhlUDhZVlJQWWpxNG8wRjJ6Q3JkUHBjVGFOY0lTUXY3R2tUMVJaVFE?oc=5",
-   "source": "Amazon Web Services",
-   "summary": "",
-   "published": "2026-11-24T20:01:08+00:00"
-  },
-  {
-   "category": "ai_workflow",
    "title": "Signal Moves to Block AI Agents",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00cE8ydHcyVlZmaS1vbnR1bnl5U1MycnhQb0dfUWgzNHEzNnZqWWFKcUVXOEg5N1VVaF9vckN2aHI3VHAxNHhDWUVxcUltWDNrb3lLRlpxVG9jRUhHRS1tNHZfZEVrQ0o0Rmp4M1A1LVduTmM?oc=5",
    "source": "Electronic Frontier Foundation",
    "summary": "",
    "published": "2026-11-24T19:43:49+00:00"
+  },
+  {
+   "category": "ai_general",
+   "title": "OpenAI, Anthropic Staff Fear New Model Releases: Axios",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWU5NMlpSOThwZ0N4LXBLQ0hfQS02LUlmUUZjeUlhVzhQZFpvRWJadzF4ZzcyQm5XeXVGOU5PVm9tRWFGb1lTdEhqUkd4VW1Cc2ZtSXAzU1ZaWEdXczBDM2h1OF8wVldFTUZsZ3FoV2sxQW41UDVuMV82bGRTdTZQSFhlQS1mMTMtWG80YlYzcw?oc=5",
+   "source": "The Defiant",
+   "summary": "",
+   "published": "2026-11-24T19:00:38+00:00"
+  },
+  {
+   "category": "ai_general",
+   "title": "Anthropic and OpenAI employees warn their best AI models are too unsafe to release",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNkE3YU1IenBxWVlaRGFFeXBDaU1FeEZrYS14S3dOcFNfbWhLOGRBRmpveXA1bnNVakFOdThSeGRzaGtnN1dFWGNpZmR1b1F0TDZ5eTZlbmNRNnlnU01yNEw2dmZ2OW1fM2sya05CclFCSWpJVnMzRHZ3MUw0b1pXWGRnUlVtMERP?oc=5",
+   "source": "Quartz",
+   "summary": "",
+   "published": "2026-11-24T18:22:15+00:00"
   },
   {
    "category": "ai_workflow",
@@ -834,14 +818,6 @@
    "published": "2026-11-24T16:53:59+00:00"
   },
   {
-   "category": "ai_creative",
-   "title": "Tor Pulls Ilona Andrews Cover Over Generative AI Use",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWHRmTG9qLXJSYmFYb3J0dmVULUNTVDVfR2Fjc3lsdUhTSFZ6ajFBY25NYzhRUXdSbXVNWVdHd2RRbG1EYXNJX18zQ2c2UXk2OExXVmZpM0pzdFdzMUZEQUNiek5DYS0wVVRWeUxFdjlMMHVPT3NiNGptRm52Sjc1MlJPSG0wTWcyblBxdnN4dXpLOEU0MGJFNjZZWDQ1dklfMzFNRTRHb2pWVEN1MVNHdUdGak1XMHpyRHVXT0VhcUhFLTJKWHctS2tnWjRXVEt4c1JrWVBIX1pPd1c0a3c0?oc=5",
-   "source": "Publishers Weekly",
-   "summary": "",
-   "published": "2026-11-24T16:36:56+00:00"
-  },
-  {
    "category": "ai_general",
    "title": "BREAKING: Employees at OpenAI and Anthropic are panicking",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Rb2s1TVZvdlp4bktMTTQ4VGdPajVjc2ZsS3dSSUJCZXJXWGxPQ1NneGhRRlplb1VqN2xaNXM5enFEV1loOW9KWWE0Qm1NalRVMVFma1M1VjVqX0NlR1ZleHh2UGdCMVdrSmxUN1N4UDZZWmEy?oc=5",
@@ -850,28 +826,20 @@
    "published": "2026-11-24T16:06:27+00:00"
   },
   {
+   "category": "ai_workflow",
+   "title": "Anthropic Created a Honeypot to Lure AI Agents Into Misbehaving",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5raGMwUGJ3QjQwRzZaMTJEb2tUWUhETlBpWUxuTFNmUWdjWG1qM1VEaXM5Yml2SjZLSW9MOWd3SVdKaEthOHgwaVNVWE13N2VGbkJDNmZfVE5rang3cGN0V2c5SW1URGc0QU0xOXNWUldlU1E?oc=5",
+   "source": "WIRED",
+   "summary": "",
+   "published": "2026-11-24T16:00:00+00:00"
+  },
+  {
    "category": "ai_general",
    "title": "New OpenAI and Anthropic models sound alarms on safety and control, report",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObUYtbHFlSEZyY3JqVUdsUno2RUxKTEdKbGtUZ3hwTFp1YXp2UWdkOVZMSlNmamVpOV9OSFdlTFRMcU9hN0FvZG4xOG1xSVlCdmVndXBWWFVXbG52VkwxbUpyTlJ6bDZNSGw2akRad3NfRHNSdUk5WjFaTEFZVTJQTkZwR3VZTnZRWE1NR0pB?oc=5",
    "source": "9to5Google",
    "summary": "",
    "published": "2026-11-24T14:40:00+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "Zipher Raises $53M to Rebuild Data Infrastructure for Agents, by Agents",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaENmdmp2ZS02UjRsczlkM3RrVWFRYXhIZmNNUDRwZWNyWktZODkydGdOYjFwbTduMUFOd0V1RDZyRExfbVlCOS1FZ1lsanFxSE5qSG9ZbnowNk5JMG5fdWRnbThmREZDSHIxMWdEZW5mY1NZVkV5Y3hnWEZ6WVUxSldLeEFUWTJmR1NQajhGRTBfZURMVXBRR1gwdmtpNUpLdXJJSg?oc=5",
-   "source": "VentureBeat",
-   "summary": "",
-   "published": "2026-11-24T13:00:30+00:00"
-  },
-  {
-   "category": "ai_general",
-   "title": "Anthropic and OpenAI Staff Question Releasing Advanced AI Models",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTlFYaTBsWEFjdlIwMXlwQ1B4QzJiV1Z0TFFOajhUWTFKUm10WFN2eFZCZ2o0bmFkcDJjd0NaNVF6RndubTY4T21SMEVvX3I5c1lPb2Y4dkZwb1pTRTAyRldjbmJfUTJadFdVZ3J1S09PdEJzdi1Nd3ZNaWd6VVU2OUluVXk5c1hkOFB6TG9WWQ?oc=5",
-   "source": "Unite.AI",
-   "summary": "",
-   "published": "2026-11-24T11:16:03+00:00"
   },
   {
    "category": "ai_general",
@@ -890,12 +858,12 @@
    "published": "2026-11-24T10:49:26+00:00"
   },
   {
-   "category": "ai_general",
-   "title": "Mythos changes the clock: What Anthropic’s cyber-capable AI models mean for OT, critical infrastructure security",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZU0wUUtOY0pVT0pfYzJGaE1pY003d3NrYzdjaHY3T2dzQkRXeXB4cnJPemstN3RyLXZBSnUxb2hfMTVxeUg0SDVNTEp2dlJ0dXVZM2gxdEFUQndqR2E4RTlQZ1NZU1M5cUlZbGREMDhPcDZfcDJWMklCcUMyeEN1bTNuSkJzN0NKRG90RC13dTZEMzFObk0weTBHN0UtQUR3NGE3QVpwQWVXUjJlbFJXVVd6Z3FpTWhpeHlxdVl5bG1nTVl2Tlh4cFhmeGdoQzFzeTJyRnNXbXJmWXhDRk84?oc=5",
-   "source": "Industrial Cyber",
+   "category": "ai_workflow",
+   "title": "How to integrate WordPress with n8n?",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbEoyMldSbzNydDlocFZZS3BKNDVQZzBILXNpRTJISG5TQlRnV2R2Z0hfbEE2X0NjLXJmZjViX3VCRng5V1loN0pDS05jZmluU1VCb19DZmZEamJ1Vjlqa19LZU4yUEY2TFJmWGRKaks1YWNlbGI0eENkQVN4OGxYQQ?oc=5",
+   "source": "Hostinger",
    "summary": "",
-   "published": "2026-11-24T07:46:10+00:00"
+   "published": "2026-11-24T08:00:00+00:00"
   },
   {
    "category": "ai_workflow",
@@ -955,8 +923,8 @@
   },
   {
    "category": "ai_workflow",
-   "title": "Best n8n templates for productivity, small businesses and IT",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fUFpQUjhJNGNXQUZmd3dTdExfZngzTERKX01DYjY5Y2F2eVdVa0J6ekJJaEpVTVZCQkxfQi1yaXMyN2RwVnRBZW5fSmd4TXhoTE9iVE5jYjRCNjZtZWpsejByN2psdk93OVE?oc=5",
+   "title": "Ultimate Zoho alternative: Using n8n for workflow automation",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tc09oWWxrTzFMRElnSXUxTUViOUJtRldGX2dCbURkcUxDWEJyTmVoUjl6MHpoSmdyNm91eDlwZXdNcnBMM2N3R1RnQUdrZ0Z2Tm5aRkRWYmNFbkQzZ2xObF9CbUhJZlE?oc=5",
    "source": "Hostinger",
    "summary": "",
    "published": "2026-11-23T08:00:00+00:00"
@@ -964,7 +932,15 @@
   {
    "category": "ai_workflow",
    "title": "How to self-host n8n with Coolify",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBvRU81QXRmaVN4YzBJNm5VbWJNcnVMM0F1VTBPaGhzYzYtN3hwS2hHNXFod3JiX1VkY21qcmNEYS01QTBraklVaUh0NWZuZHd6TEt6THNFa0xRNHRKcEVtQU5zSGxYbG8tZ2p3dFczZk5xbHA5Z29Z?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQSWdZR3FqRVJzNVZSd1FPWDhfbHRQMkcxenJOcFRjRGU5UzdNUHZUNnd5cXpoQkZOdTNSVzRQQW9TcjdtelRLRi05aldFMVdLbjBLMklrb1VveGM1Q0tQOFA4U3daaUdjaGdpYW1CQ2NpbGJoT0Vr?oc=5",
+   "source": "Hostinger",
+   "summary": "",
+   "published": "2026-11-23T08:00:00+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "Best n8n templates for productivity, small businesses and IT",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fUFpQUjhJNGNXQUZmd3dTdExfZngzTERKX01DYjY5Y2F2eVdVa0J6ekJJaEpVTVZCQkxfQi1yaXMyN2RwVnRBZW5fSmd4TXhoTE9iVE5jYjRCNjZtZWpsejByN2psdk93OVE?oc=5",
    "source": "Hostinger",
    "summary": "",
    "published": "2026-11-23T08:00:00+00:00"
@@ -986,6 +962,30 @@
    "published": "2026-11-23T00:00:00+00:00"
   },
   {
+   "category": "ai_general",
+   "title": "Perplexity and Intelligence",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE96Sm1EaVlsMHctNGtBMDBYdVRreWpySVdVS1RhSVZCUzk3enZHQmlIS3lWY2Rmajh2Q3RNZWU2RDEwc3ZEX2tONEpsbEN6RXowZk1ySVdaWXVVR09jX21aelV6UQ?oc=5",
+   "source": "OpenAI",
+   "summary": "",
+   "published": "2026-11-22T19:12:41+00:00"
+  },
+  {
+   "category": "ai_creative",
+   "title": "Why I Switched to AI Music for My YouTube Videos",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbndyMVFBMng5TFl0U0liNDcwaE1qaUdMa0hPUVg5Z2VWOHFueGMyRUhzWEZSSVIzWmktbnY1NmRpdktjeURCUkUwSDZranJ3X1cwS29BX1NFRzNjM0dXZG92aVlFZGRja3JmYXJZcFpKY1Zvbm1ha2hna0JZQUJweG5UNUtzNkhZVmJsNEZnQ3ZialdJcnBWN2xvdW1SNGlQVjZQYUxXV0hHVkU?oc=5",
+   "source": "Fstoppers",
+   "summary": "",
+   "published": "2026-11-22T17:03:01+00:00"
+  },
+  {
+   "category": "ai_creative",
+   "title": "GTA 6 Parody In Binding of Isaac Used AI Without Creator's Knowledge",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVQno5ZksySzBJb040dXh5OVhVQ1Y4ZHlDMzA3X19MVnRjUUc3Wk1lNUVMa2paejdvODAwTVl4VWhFd0MxV2t4Q0hmV1g2RGxQSWlIckJldGNubFgzMVdUeXhyZkFlUC0xWUpVbGp3?oc=5",
+   "source": "Polygon.com",
+   "summary": "",
+   "published": "2026-11-22T15:29:47+00:00"
+  },
+  {
    "category": "ai_workflow",
    "title": "10 Best AI Agents for Business Automation (2026)",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DdVlJeXM3LTFXWkFuTjZvVHdhMkQyN01BNl9ONzZkQ2RMR1NaRVNCY19Fb2RRYkx0YldJNDM4d3pnblZJU0RIYUFfYVNjeGE0aGltNUppWHlXbDMxbjhhTkZuZzRKbFFLdmN0Zw?oc=5",
@@ -1000,14 +1000,6 @@
    "source": "AZ Big Media",
    "summary": "",
    "published": "2026-11-22T08:00:00+00:00"
-  },
-  {
-   "category": "ai_creative",
-   "title": "If There’s Generative AI in ‘The Further Mis-Adventures of Cliff Booth,’ It’s Not the First Time David Fincher’s Used It",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNam00dkRLS2Rndm9hcC1JYmZtWXRyZ3g2bTdsRmNZUDFFZVgwUjFVTHdWOUlIYnZlcGZNNlVaQW1YSW1WS08zUF9RQ2ZveHVmRTFxbXNLazZmNUltMGlINFRUSDhmZUVRbDM1cFJqMGpOc2MtVHZtVUxtS3NPam9McXRxc1FSVDdoSzFIaXQxdlAtdzJQZ3BtVHVsNGZGc3FrUlVJ?oc=5",
-   "source": "Yahoo",
-   "summary": "",
-   "published": "2026-11-21T23:45:00+00:00"
   },
   {
    "category": "ai_workflow",

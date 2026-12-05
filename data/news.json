@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-04T22:34:02.834249+00:00",
+ "updated": "2026-12-05T07:58:40.886478+00:00",
  "items": [
+  {
+   "category": "web3",
+   "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+   "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.",
+   "published": "2026-12-05T07:46:00+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "Quoting Lawrence Lessig",
+   "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+   "source": "Simon Willison",
+   "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the…",
+   "published": "2026-12-05T06:14:18+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+   "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
+   "source": "Simon Willison",
+   "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent…",
+   "published": "2026-12-04T23:54:46+00:00"
+  },
+  {
+   "category": "ai_creative",
+   "title": "YouTube Is Cutting Off AI Music From Subscription Revenue",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeHN2aXl2QUpvMk5XZEVJTkdsY3VRVGVLTENlYXNfc2hVX05IamxHRHNtMWZ2VTBabWxRcHRXT2pDZU0tRGRwdXhWXzdzVW9QVEVjU3pqVnEzYWRjVWZOc2NNVTVmTEtrTm5MS3pKSTR6YlZCSWFHSDEtUld3dUxxRHdoWW9ENFRzYkROZmdmSHExel9WOXc?oc=5",
+   "source": "Engadget",
+   "summary": "",
+   "published": "2026-12-04T23:38:51+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+   "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+   "source": "Simon Willison",
+   "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and…",
+   "published": "2026-12-04T23:34:10+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+   "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "summary": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.",
+   "published": "2026-12-04T22:46:06+00:00"
+  },
   {
    "category": "web3",
    "title": "Here’s what happened in crypto today",
@@ -8,6 +56,22 @@
    "source": "Cointelegraph",
    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
    "published": "2026-12-04T22:28:34+00:00"
+  },
+  {
+   "category": "ai_creative",
+   "title": "YouTube cracks down on AI-generated music",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3Zy04cmZKelN5MW9qQXVvU216azhpekFhTXRwUE5NOTFCSWdRNXRjTDRleXZlVGxYdWNqa0YxZk9STHgwb1g0aVcwcTFzQkNSdVNGU2hlTnNVbkJjVUxEX3NsREp1TmNfTmp5ZDU4NzVtY0NMQ25F?oc=5",
+   "source": "Axios",
+   "summary": "",
+   "published": "2026-12-04T22:27:59+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "5 lessons from Fusion customers using AI agents",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcGZERVJxRmZCUzRCRFQ1RzRVdzdZODFyUVVVd0tjMXA4bm90cUhJWFdZNnFqM3JwOUNtSVI2YkYtLWN2Q1FoNFBhdWY5akJfYURRcWZmd1Bjdnk2bEYwVHNUZ3NHZ2Q0SXg1bkIwZ1Frb2xVQmxTQzFqR1ZRN21zQm1IYkk3THRkbWE0c2tTYw?oc=5",
+   "source": "Oracle Blogs",
+   "summary": "",
+   "published": "2026-12-04T22:15:03+00:00"
   },
   {
    "category": "web3",
@@ -27,15 +91,7 @@
   },
   {
    "category": "ai_creative",
-   "title": "YouTube cracks down on AI-generated music",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3Zy04cmZKelN5MW9qQXVvU216azhpekFhTXRwUE5NOTFCSWdRNXRjTDRleXZlVGxYdWNqa0YxZk9STHgwb1g0aVcwcTFzQkNSdVNGU2hlTnNVbkJjVUxEX3NsREp1TmNfTmp5ZDU4NzVtY0NMQ25F?oc=5",
-   "source": "Axios",
-   "summary": "",
-   "published": "2026-12-04T21:46:07+00:00"
-  },
-  {
-   "category": "ai_creative",
-   "title": "YouTube Plans to Demonetize AI Music Across Platform, Introduce Tool to Detect Vocal Deepfakes",
+   "title": "YouTube to Demonetize AI-Generated Music Across Platform, Introduce Tool to Detect Vocal Deepfakes",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWmZyWU1ySzRyMTFKUVpYTFZ6UGFlLWpKNnRGaC1WZGFqSEh3bnV0bEtPY1ZoTEVXWThJNmcxWVgwVmdaYkZKczF2bGZnc1BuOTN0bU5BOE9NUWJ1NWV1dEFkQ3lmd3hoVkYwTHB6WkY1UEh4TnhyVmRLZk1sZG5LXw?oc=5",
    "source": "Variety",
    "summary": "",
@@ -90,14 +146,6 @@
    "published": "2026-12-04T19:52:10+00:00"
   },
   {
-   "category": "ai_general",
-   "title": "Measuring model capabilities for pacing the frontier",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5",
-   "source": "Anthropic",
-   "summary": "",
-   "published": "2026-12-04T19:45:35+00:00"
-  },
-  {
    "category": "ai_workflow",
    "title": "November sponsors-only newsletter",
    "link": "https://simonwillison.net/2026/Dec/4/november/",
@@ -139,7 +187,7 @@
   },
   {
    "category": "ai_creative",
-   "title": "2027 Emmy Rule Changes: Guest Acting, Generative AI in Doc Submissions",
+   "title": "Emmys Tweak Guest Acting Rules, Add Specific Language Around Generative AI to Doc/Nonfiction Categories and Set 2027 Dates",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVUZMOWd0VUhYTDU3QWV4UmRzVjJLYUZ4T2o1d3pHVExGNjV5TkZiNG5HZHUwalNPRHBkM0lSeVAxTTFaWjJvbTFXb2M2V2lDeFJLRWxGaXRyZ21ma1daVk1UWVVfcDBCb0M5NmIwakhpX253U054TFRBQnNSOVBOWEduUzBlcXdLb1c1T3QzZkk1NzV0ekJqWktWMW9KSDg2U3ZmSlBZN2ppQjdWUndKZA?oc=5",
    "source": "The Hollywood Reporter",
    "summary": "",
@@ -178,12 +226,12 @@
    "published": "2026-12-04T16:00:00+00:00"
   },
   {
-   "category": "ai_workflow",
-   "title": "GovAI launches 3 AI agents for local government clerical tasks",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWWhvRWlOVnA4U0EtVEN5WDZPd090Zjk1TmtBSmF4aVJrak5ycG9YbnFMQ0ppOFpPd25lRGdUNXhMQlhFMXpDbnpQRnFNRlBnTkpsQkowTXdaOFlVRmFOUWE0WS1kaDlJQ2I0SFdmYWt2YTVqWVBiMTJPWm11UExwbXA3eXd6NEdwdUFrX0pPT2VLTVlIb2pqOW9Idnk2a1ZQUkxlZEpKT190MHc?oc=5",
-   "source": "Smart Cities Dive",
+   "category": "ai_creative",
+   "title": "Insilico Medicine and Hansa Biopharma Partner to Design Novel Therapeutic Enzymes With Generative AI",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPa3B5LUJGSFlidUo4dV9lZ2Q4NlF6Y0NyczZsc1RyNHAyNmZKbzhiQVdLYzRucGM4Vnh4SGdVeEhrdXVyR08zUVp5Nk16eF9DTzk3WE9hRTVMVXNmeE4xMUR4ZmdDZDVZMWFRMGpLRTk2MEtxc3J6VFBPdTVVcGNqX2Y4NXI5dmd5cG1qb2hVcDUwX1djV3BVMG1rM2xwZ29vSTVuZGF6U3A0WWRsSFJaU2RTV0xBMjRpQW0tTWNsaUxyQ2gzdEEwYW5ZLVBXRmltaWdSQnpTMHpZUWs?oc=5",
+   "source": "BioPharm International",
    "summary": "",
-   "published": "2026-12-04T15:56:04+00:00"
+   "published": "2026-12-04T15:56:08+00:00"
   },
   {
    "category": "web3",
@@ -192,6 +240,14 @@
    "source": "Decrypt",
    "summary": "The bank now sees Bitcoin ending 2026 at $60,000, as holders lock in what Glassnode called \"the largest capitulation day ever.\"",
    "published": "2026-12-04T15:45:42+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "AI agents are ready to act. Is government ready to let them?",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KQnFfalpKd1hwdVNVWkVYbl81R3dMb2JsXzVNVnpkRDlCVzVzcG1BY0FZSHVoeG9HcFp1cTI1dVFwR0Z4ZVJGdnlUUURzT0Z3QlJlMmRBcHhzT1V1RVc3SjNLQUZXRTVCUHV0OXB6TFNITGYyOGc?oc=5",
+   "source": "FedScoop",
+   "summary": "",
+   "published": "2026-12-04T15:39:55+00:00"
   },
   {
    "category": "ai_workflow",
@@ -211,27 +267,11 @@
   },
   {
    "category": "web3",
-   "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
-   "link": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "summary": "Hyperliquid is the latest crypto protocol to accelerate its post-quantum security shift after warnings from US security agencies about AI’s emerging threat to encryption systems.",
-   "published": "2026-12-04T13:49:00+00:00"
-  },
-  {
-   "category": "web3",
    "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
    "link": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
    "source": "Decrypt",
    "summary": "The NSA forced Bitcoin core devs' hands, now moving up their post quantum timeline; plus Vitalik, Justin Drake and Brian Armstrong weigh in.",
    "published": "2026-12-04T13:17:47+00:00"
-  },
-  {
-   "category": "web3",
-   "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
-   "link": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "summary": "BlackRock said redirecting some L2 fees would strengthen ETH value accrual for token holders, arguing that expanding blob capacity would not necessarily mean higher fees paid to the Ethereum mainnet.",
-   "published": "2026-12-04T13:01:00+00:00"
   },
   {
    "category": "ai_creative",
@@ -256,6 +296,14 @@
    "source": "World Tennis Magazine",
    "summary": "",
    "published": "2026-12-04T11:35:29+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "Current price of Ethereum for Dec. 4, 2026",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5dkE0ckNMX01LaUZvR0gzejdIcjRTQUNCajd5THl4bjE1STl1MERHaWdlbUJLNjNyZmFmWlN0UzZpa2pFS1FOWTlOT0xnSXZoSS1Vd0ZFYTFETnRHMGZwaExCcGJSRTRE?oc=5",
+   "source": "Fortune",
+   "summary": "",
+   "published": "2026-12-04T11:15:00+00:00"
   },
   {
    "category": "web3",
@@ -339,14 +387,6 @@
   },
   {
    "category": "ai_workflow",
-   "title": "CrowdStrike and Nvidia Give Enterprises a Kill Switch for AI Agents",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWnY3dG5yQllUZGlvWHNHSGxHTkJaellteWQ4QXRuMHFpM3RpelVfU0FPZlNQaXQ3dzZfOWQtc3BTbk1vUHFHcWtzOVlJeHZZWXNjY3NkU1pNMEl0aVExM095NXJDMXJvZU1DWHp4UUc4Rzk5Yjd6NDFsMENlLXBoYkZzdnlJR3FjQ19CaUhpZmUyeUlQOFk2N09uYlFZdU5RanVESTJmZG1ZWVJ3TXQ5Y0FGVnRNdw?oc=5",
-   "source": "Redmondmag.com",
-   "summary": "",
-   "published": "2026-12-03T20:44:07+00:00"
-  },
-  {
-   "category": "ai_workflow",
    "title": "datasette-graphql 3.1a0",
    "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
    "source": "Simon Willison",
@@ -355,19 +395,11 @@
   },
   {
    "category": "ai_workflow",
-   "title": "MiniMax M4 vs Kimi K3.1 Pro: Den ena är fortfarande omätt",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GWU1zc1FueTJNdDJxREhZUEg3ME5TeHZJUU16THdCWWFpNjRvcnBpVnpaYkdvb3hvS05pT3hJM0N6TkhLUGRQejVXaXB4eUVtMVRKVnAzOUlOLU9lUExTTDkxdW5mS3BDdERkWGtB?oc=5",
-   "source": "OrcaRouter",
+   "title": "Salesforce gives AI agents identities of their own and a collective memory",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQzJDMk5XYzM3SS1NdTRLMk1fZDdNVjlqTlNPdlBrZ0p6d1ZmS2J6S0FDM3I5RV9IRVVJM0x3N2NhV0gtSmNtMXkxTzBiZlRkS0NVdC1ybmEydFhUU3Vwd1Q5VDlvZXFJczEyOWdLNXp6WXp1SmlUZVdFckRYc3AzeEVnRWR3VXpSOXdSWUhWMHFBZmZDU1FWZjUwQ09DSmVEczEyRWtzY2wwb1ZYVktqXw?oc=5",
+   "source": "SiliconANGLE",
    "summary": "",
-   "published": "2026-12-03T17:28:14+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "Beyond the semantic model: composable metrics for AI agents",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdjlVT2QtYzBZTzF4eDNzdVVFRVJoY2FqZlpsUmh3RFFTYXlpVGsyWURrNHJ1ZWVzRjRjTjNNcTRBcFJCNUlzMGlLRDZpN3Bpam9ScXVMRzA3eVlLR3BNbjYwRGU3NjZ4MnJybEE1ZjR4NnVSR0Z4SkxKSk1fQWVlUExvSTRiQ1VnVFE?oc=5",
-   "source": "Databricks",
-   "summary": "",
-   "published": "2026-12-03T17:19:36+00:00"
+   "published": "2026-12-03T17:15:00+00:00"
   },
   {
    "category": "ai_creative",
@@ -587,19 +619,19 @@
   },
   {
    "category": "ai_creative",
+   "title": "Companies Are Cutting Design Budgets to Pay for AI—and It’s Costing Them",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQelZFUk10UTJaWUVuVGQwY0hBOGgzQkRMUDhaTTByQzZlVjA4VG9BNGVWZ2ZPTkR3bEotWU1wbTJfMGtFalBsUlZyUlhaU19zems0eVhJSy1YLW8xaUtqLVk3Tk9YTUtQWi05QlM2VC1KajJVa1ZMU0lUdXU1T05zR0hvc0Y1a29jMTVoZGliakJ5SWdUOFNHbXJlRQ?oc=5",
+   "source": "Harvard Business Review",
+   "summary": "",
+   "published": "2026-12-02T14:16:10+00:00"
+  },
+  {
+   "category": "ai_creative",
    "title": "Potential Tesla-SpaceX Merger, Anthropic CEO’s Warning and Tidal AI Music Ban | Tech Today",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYmF1dUtwWklCaWJJTkJ3SHRnYTJJQUdDSEJTeXhMeWVQdmxrQWh2TTRWNDBJaC1hSzI2SklnYVhDQkZoSGMwRHhhTHA5X0NCbklKWWtadnhlaVRPZk9rOEhCaGJ3ZjRqYm9KR3UwRmdDb09nYmdKQjVrc0o1OXhCeTNLM0FIa19kcFlkeUNYMlU1bGdVMHo3LWRQR0N2TGJ1NDBlNXp2UjhqZ1FxS01oT21BeFJlQQ?oc=5",
    "source": "CNET",
    "summary": "",
    "published": "2026-12-02T13:00:48+00:00"
-  },
-  {
-   "category": "web3",
-   "title": "Current price of Ethereum for December 2, 2026",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TOW1BS3BoLVYwQ2tSLXlwU21tbi1RRU5YUE5uSGE0WUpnVHdfaExtcVBaVTRBVE90c2xINm9Id0l0QU44U3FybkgzU09wWi1yMV8zZDZfcWd3RFBkc0dBdGlONUtLUnNM?oc=5",
-   "source": "Fortune",
-   "summary": "",
-   "published": "2026-12-02T12:07:44+00:00"
   },
   {
    "category": "ai_workflow",
@@ -650,14 +682,6 @@
    "published": "2026-12-01T20:53:00+00:00"
   },
   {
-   "category": "ai_workflow",
-   "title": "AT Protocol: The Spaces Public Beta is Now Live",
-   "link": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
-   "source": "Simon Willison",
-   "summary": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and…",
-   "published": "2026-12-01T20:48:54+00:00"
-  },
-  {
    "category": "ai_creative",
    "title": "Germany calls on EU to make AI companies like Suno pay rightsholders for AI-generated music (report)",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMUdKNG1TUWw5aXd4R1pncDRheWYxd2VZU28zLWhtWWRHcUs0bGpHTWxON0JCRTFncGN3ZzJZSDNIMTl3T09TS3d6UHp3XzJOUnZJVk1NUjU5Tlh5SVhqZlJkcHBucHliOXQ1U1U0RTE4NmtKcHB1X2c4ZFIwSUlzd1JvYk44WkhVNWpoSUN1dkRGcEc1N0FlbmRwOUVaNmdsTkdmMTlaRS14Um5TWE53SnVjc2tMWG5va2lPd0otUjlxbUhfYTEydmIzcGt1MFBIX1JEQw?oc=5",
@@ -680,14 +704,6 @@
    "source": "PR Newswire",
    "summary": "",
    "published": "2026-12-01T18:00:00+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "Quoting Josh Dunsterville",
-   "link": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
-   "source": "Simon Willison",
-   "summary": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by…",
-   "published": "2026-12-01T16:10:18+00:00"
   },
   {
    "category": "ai_workflow",
@@ -722,14 +738,6 @@
    "published": "2026-12-01T14:00:00+00:00"
   },
   {
-   "category": "ai_creative",
-   "title": "New Google Search Console Generative Al Click, Query & Impression Share Data",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTW5hTTNRQXJBNUs0MXJ1NzJxLTl0eE8tNzJYdXpBU0kxUk1KajQtdkxMRFQ2cVdWZXlSbHZGaFZWNlp2eTI5c1dhTTVZUVAtNmhTNHlPem5NbWtJWjhELUxEcWhHWW9scV9WX3c2TFVqcV9tdW5PaHZWQV9ldUg5YnhpeG40enc?oc=5",
-   "source": "Search Engine Roundtable",
-   "summary": "",
-   "published": "2026-12-01T13:30:00+00:00"
-  },
-  {
    "category": "ai_general",
    "title": "Anthropic pauses frontier model releases, seeks AI regulation",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNFhWbDVBSzFhRGJBWnYtZWFJMWpRdFlfTVVHQ3hSVWUtLXJMQjVlTmxvdENyZV9taHRUT255U3BQZzRURVljQTR1LUFXU1RaS3ljTHhPbE12RnhKdUlLUTJnaURzdndKZmpOX2NRYW95eTY4YU50dm95LTBGVzl2U0E0c081MzVKcExnenJhVzhQcmw4Q05mN0g4SWVWMHRaQTNkTkd5RXNWdm96bHZiMA?oc=5",
@@ -744,14 +752,6 @@
    "source": "Al Jazeera",
    "summary": "",
    "published": "2026-12-01T08:23:59+00:00"
-  },
-  {
-   "category": "ai_creative",
-   "title": "Japan's Hitachi Overhauls Design and Manufacturing with Generative AI and Knowledge Network; New Platform Cuts Defect-Handling Workload by 50%",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nM21QYTdZQzhndGtTMEMxV2NDaW1odjlLQm1UVTJnNEQxemNHcmdMVU1vbzhvOEhCV3NrTnlRRzctWXJmYnlIVDZVR1hILU5Iazl1NUh0TjYtcTh1TzJTaElxZzRYQ0EtWGJZV0lFcThrdTZtc2c?oc=5",
-   "source": "BigGo Finance",
-   "summary": "",
-   "published": "2026-12-01T08:05:00+00:00"
   },
   {
    "category": "ai_workflow",
@@ -771,14 +771,6 @@
   },
   {
    "category": "ai_workflow",
-   "title": "datasette 1.0a45",
-   "link": "https://simonwillison.net/2026/Dec/1/datasette/",
-   "source": "Simon Willison",
-   "summary": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a…",
-   "published": "2026-12-01T00:04:32+00:00"
-  },
-  {
-   "category": "ai_workflow",
    "title": "State of Open Source on Hugging Face: Fall 2026",
    "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
    "source": "Hugging Face",
@@ -787,11 +779,27 @@
   },
   {
    "category": "ai_workflow",
+   "title": "OpenAI Shuts Down Agent Builder, Teams Must Migrate",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVkNfR19rUW5VeE96UzZKQVFscFRmWjRTYjIzLUdHVHMyejVJMWdMc3BCdFNlQmFNdW8xbzN1S3l3SHBXZXFYUWFHVFRBc3BoUXhqT1lwV2xvQzM5LVhkamlpV21HVGtNcHlWSHpLT0JyN3Z1dGdvZjloRS1kWHFDOTlNYXBnUGl5Qk1hZQ?oc=5",
+   "source": "Brief IA",
+   "summary": "",
+   "published": "2026-11-30T21:19:27+00:00"
+  },
+  {
+   "category": "ai_workflow",
    "title": "Amazon takes another shot at productivity software, this time with AI agents",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOak9GaU1TRWJOcW9PSDJpX21ENm1LZXpPYU1rUnV6NWFUVzlCUm56WUNaT1piNWp4aXJzMS1XS3g0Y3VFSWhVbWJUbG1VV3hhRmF4dnF5RktMZ01hS09XNVRGbllDR3pId0N3NlRuMUZraDh2WW93REVKMkdxUzlXTV8wMnFuOWxScnBLaU04aExJOWFIQ1QyRkY1R0ZRSkZNczBvN2xmYUg4S285TEJPYTJDUElqWktKdERHTFVDR1VZOTZMNzh6RmVZMA?oc=5",
    "source": "Ars Technica",
    "summary": "",
    "published": "2026-11-30T20:13:36+00:00"
+  },
+  {
+   "category": "ai_general",
+   "title": "Anthropic, OpenAI CEOs Call for Reining in Advanced AI Systems",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVi1aMGdUdWc2TE9WMGQ5VW5GMHVrQnpld1NTWk5zelBmZjV5T053MDkyWjAzZHpiU2UtVjFFSGRKVkVZdzhpSUVzbVhwUUZVWGZnVWxXRUxUTjBYeFE0TzFxYW5tQWRNRWp4c0hjdjlOVzdMNU9wa0NqRUZZbFZHdXpjVGZUbkdDemp6eTNmdnFrcG5hNXBCYUVfZ0RGRWFHcEtQaHRCekFka09ueFVfOVRB?oc=5",
+   "source": "Bloomberg.com",
+   "summary": "",
+   "published": "2026-11-30T19:32:22+00:00"
   },
   {
    "category": "web3",
@@ -936,14 +944,6 @@
    "source": "Global News",
    "summary": "",
    "published": "2026-11-29T15:00:35+00:00"
-  },
-  {
-   "category": "ai_creative",
-   "title": "MorningBlues SonicGlass A1 Puts Floating Lyrics And AI Music Videos Inside A Transparent Speaker",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVU9pT2p0Z2UySjlKNFRvX1BRODhlQlB0MnRjaXdfOTJHLUZnUzdDSlFZQk11MDhEd2FLVFFYd1ptYUI0U1VaUlVoRkJ3cDNGcUtRX3NWR0ZlY1lQMXhjM0h0bTZ5MjVYcWk3TlZzNWNTTml4UGVCM3hVMWJFNjlUOW43aEJ3VFpXQmYzVXc2Y2NKaHZYMWszVDZGNllkNUxxa1FtM3lEZ1I1ckE5X2J6cDhiRjVIOTRrNTJhb2huQ0VRcWJ4eUQ2VTI5dEs3dmtSNE8wYQ?oc=5",
-   "source": "That Eric Alper",
-   "summary": "",
-   "published": "2026-11-28T18:21:00+00:00"
   },
   {
    "category": "ai_workflow",

@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-05T18:07:51.921826+00:00",
+ "updated": "2026-12-06T00:12:44.216900+00:00",
  "items": [
+  {
+   "category": "ai_workflow",
+   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+   "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+   "source": "Simon Willison",
+   "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite…",
+   "published": "2026-12-05T23:57:34+00:00"
+  },
+  {
+   "category": "ai_creative",
+   "title": "YouTube cracks down on AI-generated music",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3Zy04cmZKelN5MW9qQXVvU216azhpekFhTXRwUE5NOTFCSWdRNXRjTDRleXZlVGxYdWNqa0YxZk9STHgwb1g0aVcwcTFzQkNSdVNGU2hlTnNVbkJjVUxEX3NsREp1TmNfTmp5ZDU4NzVtY0NMQ25F?oc=5",
+   "source": "Axios",
+   "summary": "",
+   "published": "2026-12-05T20:32:12+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "Quoting Joint statement from OpenAI and Anthropic",
+   "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+   "source": "Simon Willison",
+   "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying…",
+   "published": "2026-12-05T18:13:53+00:00"
+  },
   {
    "category": "web3",
    "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
@@ -16,14 +40,6 @@
    "source": "Decrypt",
    "summary": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause.",
    "published": "2026-12-05T16:01:02+00:00"
-  },
-  {
-   "category": "ai_creative",
-   "title": "YouTube cracks down on AI-generated music",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3Zy04cmZKelN5MW9qQXVvU216azhpekFhTXRwUE5NOTFCSWdRNXRjTDRleXZlVGxYdWNqa0YxZk9STHgwb1g0aVcwcTFzQkNSdVNGU2hlTnNVbkJjVUxEX3NsREp1TmNfTmp5ZDU4NzVtY0NMQ25F?oc=5",
-   "source": "Axios",
-   "summary": "",
-   "published": "2026-12-05T14:32:49+00:00"
   },
   {
    "category": "web3",
@@ -331,14 +347,6 @@
   },
   {
    "category": "ai_creative",
-   "title": "Researchers show how to design more accessible AI",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tUVN4OEhKa01VRTdPYmZCMzRFSHo3ZndUUmlVT2w4QXdGTHRrNzVQbTloSWMwdm56UVl0bGo0UW5RV29zSWtpUk4yenREZGpUeUFDU3hOQXFVV3dOTm9lRzVQUGU?oc=5",
-   "source": "Tech Xplore",
-   "summary": "",
-   "published": "2026-12-04T13:00:01+00:00"
-  },
-  {
-   "category": "ai_creative",
    "title": "How to Create AI Music Videos for Tennis Content",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLWRxLUVUUVBfa0NwQnhaX0RFdGJqVDBOLTRPUEsxd18xYW9BODBvMUt6V3F5cFZscy1QQ3B1cUUyQzlnMmI1QzNZQWJZY1BkRXRxNG1nRHFNZ2syMGt4MnBaLUdqdXBfS19oME94TVc5RzB0TTlfUEFEWHBKV0lWbDJhT2k2cHBx?oc=5",
    "source": "World Tennis Magazine",
@@ -352,14 +360,6 @@
    "source": "finance.biggo.com",
    "summary": "",
    "published": "2026-12-04T11:30:54+00:00"
-  },
-  {
-   "category": "web3",
-   "title": "Current price of Ethereum for Dec. 4, 2026",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5dkE0ckNMX01LaUZvR0gzejdIcjRTQUNCajd5THl4bjE1STl1MERHaWdlbUJLNjNyZmFmWlN0UzZpa2pFS1FOWTlOT0xnSXZoSS1Vd0ZFYTFETnRHMGZwaExCcGJSRTRE?oc=5",
-   "source": "Fortune",
-   "summary": "",
-   "published": "2026-12-04T11:15:00+00:00"
   },
   {
    "category": "ai_workflow",
@@ -410,6 +410,14 @@
    "published": "2026-12-03T21:13:12+00:00"
   },
   {
+   "category": "ai_creative",
+   "title": "Georgia Tech Researchers Show How to Design More Accessible AI",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcnpHMzdCODBKMUZDMTRkSDVHLVBQaGw1UUlVa2JKai1aX09iWEg0ZDd6a2NqLUgwNjFjRUZ1RmRjWTFmQ3ZMOC10d3pUejlVRy1EZTZjekxjRFVETmtNQmpCRG1wa0FYalNxU3BzXzVDNlRXYjFySEZ1aG9vdjBRN0R1ZlZSRkVzRS1qd3JGelBtMl90MGRueXFLUWJXY09XaDBlRnlR?oc=5",
+   "source": "Georgia Institute of Technology",
+   "summary": "",
+   "published": "2026-12-03T20:55:25+00:00"
+  },
+  {
    "category": "ai_workflow",
    "title": "datasette-graphql 3.1a0",
    "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
@@ -458,6 +466,14 @@
    "published": "2026-12-03T16:09:11+00:00"
   },
   {
+   "category": "ai_workflow",
+   "title": "How do you scale employee-built AI agents across the business? Lessons from BDO USA",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcW14X0R5dFRKVEZLWUlRMGFrSUpBZU85VXd1QUJRWHd4dnYtNWJDS3RzZHVoNXdiV3hGc0M4NFFuTXpBcWt2a1ZnZ2ZxY3gwVHRiOFRzcHBJUzNEUjFab0xmTE9HNndQX0NtZVJsNjBoR3EtTjZVQzZ1QzN6Z3ZSQk9xRjVtdTBQVGhTMFlocEd2ajZ1cnV0bnZjNndlWGRhM2w1Qi0yNTg2Q1hZLXV6dzFTQm1jZUlDdGJqTlh4Tmo5dEFGQ1g0WFNlc3NQWDE2bFpQRlpXZnA2N2FkOUZ6Y2h3YWszX1F4SU9z?oc=5",
+   "source": "Microsoft",
+   "summary": "",
+   "published": "2026-12-03T16:00:00+00:00"
+  },
+  {
    "category": "ai_creative",
    "title": "Top AI Music Video Tool Picks for Musicians and Gaming Creators in 2026",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZkF0WV84M0tFTjJFUWdUOXpZRFZ4NFJoLUdmRFdBUnhHczBGa0tGUkZDRDdabUx5b2V6cDBlc2daODFiWkYtNXplVGZmbWN3YmFkRldFRlotOFJyX21IUmVrVkhkdFNDamNsLVQ4UVNWeDV0NVBpZ1RHMmt6U3FSU1lSYk9mNUo3YUF2N2ZNamhaTnQ1bng3SlZjQ0ItckhRY2cxUzlWa1NTSjBUYWJSMGppdS0?oc=5",
@@ -482,14 +498,6 @@
    "published": "2026-12-03T15:27:24+00:00"
   },
   {
-   "category": "ai_creative",
-   "title": "Top 11 AI music video generator picks in 2026",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHM3cUU1OURDTTQ1eHU5bktVOFdxX2N2d25pQmp3LWMya0xqdzllVHlHLUEyVUNMT2N0YVM4dVQyUjktYkJSTlNHT1BBdzRodkVsZXdvaUVpNU5vekNoU2d6NGxEOFFLcTVGd3FRR0R2ZV82YkJsVGY1eDNTaFQ4bw?oc=5",
-   "source": "The Music Universe",
-   "summary": "",
-   "published": "2026-12-03T13:00:06+00:00"
-  },
-  {
    "category": "ai_workflow",
    "title": "SAP Process Integration with n8n",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WWEwzNzIxQnBKOFYzZUlETFJGN2dyZ2trRy1CaUNJZDVUSFUzVWJhSE9MMlE2VkgwRG5nck9SbjhjeXZEMEVXVTlHY3AzR0FTVGRwNnE3Z09fOGZzaEpHQVhXZXQ?oc=5",
@@ -507,11 +515,11 @@
   },
   {
    "category": "ai_workflow",
-   "title": "Hostinger AI Automation Applications: overview",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVndGYVhVOTg0c09Ic3BmaGN3Zm5qTFBSMmJXWldtcEhrX1RsbzBzS1kwcHJKM1NVVTdHbXRBOEF6dFljTGhqLVNIbjQteHlhLUc2SWVteUZrM2NZVnN0SmtWa2x4WkZlSEEzLVJXRTVIcnNxVWxMaXRiazJkbVNJci15c3pqLWs?oc=5",
+   "title": "How to build an AI workflow in n8n: Step-by-step guide with 4 examples",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53b1lNb2Q2RjkzbEpDSUVGTFRCSkpObzUyWWZsZko0VjlvVWhEUnU5ZVY2YlE2Znp6cDFaVHM1ZGxUUm41RzREaE52bWJvNFJhMlRudEh1cFc2LTZlYlhhN3hDM1lueUVld2VrVm1NeURYeHZqb3Z4SGVUblc?oc=5",
    "source": "Hostinger",
    "summary": "",
-   "published": "2026-12-03T05:15:32+00:00"
+   "published": "2026-12-03T08:00:00+00:00"
   },
   {
    "category": "ai_workflow",
@@ -555,11 +563,11 @@
   },
   {
    "category": "ai_workflow",
-   "title": "Newsroom AI agents should help people talk about the news",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQlA3THU4YlBtWjZESHBhZDVERTRkV3hlV0tFUVZGQlJlc2VWdjRmTkJCcHdaMHg0WGlOQjhrcklFbFNqUFBnekZEdGJwV1ljYllFcDJtWndRZi1rS3lwcjdLMU5NLVBnQy1LSDhicVRwYVN3ellUYXRCRUZqYXhZN1BhSENKMVVvYWhzQnRySjVvUTR1M1FF?oc=5",
-   "source": "Nieman Journalism Lab",
+   "title": "Business data for AI agents: Inside Dell's AI Data Platform",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYUdTOTdBMW5GNzhqWmRsRnpkUW1vaVVfdTV3R3ozcHAwSHFmV2ljcUxUZ2xNM3dLcXpFNFNRUmx3MHFkM3U3dTI1TlNLakdUcEpFWXBCbGZNbW10TkJJSzFhV3hueEozNlRvcGtEX3hLcXEzMWtwWG9FZGxXaGZvNnRfczBvVWN1bm9LX3g0TGVlSDhDUzRua2MzbHpGVVZyZldZd29R?oc=5",
+   "source": "SiliconANGLE",
    "summary": "",
-   "published": "2026-12-02T20:22:29+00:00"
+   "published": "2026-12-02T22:14:00+00:00"
   },
   {
    "category": "ai_workflow",
@@ -594,8 +602,16 @@
    "published": "2026-12-02T18:59:08+00:00"
   },
   {
+   "category": "ai_creative",
+   "title": "Artificial Intelligence: Key insights, data and tables",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZERwOHV0bWNoQnR2OEcxRXhtOHphOFpOTkZ0cDNVZE5pdE9vNEFyaFA0Sk5jY204YzdfMjZSbG5yUFdpRnk2UHlqc0U3cVVEUDZfOWFLZnV3R1Z5V2ppbFVjUmdFVmpiUTI0RjJjbkw2OThKQUFESXU5aThKaWsyRFhfRFZib0E?oc=5",
+   "source": "Ipsos",
+   "summary": "",
+   "published": "2026-12-02T18:09:47+00:00"
+  },
+  {
    "category": "ai_workflow",
-   "title": "N8n Previews Central Skill Distribution for MCP Clients",
+   "title": "n8n Previews Central Skill Distribution for MCP Clients",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUnFWWXQ2M3VLNXJGZWFaZ1o5UDBfWEZJTlFFVU9wMEFtcEd0c21XbGFOM0VWZXprWVBjdjVxNmdYNjBMcGdsQ09xLWxKTmVqY0NEU3hRdFBROVZMUTFRd2hMYzNqWkMxNnZoeVZGTFBtMzdWcGhxcExyWVhoWlFQN0xaNA?oc=5",
    "source": "Unite.AI",
    "summary": "",
@@ -642,6 +658,14 @@
    "published": "2026-12-02T13:00:48+00:00"
   },
   {
+   "category": "ai_general",
+   "title": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ1NEXzRQcmU1YmhnRmRudEJqamhWS2ZzQVI2anpWalExdW9VT1ZGQ2VKS0tGeWhsQmRLeWNRcWRhRVEtS3BVd1pYZEpISVhwTkdlc29taXFYd25XeVdxZVZSSVlIYjFiU0dtWEg3MzluZW1ZclVNUGhielNJRWlDTk13LWNpUlRQWGtiUXhFM2htdXZ4S1VCQXFuYmxSS3ZiR2M3Tk96b1E2RURiZnF5Rk5mRGFmMnIwY2lRUGtTY2dzODZJTlE?oc=5",
+   "source": "CoinDesk",
+   "summary": "",
+   "published": "2026-12-02T11:22:38+00:00"
+  },
+  {
    "category": "ai_workflow",
    "title": "Voice Code Bench joins the Open ASR Leaderboard",
    "link": "https://huggingface.co/blog/voice-code-bench",
@@ -656,22 +680,6 @@
    "source": "Simon Willison",
    "summary": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this…",
    "published": "2026-12-01T23:59:01+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "datasette 1.0a46",
-   "link": "https://simonwillison.net/2026/Dec/1/datasette-2/",
-   "source": "Simon Willison",
-   "summary": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this…",
-   "published": "2026-12-01T23:08:10+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "ty 1.0",
-   "link": "https://simonwillison.net/2026/Dec/1/ty/",
-   "source": "Simon Willison",
-   "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of…",
-   "published": "2026-12-01T21:53:09+00:00"
   },
   {
    "category": "web3",
@@ -770,14 +778,6 @@
    "published": "2026-12-01T08:23:59+00:00"
   },
   {
-   "category": "ai_creative",
-   "title": "Japan's Hitachi Overhauls Design and Manufacturing with Generative AI and Knowledge Network; New Platform Cuts Defect-Handling Workload by 50%",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nM21QYTdZQzhndGtTMEMxV2NDaW1odjlLQm1UVTJnNEQxemNHcmdMVU1vbzhvOEhCV3NrTnlRRzctWXJmYnlIVDZVR1hILU5Iazl1NUh0TjYtcTh1TzJTaElxZzRYQ0EtWGJZV0lFcThrdTZtc2c?oc=5",
-   "source": "BigGo Finance",
-   "summary": "",
-   "published": "2026-12-01T08:05:00+00:00"
-  },
-  {
    "category": "ai_workflow",
    "title": "AI Agent Tools: Comparison of 17 Platforms",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Id21adEZYcW8tRkkwWDhVcXpLWWVWejFoWTQxX2ZaVHJveVhfNFpIQ3FuMHpuLTZxLXdlM2szS1pOeW1RSGt3emk5aVpDQQ?oc=5",
@@ -816,14 +816,6 @@
    "source": "Ars Technica",
    "summary": "",
    "published": "2026-11-30T20:13:36+00:00"
-  },
-  {
-   "category": "ai_general",
-   "title": "Anthropic, OpenAI CEOs Call for Reining in Advanced AI Systems",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVi1aMGdUdWc2TE9WMGQ5VW5GMHVrQnpld1NTWk5zelBmZjV5T053MDkyWjAzZHpiU2UtVjFFSGRKVkVZdzhpSUVzbVhwUUZVWGZnVWxXRUxUTjBYeFE0TzFxYW5tQWRNRWp4c0hjdjlOVzdMNU9wa0NqRUZZbFZHdXpjVGZUbkdDemp6eTNmdnFrcG5hNXBCYUVfZ0RGRWFHcEtQaHRCekFka09ueFVfOVRB?oc=5",
-   "source": "Bloomberg.com",
-   "summary": "",
-   "published": "2026-11-30T19:32:22+00:00"
   },
   {
    "category": "web3",
@@ -872,14 +864,6 @@
    "source": "CNN",
    "summary": "",
    "published": "2026-11-30T16:47:07+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "The ADM moment: Why privacy law, not AI law, will govern AI agents",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ3ZkWGY3OVpSRWpRc21aOUN6SEhmUmRaa245S2Z5aEZpcVpXaEJiWUNqblVPZ3RNM2p3SUVoczMzTGlRLTlqeGhRd3hjc2prVFR0eTJqcE5pWEIwN1JRcHBsMGtFRjV5WHFzUE5qbGRldTE3aG1JNkZod2MzdXN4dURub2JpNElaUnVSaEtKd0Y?oc=5",
-   "source": "IAPP",
-   "summary": "",
-   "published": "2026-11-30T16:21:10+00:00"
   },
   {
    "category": "ai_general",
@@ -936,6 +920,22 @@
    "source": "Dazed",
    "summary": "",
    "published": "2026-11-30T11:02:00+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "BPI and ABA Comment on Treasury’s Interim Final Rule for State Stablecoin Certifications",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ2o4QnB0b1JKREZLVGR5VUtYZkx0SDNmM2o5UHg0ZEU5c2UyamRWczFjNzMzbjlvbWVqaTdkZTB0Nk5fSG9JeUpFcU8yS0FrRjBidXBrNE1LaGFFa2FPTjk4cGdGMng4VE9RT2FMWm5ud29lLUZTcloyVHZVNWlTckxiVGU3eHd2QnM5TldZSXJGbXloYjl2YklOaFlnZzZhS3hWTXYxSQ?oc=5",
+   "source": "Bank Policy Institute",
+   "summary": "",
+   "published": "2026-11-30T08:22:00+00:00"
+  },
+  {
+   "category": "ai_creative",
+   "title": "10 Best AI Music Generators (December 2026)",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sU1dIbnVFRGxKQTBCelJ3anc2bG0zYkIyRXdMallQR0F4ZF9oWjRXTE9LSkhoVlRzNkxvMXpoNTZ0U1lSUEpXc0MtWEdiWGhWZjFyVlZuZmhQUQ?oc=5",
+   "source": "Unite.AI",
+   "summary": "",
+   "published": "2026-11-30T08:00:00+00:00"
   },
   {
    "category": "web3",

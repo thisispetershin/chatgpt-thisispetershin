@@ -1,6 +1,142 @@
 {
- "updated": "2026-12-08T18:42:59.061928+00:00",
+ "updated": "2026-12-09T05:54:11.293818+00:00",
  "items": [
+  {
+   "category": "web3",
+   "title": "Ethereum’s post-quantum testnet hums along for 18 hours and counting",
+   "link": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "summary": "Developers are testing whether the network can handle larger quantum-resistant validator signatures without slowing down block finalization.",
+   "published": "2026-12-09T05:44:07+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+   "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+   "source": "Simon Willison",
+   "summary": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the…",
+   "published": "2026-12-09T04:01:29+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
+   "link": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "summary": "Megaport acquired Latitude.sh, a major infrastructure provider for Solana validators, in November 2025 in a deal worth up to $300 million.",
+   "published": "2026-12-09T03:20:41+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "Anthropic restricts frontier AI models from code-breaking research",
+   "link": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "summary": "The restrictions also apply to vetted cybersecurity professionals and come days after Anthropic and OpenAI pledged to strengthen safeguards across their commercial and internal models.",
+   "published": "2026-12-09T01:27:31+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "The Datasette JSON API (Datasette Advent Day 8)",
+   "link": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+   "source": "Simon Willison",
+   "summary": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface…",
+   "published": "2026-12-08T23:58:28+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
+   "link": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "summary": "GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing.",
+   "published": "2026-12-08T23:35:03+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "Earshot: speech to text that stays on your device",
+   "link": "https://simonwillison.net/2026/Dec/8/earshot/",
+   "source": "Simon Willison",
+   "summary": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too…",
+   "published": "2026-12-08T22:38:00+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
+   "link": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
+   "source": "Decrypt",
+   "summary": "Matthew Prince reignited the debate over Bitcoin’s cryptographic security, drawing criticism from industry figures over his vague warnings and prompting a Community Note questioning the evidence behind his latest claim.",
+   "published": "2026-12-08T21:46:03+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "Nexo eyes 2 crypto exchange deals before year-end as funding tightens",
+   "link": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "summary": "The crypto lender is looking to buy businesses with established users and infrastructure as Bitcoin’s downturn squeezes the industry.",
+   "published": "2026-12-08T21:19:13+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
+   "link": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
+   "source": "Decrypt",
+   "summary": "A group of developers wants to give Bitcoin wallets a backup way to spend coins if their proposed new security system eventually fails. Existing holdings are a separate problem, though.",
+   "published": "2026-12-08T20:36:02+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+   "link": "https://huggingface.co/blog/allenai/specter3",
+   "source": "Hugging Face",
+   "summary": "",
+   "published": "2026-12-08T20:06:21+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "Google Launches Nano Banana 3, Taking on OpenAI and Photoshop With More Precise Image Editing",
+   "link": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop",
+   "source": "Decrypt",
+   "summary": "Google’s latest image model introduces editable layers, precise color and typography controls, and more as the AI image generation race shifts toward professional design and editing.",
+   "published": "2026-12-08T19:46:03+00:00"
+  },
+  {
+   "category": "ai_creative",
+   "title": "Let’s Glow SF is shadowed by allegations of AI-generated art",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQU1hc0VtdDBzZU1sSGpyektaZV9tZUhDSHNrOF9RQjlPbEJSUHJHbGU5QmFWbk4yRXlXNVlxZjduWE9Ia3Z3QW9fOUZSNlhXWFBzbjYtZ1NrMF9haEgtMmpoaFhTX1J3cmRIS2M2NWU4MDB4MlhWRExoWHpZVmJBSkZiaXdZbVlPU3Nn?oc=5",
+   "source": "Gazetteer SF",
+   "summary": "",
+   "published": "2026-12-08T19:46:00+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
+   "link": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "summary": "Ethena will launch a USDT lending business in early 2027 and expand its use of Tether’s gold-backed token in strategies supporting USDe.",
+   "published": "2026-12-08T19:36:24+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "Quoting Anthropic",
+   "link": "https://simonwillison.net/2026/Dec/8/anthropic/",
+   "source": "Simon Willison",
+   "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to…",
+   "published": "2026-12-08T19:17:25+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
+   "link": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect",
+   "source": "Decrypt",
+   "summary": "Markets are almost certain the Fed will raise interest rates on Wednesday, despite Donald Trump’s demands for a cut. For Bitcoin traders, the bigger concern is what happens in 2027.",
+   "published": "2026-12-08T19:16:03+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "Microsoft Wants Governments to Put Legal Limits on AI Development",
+   "link": "https://decrypt.co/384839/microsoft-wants-governments-legal-limits-ai-development",
+   "source": "Decrypt",
+   "summary": "Microsoft wants mandatory government testing of the most powerful AI models, restrictions on dangerous capabilities, and banking-style identity checks for cloud customers as concerns over AI and encryption continue…",
+   "published": "2026-12-08T18:36:03+00:00"
+  },
   {
    "category": "web3",
    "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
@@ -8,6 +144,22 @@
    "source": "Cointelegraph",
    "summary": "The rule outlines how retirement plan fiduciaries should evaluate alternative investments, including digital assets, without requiring employers to offer them.",
    "published": "2026-12-08T18:14:25+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
+   "link": "https://decrypt.co/384815/eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt",
+   "source": "Decrypt",
+   "summary": "Cryptography fears sent Bitcoin to its lowest level since January 2024, while traders cashed swings in silver and scandal-hit Nvidia",
+   "published": "2026-12-08T17:54:43+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM2pld1N6SVZ0R1d0MGVZMmFHZE5ta2dydmJpcHc4bXBLYWtnWThJNFNLTFRzUUtQTDE0TTd2NHVTbG5JclVxYXI0cUc3S1hyZllFSGdld0JqOGRoQ1hHemFhZGhUWTlVekFScTNncDJwcUlLa290LWNUMkZWY29HMXQ1U2hKbHNRbE1zdUdEQlh3VFZjendCRk40SDlIdw?oc=5",
+   "source": "The New York Times",
+   "summary": "",
+   "published": "2026-12-08T17:08:22+00:00"
   },
   {
    "category": "web3",
@@ -24,6 +176,14 @@
    "source": "Cointelegraph",
    "summary": "The US SEC’s proposed rules could make it easier for traditional financial firms to offer crypto services.",
    "published": "2026-12-08T16:18:59+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
+   "link": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend",
+   "source": "Decrypt",
+   "summary": "Bitcoin holders are sitting on record paper losses as the cryptocurrency trades below its 200-week exponential moving average for the second time this year, following a failed summer recovery attempt.",
+   "published": "2026-12-08T16:17:19+00:00"
   },
   {
    "category": "web3",
@@ -51,35 +211,19 @@
   },
   {
    "category": "web3",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": "2026-12-08T14:18:07+00:00"
+   "title": "MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
+   "link": "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us",
+   "source": "Decrypt",
+   "summary": "The self-custodial wallet is tapping MoonPay's rails to let people in Brazil and the U.S. receive salaries and client payments straight into a yield-bearing stablecoin balance.",
+   "published": "2026-12-08T14:01:02+00:00"
   },
   {
    "category": "web3",
-   "title": "Zcash poll sees near-unanimous support for quantum security measures",
-   "link": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "summary": "Zcash developers are accelerating efforts to protect the network against cryptographic threats, but disagree over ZEC holders’ role in determining security response.",
-   "published": "2026-12-08T13:43:40+00:00"
-  },
-  {
-   "category": "web3",
-   "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
-   "link": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "summary": "CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs.",
-   "published": "2026-12-08T13:30:00+00:00"
-  },
-  {
-   "category": "web3",
-   "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
-   "link": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "summary": "Partners can now integrate EURqi into their systems as Qivalis tests issuance and redemption ahead of public listings planned for early 2027.",
-   "published": "2026-12-08T12:33:11+00:00"
+   "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+   "link": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan",
+   "source": "Decrypt",
+   "summary": "The institutions are showing up for Bitcoin and so are ETF buyers, with the BTC ETFs seeing their biggest inflows since Oct 21.",
+   "published": "2026-12-08T13:18:00+00:00"
   },
   {
    "category": "ai_workflow",
@@ -90,12 +234,20 @@
    "published": "2026-12-08T12:30:00+00:00"
   },
   {
+   "category": "ai_creative",
+   "title": "ART(ificial): A Special Report from Artsy",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdEhwWVJjT3lqYVNOcUtNdDdPTmF4X0NILVJMbmJVYmVhVUZZUUdMUF9HVGh1SXRfOFgtbGFYMV9GTHplLUsyUTlDVnVISWNRQlJCdWtPVEgyUDFzX2FBS21EQU5FNmNvSll0Y1RxR08wOU8zNG9RZmVTZ0VfX1dWRzl6ZGdNOExEdDkzVVhTMXFzS0E?oc=5",
+   "source": "Artsy",
+   "summary": "",
+   "published": "2026-12-08T12:00:00+00:00"
+  },
+  {
    "category": "web3",
-   "title": "EU weighs KuCoin transaction ban in new Russia sanctions package",
-   "link": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "summary": "Austria’s financial regulator said Monday it had ordered KuCoin’s Austrian entity to halt operations to ensure compliance with EU sanctions.",
-   "published": "2026-12-08T12:11:06+00:00"
+   "title": "EU Proposes Ban on KuCoin in New Russia Sanctions Package: Report",
+   "link": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report",
+   "source": "Decrypt",
+   "summary": "The European Commission says KuCoin has been \"significantly frustrating\" sanctions, a day after Austria's regulator halted its EU operations.",
+   "published": "2026-12-08T11:59:29+00:00"
   },
   {
    "category": "ai_creative",
@@ -103,15 +255,7 @@
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZlhobnQ5dDAtOExuOEZveTRpb051bXNYeVBaZkZxNktIdE5TQlB3aHRBMzJ3MDFIMWYwcUxVMW5YRDJhdEdDbkhLX21sTEZsT0FOdlhhVFZrUXVGdWhuOU5Pd1BKcHMzTlpMMk4xUVhGbEFueEFLdXJaMWdJd2diMWZ6ZnlPSy1GTXJqaDA4aUFaU011V3dZRV9TNGUtWlFDaHFxeDBRLVFCb1RRaE9MM1BKXzV0WmRGNW5IR0V6bFRJdEM4NEE?oc=5",
    "source": "The Hype Magazine",
    "summary": "",
-   "published": "2026-12-08T11:47:51+00:00"
-  },
-  {
-   "category": "web3",
-   "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
-   "link": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "summary": "Yuga Labs said a patch passed initial tests and was under external review ahead of ApeChain’s planned restart, a week after the $9.9 million exploit.",
-   "published": "2026-12-08T11:00:47+00:00"
+   "published": "2026-12-08T11:30:13+00:00"
   },
   {
    "category": "ai_workflow",
@@ -122,6 +266,22 @@
    "published": "2026-12-08T11:00:00+00:00"
   },
   {
+   "category": "web3",
+   "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
+   "link": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
+   "source": "Decrypt",
+   "summary": "The Bitcoin wallet manufacturer said nearly 8,700 email addresses were exposed, but its app, hardware and users' keys were not affected.",
+   "published": "2026-12-08T10:52:16+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+   "link": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
+   "source": "Decrypt",
+   "summary": "The AI-discovered flaw does not require a quantum computer to exploit, though its severity and which curves it affects remain unclear.",
+   "published": "2026-12-08T10:12:57+00:00"
+  },
+  {
    "category": "ai_creative",
    "title": "Researchers develop DentalGEN for crown design",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdzhtSFl3bE9pTm51T1NvVFNOSkNBLVU0OS1YVkZMYzZvTlU3VTBMNDB2NnZ1YU5fT3h4RG9KSE5jYkJXeEFLd0NCNlUtTWQxZjBDWTgwenZHNXQ4aGlobjNjUER6YXJGejBOc0x1LXF6aU15ZVBqNDJFRmFuYXd6aGN3M3pobTFyNTZZVEdJRnhzUE9qMkk5bklyLVZPWUFGTGtYc1NQVFR6LWM1?oc=5",
@@ -130,12 +290,28 @@
    "published": "2026-12-08T08:12:27+00:00"
   },
   {
+   "category": "web3",
+   "title": "Ethereum Price, ETH to USD, Research, News & Fundraising | Blockworks Intel",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWOHpob09nb0ZlWXRkbDNRZDVXRElrdjFWV1NOeHVrMnNOeFpfRFRNRDZJeVp5Zmt4SEp4QS0tZjRzR2lSTzJ0ajFWNE5BbkJ1WVVEakYxQQ?oc=5",
+   "source": "Blockworks",
+   "summary": "",
+   "published": "2026-12-08T08:00:12+00:00"
+  },
+  {
    "category": "ai_creative",
    "title": "7 Generative AI Trends That Could Reshape Your Work In 2027",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeWk3clEzSGRRbW95QU4ya3o3a2F1T1lJRjVtTmR4LWxUUTUyUDM3U3NfNm1sX28wQUhGYTB0OUNlbnJBUHFBTlE3YU1nTEF4VGY2YUp3c3c4VmFCc0czWEgyU0t1WXJ4NEpZcEtRNjZ5Q21LaXBqWWhwV1lrQXY3TDlGN0JfaDhMdG5Rc1drYVFXNDBJRlBYUkxWYlRtbVVTTWF4bm5FT19oTGNncDNsSWVR?oc=5",
    "source": "Forbes",
    "summary": "",
    "published": "2026-12-08T07:21:36+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "Harden-Runner Now Monitors GitHub Agentic Workflows: See What Your AI Agents Actually Do",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY1JhSmM0QW1sZUtvTTZsNmQ1cTBKZy1PdWk2NHBRc1VXUFZialp1MG91SGNVMjJjbmJ5WUpZaG1hdWR4YTlrNlFXLXI0c2g5THh5UVRILU9faTZOR0lSOUpXWDdWWDJmamNpdjZSblBWR2RNVy1aUGJFNTlMOVRqRDBMTWlES1E?oc=5",
+   "source": "StepSecurity",
+   "summary": "",
+   "published": "2026-12-08T03:50:16+00:00"
   },
   {
    "category": "ai_workflow",
@@ -162,6 +338,14 @@
    "published": "2026-12-07T23:13:40+00:00"
   },
   {
+   "category": "web3",
+   "title": "Buterin Casts Doubt on Safety of Ethereum's Cryptography",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM3FFY3JBUGdSOTdpMGppbGRTSEVSOEl3Tk9EdVZuOUxwXzlZQTN1M2hHYkc3eVJZM3BXZ2JiYzYzNHdkS25iVmpDVmx5OWF2dVUwUjZzTHJwaUxSUGxpOEJMMkNxMEhMaTFQMUtSQ0NmbTctenV3UFp5TmtVZGMyNHVSdnNXV3M1aENSczJWblhtWDJ1UmFRMWJ0RVo3UzNLYS1MdEFxZXJpdDNjdks2Z0dVbWdES0k?oc=5",
+   "source": "Gizmodo",
+   "summary": "",
+   "published": "2026-12-07T22:28:46+00:00"
+  },
+  {
    "category": "ai_workflow",
    "title": "A web app for running live transcription through Cohere Transcribe 2",
    "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
@@ -179,14 +363,6 @@
   },
   {
    "category": "ai_workflow",
-   "title": "Graduating AI Agents: The Data Access Question Every Leader Needs to Answer First",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVm81eDkxbzZhVFJkLVRpMW5VZ1d2cGc3SldkR254bk5hM0JrcDcxd2RnekpFTEkyZDdHSzA5cEI2MEx0WDJ4QnVYcjQ3RFJacmoycFBZLXEtbTZrYVgzUTRlSkpRaWF5dkI3bTlWVTZQck5Sdm1vdVRYdzVYMy1aeWg4cW5paEo1eDIzYzQ1alpwVjRoTnZXb3Z1ZnRuMDNxcnZ5SGVKVTZNUllxczZMeFJWeF8?oc=5",
-   "source": "Harvard Business Review",
-   "summary": "",
-   "published": "2026-12-07T19:29:57+00:00"
-  },
-  {
-   "category": "ai_workflow",
    "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNd0xOMTQxTVBBS2VXRXVIbE1zWjNKS1FHZ0FCX2ltZkdhMjg0VjBnVmt6VHk2MjhFdHpxLXhBaThCM0w1NU1DUXJEcXd6ZGNtbFJxcU1ldkI2Y0dYYjZtdkIzc3ZBMF92bXlsNTFwWlFSby1YZEFkelJpUXM5bFJnQjZfT29TdUtPWHdGMDF4aHVLSzNzT0lvOXN4OVdVMnNhSlo5Y3N0LTVWYmZsSW1Ka2trczlhYnpOTVJqOGQzb2luVEcwMlNDWl91VXVDQjNJbGlIbg?oc=5",
    "source": "Engineering at Meta",
@@ -194,12 +370,12 @@
    "published": "2026-12-07T17:05:33+00:00"
   },
   {
-   "category": "ai_workflow",
-   "title": "Unify multi-service authentication for AI agents with AgentCore Gateway | Amazon Web Services",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUHBXM2RHcEpTTlIyNGg2R3ViU3pXZTFRUTg5MTRrV0M5bXlHc3NCRW1rTUNOdjN2WUxZOXRTYkZwWk5ERkt5OHZhZ3BsT25SSEZzOGtNWVFlNU5zeTBUQWdiSzhZRXJrdm56N0NZOGNyeFZ5MERyVDcxOTUxSzhiUENPLXFtaHR0djFWNV9DdXNPeTBqMTR1ZFJuNm8tQUhOR3dLM3c2aERyZ2tPcFl5UGlpRWNsQ3U3OEE?oc=5",
-   "source": "Amazon Web Services (AWS)",
+   "category": "web3",
+   "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUHBYd3BqMXM2R3NkRW9sWnRMMTNiX2JpS3BGYXFTUnVPdFlXYXZOSWMwV3plMDNyMVdGbFN3MGpkajl0TWhRbVdlN3ZObE1KMVJoNmlvaENhNFBzUWMtS3EtcktMakotUHh6ZktuNDA2Vkp3bXlfWm9pQmhuM29STjA3ZUMzQmhOZ081aEhJbXE?oc=5",
+   "source": "Yahoo Finance",
    "summary": "",
-   "published": "2026-12-07T16:54:18+00:00"
+   "published": "2026-12-07T16:25:06+00:00"
   },
   {
    "category": "web3",
@@ -290,14 +466,6 @@
    "published": "2026-12-07T00:00:00+00:00"
   },
   {
-   "category": "ai_creative",
-   "title": "YouTube Music to stop paying subscription royalties for fully AI-generated music",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT3d0VTBJejcyYXBrQkFCdWR3amVuOFcwWUExblVzb0ZERHFUNjh4ZGJsX0dxYktlcDhFZGtNWmZ1SWJZdUsxMk42QXFwUzRIWVRDdzdVbm40NFZOa3EtaUEzcVlFajh6S0txRWo2WWpsclRSQjc1bGxaSkN3SzR0TkdWdkNCVDhaYmFkd2RwX1dlSjRFVUVOZ19MSUpsV1Q3T2IxNUlkaWw4R09mdXc?oc=5",
-   "source": "RouteNote",
-   "summary": "",
-   "published": "2026-12-06T21:40:58+00:00"
-  },
-  {
    "category": "ai_workflow",
    "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
    "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
@@ -311,7 +479,7 @@
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX3ZqRkZfWUw5X3dBbVVkUzh3NGVXTXdrOEIwOVRGUHdTeTRaaURSWS1DYVA3aXdUREVFeTM1ZnF0Mm91bzJTb0R6OWR3a0VwaFBPQmFqeVRuQjdrUFZSSFpmbjMzSGZEX2xCeE84c3A2Q3dpRnlEcVZ5MFhLVUE5b0lwUml2eWFacWZDVHJsaVh5VVJMZjZRdmlNSWlkQW1Wa2Rkb3Jn0gGrAUFVX3lxTE9RRnJFaXBvLVJUT0NMMXRtN0JscFBCQTIzRHlQUFdYMjJ2bnZkQ080WGZQYUtqTGNaZTZidWljbFhnNklKVGFaWXBLbXdtV0xkOTlYcnhFOUxMYU1vUnJMclpyR21nYTBLUDh5UURFTy1MbGRUQThiWXNLSVVMWkZJQlpwWTNJQUpGM3dyVGNHZmp6Y0E0R29FaWtkd25sczZ0RktJRTRXcGVkNA?oc=5",
    "source": "ABC News - Breaking News, Latest News and Videos",
    "summary": "",
-   "published": "2026-12-06T19:58:54+00:00"
+   "published": "2026-12-06T16:38:40+00:00"
   },
   {
    "category": "ai_creative",
@@ -330,28 +498,20 @@
    "published": "2026-12-06T14:12:06+00:00"
   },
   {
+   "category": "ai_workflow",
+   "title": "The $2,500 AI Automation Opportunity Hiding Inside Small Accounting Firms | by Mubashar Ali | Dec, 2026",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSndvNDd0dUFIbnZiSjZHSEVZUWVoUTE3WnFBUHRPbm5EUkk5MTB5MjRNeU94dlktaTdpS1M3bk5SaXh1eUJxaTV0TlBWX2NWOXA4NGs3NmZyUkdXRHUxeVRJejVmRzAwWmxOb3Zab0NoQkhoZENyMzFDNXh5b3MyZXZOSFB2ZGR0bFMwUVJtOFRvNXUwQnJJM3M4azIyMmpmTVFGTjhwcjNtaG5WR2NFYy1yM0tBLWhSNk1PSm9sZ1Q?oc=5",
+   "source": "DataDrivenInvestor",
+   "summary": "",
+   "published": "2026-12-06T13:18:12+00:00"
+  },
+  {
    "category": "ai_creative",
    "title": "AI-generated song hits #1 on pop charts as South Korea’s music industry confronts a new reality",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVHg5cXYxRGZqa1NzdkJEZjUwNFdZSFBIcU9qN09WRjZRNWdycmthc3haLWFjMEU2UlBCV0I0MnNjR2ZMNTVIZTV1RW01bTRHbG9hRTFscV82M0J3OVIzRWpOZ1RCenI5NmlTa2FpclZEb3hxSWdHeGNxb3F4c19wV0czVGo3bUx6NFFWZjNRLXNsR0tEcHFnc09IbDhiNjhZSUp3TUNaUU8zRnhTTkYtb05vZHhFdEUxSXRhMnFHdjM3NllkR01iaFdFM29NaDg?oc=5",
    "source": "Milwaukee Independent",
    "summary": "",
    "published": "2026-12-06T11:00:40+00:00"
-  },
-  {
-   "category": "web3",
-   "title": "Ethereum Price, ETH to USD, Research, News & Fundraising | Blockworks Intel",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWOHpob09nb0ZlWXRkbDNRZDVXRElrdjFWV1NOeHVrMnNOeFpfRFRNRDZJeVp5Zmt4SEp4QS0tZjRzR2lSTzJ0ajFWNE5BbkJ1WVVEakYxQQ?oc=5",
-   "source": "Blockworks",
-   "summary": "",
-   "published": "2026-12-06T08:00:12+00:00"
-  },
-  {
-   "category": "web3",
-   "title": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat?",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMjZFUTRkbUxvNTRpNV9OMGNMS3E4QUdBc3lsbEV3dWJLNUYyRXJrSXpmT1BQWkRmcVQ4ako4Sko0RnI5eXJKY3lpNmFSclVlWVpxOUYwSEVTNDRScUsyZFJEYndmbDJCZGk2Nl9FdXB4bXFxNWNVMHZ1enFORDNObHNyYkhDTS1pSGhzeHhtVG1FdGxwSERHQTlxbw?oc=5",
-   "source": "Yahoo Finance",
-   "summary": "",
-   "published": "2026-12-06T03:46:00+00:00"
   },
   {
    "category": "ai_workflow",
@@ -394,28 +554,12 @@
    "published": "2026-12-05T13:32:45+00:00"
   },
   {
-   "category": "ai_workflow",
-   "title": "Quoting Lawrence Lessig",
-   "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
-   "source": "Simon Willison",
-   "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the…",
-   "published": "2026-12-05T06:14:18+00:00"
-  },
-  {
-   "category": "ai_creative",
-   "title": "Georgia Tech Researchers Show How to Design More Accessible AI | Newswise",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbFR6LXZmTlg5WWM5dHZnbkhsVlhsU0tjNXZNamRKeGNvYzNVRWRlUmhOWTQ5QXE1dFhjbERSTmNGMDZicngzSHFBc19yNVNGYW9veGRKWTBqTlBMWlhvNlNZTGpNUUJOR2g1R0lmVnIzY2dJMTV2UWI4b19RV1lkcDJvN05qbEZZYTYxcnRoSVFBY1E1SXdhRGo2aF_SAZwBQVVfeXFMUGxUei12Zk5YOVljOXR2Z25IbFZYbFNLYzV2TWpkSnhjb2MzVUVkZVJoTlk0OUFxNXRYY2xEUk5jRjA2YnJ4M0hxQXNfcjVTRmFvb3hkSlkwak5QTFpYbzZTWUxqTVFCTkdoNUdJZlZyM2NnSTE1dlFiOG9fUVdZZHAybzdOamxGWWE2MXJ0aElRQWNRNUl3YURqNmhf?oc=5",
-   "source": "Newswise",
+   "category": "ai_general",
+   "title": "OpenAI perplexity shows a trend break, but we don’t see this in agentic capability measures like ECI and MCI. We present a possible reconciliation: models differ in their ability to utilize multiple…",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ0Q3Vlp2MEZieTZ4SFV0UVBkYXdTUHpCcmExUmg4c19UZU5qR1B6eWhYcGVUb0RUajdPV1NpM1U1MWFTckJlbUdrM2o1Ujc0blVsTFZXV1hTUW15WkNfV0FTeHNmUGFuX2VDQUhaMlFDYlBUZ0NZSzgwaEQ5OURXenJ0c3NDUVFWdENXS19B?oc=5",
+   "source": "METR",
    "summary": "",
-   "published": "2026-12-05T01:30:00+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
-   "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
-   "source": "Simon Willison",
-   "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent…",
-   "published": "2026-12-04T23:54:46+00:00"
+   "published": "2026-12-05T08:00:00+00:00"
   },
   {
    "category": "ai_creative",
@@ -426,12 +570,12 @@
    "published": "2026-12-04T23:38:51+00:00"
   },
   {
-   "category": "ai_workflow",
-   "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-   "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
-   "source": "Simon Willison",
-   "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and…",
-   "published": "2026-12-04T23:34:10+00:00"
+   "category": "ai_general",
+   "title": "Anthropic and OpenAI’s AI models are highly vulnerable to Chinese hackers: report",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcGZyVW5Uanc4bXBBLVJBalJHZWZTSmkzV0pCLXNSN2dWWE9MeE1iMFR3RzZLdmUxa3Q2RHBhYjl6a0x1NzBvSDBIQmx5Q3FPR0NKcW5FZUtyS0ZMZ2NiU2l3bFV5a1c1MUFpQWhFUVBWNVY0cUdvajJkRTZ2TE40MVRIMUV5VUdXYTJrZHdYczRLLWlIdlpMTU9xMVRaNHZjNnNyMFdJYzBGNjY5LUg0YjVnYmZQN2VGREtR?oc=5",
+   "source": "New York Post",
+   "summary": "",
+   "published": "2026-12-04T23:01:00+00:00"
   },
   {
    "category": "web3",
@@ -445,7 +589,7 @@
    "category": "ai_creative",
    "title": "How we're protecting and rewarding artists as AI changes music",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85aVFwUXhvTjVfNUxnZEQ3VF9nT1RfNXlaUHBuY19NcktJT1NBemFiaFlqaUxlQ2Z0dWdOT0pUV0kzd2U1UjRxcXBENTBvMlM4LU5oM2x3a3VlNERnNlVhYlUtd090YjVUaFdsSnhFOEp2SjhONDVSLUJseVBVQQ?oc=5",
-   "source": "YouTube Official Blog",
+   "source": "blog.youtube",
    "summary": "",
    "published": "2026-12-04T22:10:21+00:00"
   },
@@ -464,22 +608,6 @@
    "source": "Variety",
    "summary": "",
    "published": "2026-12-04T21:43:00+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "Post-quantum encryption upgrades could fall to cloud AI agents",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOUwyUktfMDFqUnQ4X3pSYzNua3lXdFdNR1lrbDhsbmlGNWhYamlvcXpnYWRpRDZ1TENJTDJrY0t0MEsySXFONDY2OXBralZvaG5nZVZzMUJfenluR2ZXUk1PaHBVdnVnQWk4TXVJa3BITkpnd29YbHk1NFYwNDFoWnBTWGZDR2hjTUpxa0tsM0p5Z1pjeFhHUElOanRaX0lnbnlTdHdCR1NYMjlC?oc=5",
-   "source": "SiliconANGLE",
-   "summary": "",
-   "published": "2026-12-04T19:41:00+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "November sponsors-only newsletter",
-   "link": "https://simonwillison.net/2026/Dec/4/november/",
-   "source": "Simon Willison",
-   "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering…",
-   "published": "2026-12-04T18:48:52+00:00"
   },
   {
    "category": "web3",
@@ -504,6 +632,14 @@
    "source": "BioPharm International",
    "summary": "",
    "published": "2026-12-04T15:56:08+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "AI agents are ready to act. Is government ready to let them?",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KQnFfalpKd1hwdVNVWkVYbl81R3dMb2JsXzVNVnpkRDlCVzVzcG1BY0FZSHVoeG9HcFp1cTI1dVFwR0Z4ZVJGdnlUUURzT0Z3QlJlMmRBcHhzT1V1RVc3SjNLQUZXRTVCUHV0OXB6TFNITGYyOGc?oc=5",
+   "source": "FedScoop",
+   "summary": "",
+   "published": "2026-12-04T15:39:55+00:00"
   },
   {
    "category": "ai_workflow",
@@ -563,14 +699,6 @@
   },
   {
    "category": "ai_workflow",
-   "title": "Aschenbrenner's letter, OpenAI's hard raise and ElevenLabs vs Stripe: Lemkin & O'Driscoll weigh in",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbFZhSy1hYkVHaGRfMU1iNGxUajZtdTdDUGFSaGRva3AtLUVGaTZpU1FpSzFrYnBJbmo1dlgyVzdwaE1hTWIyZnVDR3ZsUGhqQVpoME04LWNrdFBVY2xyMkFnc3lFMXI1ZDdWVXQtcWhpN0JoUEsxLU1SbFZrT2o4Z012X3EydXlaMk1sZ3E1cmppTXhKRENZWEx2T3h6Q2Z4YmRad2ZzU1VJZUNqUEhQeU53cVlNVGgwLWxCU3ozd3hReHZkb1c0?oc=5",
-   "source": "Dealroom",
-   "summary": "",
-   "published": "2026-12-04T07:24:14+00:00"
-  },
-  {
-   "category": "ai_workflow",
    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
    "link": "https://huggingface.co/blog/qwen4",
    "source": "Hugging Face",
@@ -584,14 +712,6 @@
    "source": "Anthropic",
    "summary": "",
    "published": "2026-12-03T22:45:34+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "20VC x SaaStr: Leopold’s 167-Page Comeback, OpenAI’s $1.25 Trillion Problem, ElevenLabs vs. Stripe, and Why Refounding in 2027 Is Late",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOamhMNG1lTDhoWktNdFdaZGlwTDY3MGdmaHZqSDc4VzJHbGNKaUdha1ZfM25XU3NqcWYwOU5DYlpXVVBTNUlMNG81Q0RkMkZZX2t5bV9yLTN5YzNiTUhnQmk1emwzUG1tWDBhelZhX1VhWXlxbXpxZVVoYXZmNGJEdnVBak9RODJpM181ZS14NHFlcjRNSkVrQ1Q5eEFQLTd6Xzh4SVdpVTYzYTN0cXFNWnIwd3JTSWpNQ0pwOHZnSGRFZmVxdEg3TkVDY21NemVLWWtDLTFBZFlhejBEYV9FZEpMNUQ?oc=5",
-   "source": "saastr.com",
-   "summary": "",
-   "published": "2026-12-03T21:13:12+00:00"
   },
   {
    "category": "ai_creative",
@@ -610,6 +730,14 @@
    "published": "2026-12-03T17:19:36+00:00"
   },
   {
+   "category": "ai_workflow",
+   "title": "OpenAI's $45 Billion Burn Meets a Private Market That's Running Out of Money",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03LTF5SThncmI0cm44cmJ3VUVmcUtWdG9Kb1RMZEItOFcyUEN5UnplcEJQNFlZWHpRSjFwYThCR2FtRWhSNVZqeEVDY2doaEEtOHQzb0VvZG5XaEk?oc=5",
+   "source": "BigGo Finance",
+   "summary": "",
+   "published": "2026-12-03T17:08:00+00:00"
+  },
+  {
    "category": "ai_creative",
    "title": "The 10 Biggest AI Music Stories of 2026",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSEtVVHgzQjIxdjIxdnVsbjF0YTZjeFdBTWNydHpHU0xwLU1jdWJ0eWgzR2ZkUjBFWFd0MFREODVZVTFIRUxPcHBnX0lJVlJlMVdkZXk3Q1VVLUpIUFBjNlVrZEJmY3NvNWJDbEpRdEEtTkZqSXVTZy0ta2tNd3BaeGx1YWtZdnFHZWR3QnZjTjAyZVRE?oc=5",
@@ -624,14 +752,6 @@
    "source": "Inven Global",
    "summary": "",
    "published": "2026-12-03T15:58:09+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-   "link": "https://huggingface.co/blog/allenai/molmo3",
-   "source": "Hugging Face",
-   "summary": "",
-   "published": "2026-12-03T15:55:32+00:00"
   },
   {
    "category": "ai_general",
@@ -662,6 +782,14 @@
    "title": "How to build an AI workflow in n8n: Step-by-step guide with 4 examples",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53b1lNb2Q2RjkzbEpDSUVGTFRCSkpObzUyWWZsZko0VjlvVWhEUnU5ZVY2YlE2Znp6cDFaVHM1ZGxUUm41RzREaE52bWJvNFJhMlRudEh1cFc2LTZlYlhhN3hDM1lueUVld2VrVm1NeURYeHZqb3Z4SGVUblc?oc=5",
    "source": "Hostinger",
+   "summary": "",
+   "published": "2026-12-03T08:00:00+00:00"
+  },
+  {
+   "category": "ai_general",
+   "title": "Anthropic | History, Controversies, & Claude AI",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41Q1h2QkF0SGRpMFZSMVN5al9RNkhQLTR4MDc0cHJNbndmdndTbHE5cGswRFk4SS1JbVhmXzdWNm5KRDlJa3FiUkt6T01MZUNiTjhON2R6cFJtQQ?oc=5",
+   "source": "Britannica",
    "summary": "",
    "published": "2026-12-03T08:00:00+00:00"
   },
@@ -763,14 +891,6 @@
   },
   {
    "category": "ai_general",
-   "title": "Axios: Anthropic Staff Doubt New Models Can Be “Safely Released.” That’s a Growth Problem for Anthropic",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVFIxX0ZwX0N3dDFCUld6TGdETnlVMUk1c2ItMm1SVm8zQkMtcVc0LURsRFQ3Nm9OVXBxQnVnYXkwSnlWUnd4R2hRV2h5ZS1mb24tQjBoMkhUTU9kR3BxdEZ5dS1POV9JV3dNWjZpc0JLMlhMTXZUS05EQ3VwNkFsM2JJZmx5OEFxSWhXdVllRkZlbHg1a0l1OXRiWk5KWUhzMURCV05CdGxER0JpYUVrb1NIS29iU1VZTUFucXZ3R3hNdw?oc=5",
-   "source": "TIKR.com",
-   "summary": "",
-   "published": "2026-12-02T11:56:28+00:00"
-  },
-  {
-   "category": "ai_general",
    "title": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ1NEXzRQcmU1YmhnRmRudEJqamhWS2ZzQVI2anpWalExdW9VT1ZGQ2VKS0tGeWhsQmRLeWNRcWRhRVEtS3BVd1pYZEpISVhwTkdlc29taXFYd25XeVdxZVZSSVlIYjFiU0dtWEg3MzluZW1ZclVNUGhielNJRWlDTk13LWNpUlRQWGtiUXhFM2htdXZ4S1VCQXFuYmxSS3ZiR2M3Tk96b1E2RURiZnF5Rk5mRGFmMnIwY2lRUGtTY2dzODZJTlE?oc=5",
    "source": "CoinDesk",
@@ -810,30 +930,6 @@
    "published": "2026-12-02T00:00:00+00:00"
   },
   {
-   "category": "ai_general",
-   "title": "Amazon unveils new open-weight AI model, faster chip at annual conference",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTA1VDkyWkIyNExZTjVoaGNHVWhuT2EzMUFfdU1ybHFiU19tNEltR1p4MG45RW5oU1VoSFlaSDFOTzZhVE5xTXEtbE0tek9QSFFuUlF0XzN4N1FIV2VSZEstUVJUa2RFN201aE1hT0RZa0FBN1lJRHlJNFZfaDBaVEIxSXFuOWE1cGtESTVvdlByWjVYMnFUX09ITWpDSTBIcXBLZmdjTlE5NlA0aDRidXNxTS03blhTajYtUkpDNm5HWWtUNHdMUjB3?oc=5",
-   "source": "Reuters",
-   "summary": "",
-   "published": "2026-12-01T21:01:31+00:00"
-  },
-  {
-   "category": "web3",
-   "title": "Trump’s Stablecoin Slow to Comply With the President’s Own Law",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTGtXbTNKNGZTenZKZF9URlU1QW1ZVkJEQ205bU01bkFtVm1OWEZaTjJpc1FickZRM2dtRGVzeDZCSWYyMVhyeDBMVTlXTUlycEhhWFVHQ3RKZDNGTDBCa1ZqUFJDUWRDSjZic0hVdjhyYUdWQ2NQeXI2RHNEa0FPUXlKMExjQnpCSm9tdlpxdkJ6aWc2anhtSjFOQllHWm4wYmI5Y3ZnYU5XS0t6LUNZTldUQQ?oc=5",
-   "source": "Bloomberg.com",
-   "summary": "",
-   "published": "2026-12-01T20:55:54+00:00"
-  },
-  {
-   "category": "ai_general",
-   "title": "Anthropic pauses widespread release of new advanced AI models",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUmZ4YlhCN0tMdk1fSkx5NGowNzQxN08ya3JHTFN6ZjZZTnc3NjNYdmg1dFFjbl9UYnFtZU94dFVXRXQtTkFQSTJSLXJyNjZWdUpLUTNWMF9WamgzZjdQY0NuTk5ZQkdxYmpjZmFNRl9ISzdJN1VaQkZsR0FRV2VzbFFXZHlfVGxndHZUSHBFSWdkT3R4N0E?oc=5",
-   "source": "WORLD News Group",
-   "summary": "",
-   "published": "2026-12-01T20:53:00+00:00"
-  },
-  {
    "category": "ai_workflow",
    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
    "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
@@ -867,7 +963,6 @@
   }
  ],
  "errors": [
-  "CoinDesk (web3): HTTP Error 429: Too Many Requests",
-  "Decrypt (web3): The read operation timed out"
+  "CoinDesk (web3): HTTP Error 429: Too Many Requests"
  ]
 }

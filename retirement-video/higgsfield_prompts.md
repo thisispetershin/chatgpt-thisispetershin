@@ -1,260 +1,266 @@
-# 신용남 교수님 헌정영상: Higgsfield 장면별 프롬프트 v1
+# 신용남 교수님 헌정영상: Higgsfield 장면별 프롬프트 v2
 
-> **v1 초안:** `[대괄호]`는 답변 받으면 채울 부분입니다.
-> 프롬프트는 영어가 결과가 더 좋아서 영어로, 설명은 한국어로 썼습니다.
+> 프롬프트는 영어(결과가 더 좋음), 설명은 한국어입니다. `[대괄호]`는 아직 확인이 필요한 부분입니다.
+> **스타터 플랜 기준:** 크레딧이 한정적이라 컷마다 우선순위를 붙였습니다.
+> - ★ = **영상 생성** (움직임이 꼭 필요한 컷)
+> - ○ = **이미지만 생성**하고 편집에서 줌·팬으로 움직임 처리 (크레딧 절약)
+> - 처음엔 ★ 컷부터 만들고, 크레딧이 남으면 ○ 컷을 영상으로 올리세요.
 
 ---
 
-## 0. 전체 구성: "마지막 강의 날 아침"에서 시작하는 회상 구조
-
-몰입감을 위해 단순 연대기 대신 **액자식 구성**을 씁니다.
+## 0. 전체 구성
 
 ```
-[프롤로그] 2026.12.14 아침, 마지막 강의 들어가기 직전, 빈 강의실
-     ↓ 칠판 앞에서 눈을 감는 순간 → 1990년으로 플래시백
-[1막] 1990 다섯 식구 → 이대역 (1990–2001) → 동대문의 밤
-[2막] 동타닷컴 (2001–2004) → 가족을 떠나보냄 → 홀로 남은 시간 → 교수 (2004)
-[3막] 딸의 결혼 → 아들의 결혼 → AI 패션 박사 (2023)
-     ↓ 다시 2026.12.14로 돌아옴
-[클라이맥스] 마지막 강의, 기립박수, 가족 등장
-[에필로그] 캠퍼스를 걸어 나가며 '세 번째 문'으로
+[프롤로그]  2026.12.14 아침, 빈 강의실에서 눈을 감는다 → 1990년으로
+[1막]  1990 이대 앞 'E-space' 오픈 → 동대문 사입의 밤 → 1992·1995 다섯 식구
+       → 1997 힙합 양복 대박 → 2002 붉은 악마 티셔츠 대박 + 동타닷컴
+[2막]  2003 공항 이별 → 기러기 아빠 → 2004 교수 → 2006 안경 → 2008 재회
+[3막]  2019 딸의 결혼 → 2021 아들의 결혼 → 2023 AI 패션 박사 → [연도] 할아버지가 되다
+[클라이맥스]  2026.12.14 마지막 강의, "응, 인정!", 기립박수
+[에필로그]  빨간 신발로 '세 번째 문'을 넘는다
 ```
 
-- 현재 **30컷 × 5–6초 ≈ 3분 + 엔딩**이며, 답변을 받으면 에피소드 컷을 더해 **4분 안팎**으로 맞춥니다
-- 톤: **실사 시네마틱** (한국 영화/드라마 색감, 35mm 필름 질감)
-- 연대별 색 보정
-  - 1990년대: 따뜻한 필름 그레인
+- 33컷, 약 3분 40초에 엔딩 카드를 더하면 **약 4분**
+- 톤: 실사 시네마틱 (한국 영화 색감, 35mm 필름)
+- 연대별 색감
+  - 90년대: 따뜻한 필름 그레인
   - 2000년대: 약간 차가운 디지털
   - 2020년대: 깨끗하고 밝게
+- **시그니처 소품: 빨간 신발.** 패셔너블한 아버님의 상징으로 매 시대에 등장하고, 마지막 컷에서 문을 넘는 발로 마무리합니다.
 
 ---
 
-## 1. 캐릭터 바이블 (모든 컷에 동일하게 붙여넣기)
+## 1. 캐릭터 바이블
 
-> Higgsfield **Soul ID**(캐릭터 학습)에 아버님 실제 사진을 학습시키면 얼굴 일관성이 확 올라갑니다.
-> 그래서 사진이 가장 중요합니다 (질문 1번).
+### 얼굴 일관성 준비 (가장 중요)
+- 가족사진 속 아버님 얼굴을 **잘라서 참조 이미지**로 씁니다 (Higgsfield 이미지 생성 시 Reference/Character 업로드).
+- **Soul ID**(캐릭터 학습)는 사진이 여러 장 필요합니다. 휴대폰 앨범이나 옛날 앨범 사진을 휴대폰으로 찍은 것이라도 **10장 이상** 모으면 정확도가 크게 올라갑니다.
+- 젊은 시절(1990년대) 사진이 한 장이라도 있으면 그 시절 컷에 따로 참조로 쓰세요.
 
-| 시기 | 붙여넣을 캐릭터 설명 |
+### 아버님 (1963.05.31생): 시기별로 그대로 붙여넣기
+
+| 코드 | 시기 (나이) | 프롬프트 |
+|---|---|---|
+| `{DAD-90s}` | 1990–1999 (27–36세) | `Shin, a slim Korean man in his late 20s to early 30s, thick black hair slightly long for a man, covering the ears, soft side-swept bangs, gentle eyes, no glasses, fashionable: bold floral-print shirt, slim trousers, red sneakers` |
+| `{DAD-00s}` | 2002–2005 (39–42세) | `Shin, a slim Korean man around 40, thick black hair slightly long for a man, no glasses, stylish: floral or patterned shirt, red sneakers` |
+| `{DAD-glasses}` | 2006–2018 (43–55세) | `Shin, a slim Korean man in his 40s–50s, thick slightly long black hair, thin-frame glasses, stylish patterned shirt or smart jacket, red sneakers` |
+| `{DAD-now}` | 2019–2026 (56–63세) | `Shin, a Korean man in his early 60s, slim with a slight belly, thick slightly long black hair with a few grey strands, thin-frame glasses, warm gentle smile, stylish: white shirt or floral shirt under a smart jacket, red sneakers` |
+
+### 가족
+
+| 코드 | 프롬프트 |
 |---|---|
-| 1990년대 (30대) | `Shin, a Korean man in his early 30s, lean build, short thick black hair, tired but kind eyes, [glasses?], wearing a worn padded jacket` |
-| 2000년대 (40대) | `Shin, a Korean man in his 40s, short black hair, determined face, white dress shirt with rolled sleeves` |
-| 2010년대 (50대) | `Shin, a Korean man in his late 50s, black hair greying at the temples, [glasses], dignified, dark suit` |
-| 2020년대 (60대) | `Shin, a Korean man in his mid 60s, neat silver-grey hair, [rimless glasses], warm gentle smile, charcoal suit` |
+| `{MOM}` 어머니 (아버님의 아내) | `his wife, a kind Korean woman, short bob hair, warm bright smile` (2006년 이후에는 `round glasses` 추가) |
+| `{GRANDMA}` 할머니 | `his mother, a small elderly Korean woman, short permed hair, elegant` |
+| `{DAUGHTER}` 누나 (1992생) | `daughter, long wavy black hair` (나이는 컷마다 표기) |
+| `{SON}` 아들 (1995생) | `son` (나이는 컷마다 표기) |
 
-공통 스타일 (모든 이미지 프롬프트 끝에 붙임):
+### 공통 스타일 (모든 이미지 프롬프트 끝에)
 ```
-cinematic still, shot on 35mm film, Korean film cinematography, shallow depth of field, natural lighting, realistic, emotional, 16:9, no text, no logos
+cinematic still, shot on 35mm film, Korean film cinematography, shallow depth of field, realistic, emotional, 16:9, no logos
 ```
+
+### 장소 레퍼런스
+- 이대 앞 골목은 보내주신 **2번, 3번 사진을 참조 이미지로 업로드**하세요.
+- 핵심 디테일: 좁은 골목, 엉킨 전깃줄, 작은 옷가게들, 행거, 신발 진열대, 차양
 
 ---
 
-## 2. 장면별 샷 리스트
+## 2. 샷 리스트
 
-각 컷 구성:
-- **IMG:** 첫 프레임 이미지 프롬프트 (Soul 이미지 생성)
-- **VID:** 영상 모션 프롬프트 (Image-to-Video)
-- **CAM:** 카메라 프리셋 (Higgsfield 메뉴명은 바뀔 수 있음)
-- **SFX/자막**
+### 프롤로그: 2026년 12월 14일 (0:00–0:22)
 
-### 프롤로그: 2026년 12월 14일, 아침 (0:00–0:30)
-
-**#01 · 5s · 겨울 캠퍼스 새벽**
-- IMG: `Early winter morning on a Korean university campus, light snow, empty pathway lined with bare trees, soft blue dawn light, a lone figure walking in the distance`
-- VID: `slow push forward along the path, snowflakes drifting, breath vapor visible`
-- CAM: Dolly In · SFX: 바람, 눈 밟는 소리
+**#01 ★ 6s · 겨울 아침 캠퍼스**
+- IMG: `Early winter morning on a Korean university campus, light snow, {DAD-now} walking alone along a path lined with bare trees, red sneakers stepping on fresh snow`
+- VID: `slow tracking shot following his red sneakers through the snow, then tilt up to his calm face`
+- CAM: Low tracking → Tilt Up
 - 자막: **2026년 12월 14일**
 
-**#02 · 5s · 강의실 문 앞**
-- IMG: `{60s Shin}, standing in front of a lecture hall door, holding a worn leather bag, hand on the door handle, hesitating, warm hallway light`
-- VID: `he takes a deep breath, slight smile, slowly pushes the door open`
-- CAM: Over-the-shoulder, Slow Dolly
+**#02 ○ 5s · 빈 강의실**
+- IMG: `Empty lecture hall in morning sunlight, {DAD-now} standing alone at the podium, touching the desk, looking at the empty seats, dust in sunbeams`
+- CAM: Slow Push-in
 
-**#03 · 6s · 빈 강의실**
-- IMG: `Empty university lecture hall in morning light, rows of empty seats, dust floating in sunbeams, a chalkboard at the front`
-- VID: `{60s Shin} walks slowly to the podium, touches the desk, looks around the empty seats`
-- CAM: Wide, Slow Pan
+**#03 ★ 5s · 눈을 감는다 (회상 전환)**
+- IMG: `close-up of {DAD-now} in front of a chalkboard, sunlight on his face`
+- VID: `he closes his eyes and smiles faintly, the sunlight flares and washes the frame to white`
+- CAM: Slow Push-in to close-up → 화이트 아웃
 
-**#04 · 5s · 칠판 앞, 눈을 감는다 (전환)**
-- IMG: `close-up of {60s Shin}'s face in front of a chalkboard, eyes closing, sunlight on his face`
-- VID: `he closes his eyes, light flare grows and washes the frame to white`
-- CAM: Slow Push-in to extreme close-up → 화이트 아웃 전환
+### 1막-1: 1990, 이대 앞 'E-space' (0:22–0:45)
 
-### 1막-1: 1990년, 다섯 식구의 가장 (0:30–0:50)
+**#04 ★ 6s · 가게 문을 열다**
+- IMG: `1990, a narrow shopping alley near Ewha Womans University in Seoul, tangled power lines, small clothing shops with awnings, {DAD-90s} pulling up the metal shutter of his small boutique with a sign reading "E-space", next to a bright green shop, morning light` (2·3번 사진 참조)
+- VID: `he rolls up the shutter, hangs a floral shirt on the rack outside, steps back and looks at his shop proudly`
+- CAM: Medium wide, Slow Dolly In
+- 자막: **1990 · 이대 앞 E-space**
 
-**#05 · 6s · 단칸방의 저녁**
-- IMG: `1990 tiny Korean single-room apartment at night, family dinner on a low folding table on the floor: {30s Shin}, his young wife, his elderly mother, a [N]-year-old daughter and a [N]-year-old son, warm yellow bulb, steam from rice and stew`
-- VID: `the family eats and laughs, the little son spills rice, grandmother wipes his mouth, Shin watches them quietly`
-- CAM: Static wide, slight handheld
-- 자막: **1990**
+**#05 ○ 5s · 손님들**
+- IMG: `1990 Ewha alley, young female university students in early 90s fashion browsing racks outside E-space, {DAD-90s} holding up a dress to a customer with a big friendly smile`
+- CAM: Slow Pan
 
-**#06 · 5s · 잠든 가족, 깨어 있는 가장**
-- IMG: `late night in the same small room, the family sleeping side by side on floor mattresses, {30s Shin} sitting awake by a small desk lamp, counting a few banknotes, worried face`
-- VID: `he folds the money carefully, looks at his sleeping children, clenches his jaw with resolve`
-- CAM: Slow Dolly In
-- 자막: **"지켜야 할 다섯 식구가 있었습니다"**
+### 1막-2: 동대문 사입의 밤 (0:45–1:00)
 
-### 1막-2: 1990–2001, 이대역 (0:50–1:25)
+**#06 ★ 6s · 새벽 2시 동대문**
+- IMG: `early 1990s, 2 a.m. Dongdaemun wholesale market, neon lights, crowded aisles, porters with huge black plastic bundles, {DAD-90s} carrying big bags of clothes, notebook in hand`
+- VID: `he weaves through the crowd, feels a fabric, haggles with a merchant, and writes a note`
+- CAM: Tracking shot following him (FPV 느낌)
 
-**#07 · 5s · 새벽, 노점을 펴다**
-- IMG: `1990s Seoul street near a subway station exit before dawn, {30s Shin} unfolding a small clothing stall, hanging [women's clothes] on a rack, frost in the air, streetlights still on`
-- VID: `he quickly sets up the rack, rubs his cold hands, blows warm breath into them`
-- CAM: Medium, Handheld
-- 자막: **이대역 · 1990**
+**#07 ○ 5s · 새벽 귀가**
+- IMG: `dawn, {DAD-90s} on an empty Seoul street back near the Ewha alley, carrying heavy bags of clothes, exhausted but smiling, first light of morning`
+- 자막: **"밤마다 동대문을 오가며 길을 익혔습니다"**
 
-**#08 · 6s · 대학생 손님들**
-- IMG: `1990s, busy street near a women's university, young female students in 90s fashion browsing {30s Shin}'s clothing stall, bright afternoon`
-- VID: `he holds up a sweater with a big friendly smile, a student laughs and pays, he bows`
-- CAM: Medium, Slow Orbit
+### 1막-3: 1992·1995, 다섯 식구 (1:00–1:15)
 
-**#09 · 5s · 비 오는 날**
-- IMG: `heavy rain on a 1990s Seoul street, {30s Shin} desperately covering his clothing stall with a blue tarp, soaked`
-- VID: `wind blows the tarp, he grabs it, rain pours, he keeps going`
-- CAM: Handheld, Shaky
-- 시련 컷 (선택: IMF 1997 표현 가능, 질문 참고)
+**#08 ○ 4s · 아이들의 탄생**
+- IMG: `1992, hospital room, {DAD-90s} holding a newborn baby girl for the first time, tears of joy, his wife smiling in bed`
+- 자막: **1992 · 딸**
 
-**#10 · 5s · 계절이 흐른다 (시간 경과)**
-- IMG: `the same street corner, {30s Shin}'s stall`
-- VID: `time-lapse: seasons change from cherry blossoms to summer to autumn leaves to snow, the stall grows into a small proper shop`
-- CAM: Locked-off Time-lapse
-- 자막: **1990 → 2001**
+**#09 ★ 6s · 다섯 식구의 저녁**
+- IMG: `1996, small Korean apartment, family dinner at a low table on the floor: {DAD-90s}, {MOM}, {GRANDMA} in her 60s, a 4-year-old girl and a 1-year-old boy, warm light, steam from stew`
+- VID: `the girl feeds her baby brother a spoon of rice, everyone laughs, Shin watches his family with quiet resolve`
+- CAM: Static wide → Slow Push-in on Shin
+- 자막: **"지켜야 할 다섯 식구가 생겼습니다"**
 
-### 1막-3: 동대문의 밤 (1:25–1:45)
+### 1막-4: 1997, 힙합 양복 대박 (1:15–1:30)
 
-**#11 · 6s · 새벽 2시 도매시장**
-- IMG: `2 a.m. Dongdaemun wholesale fashion market in the late 1990s, neon lights, crowded narrow aisles, piles of black plastic bags of clothes, porters carrying huge bundles, {30s Shin} weaving through with a notebook`
-- VID: `he moves through the crowd, stops at a stall, feels the fabric, negotiates with the merchant`
-- CAM: FPV / Tracking shot following him
+**#10 ★ 6s · 줄 선 10대들**
+- IMG: `1997 Ewha alley, a long line of excited teenagers in front of E-space, inside racks of oversized late-90s K-pop style hip-hop suits in bold colors, {DAD-90s} in a flashy floral shirt handing a suit to a customer`
+- VID: `teenagers cheer and hold up the oversized suits, Shin laughs and quickly restocks the racks`
+- CAM: Handheld, energetic
+- 자막: **1997 · 힙합 양복 대박**
+- ⚠️ 실제 아이돌 얼굴은 넣지 않습니다. "K-pop style"이라는 분위기로만 표현합니다.
 
-**#12 · 5s · 시스템을 깨닫다**
-- IMG: `close-up of a worn notebook filled with handwritten notes, diagrams of supply chains, prices and arrows, {30s Shin}'s hand writing under a dim market light`
-- VID: `pen moves fast, he circles something, looks up with sudden realization`
-- CAM: Macro → Rack focus to his face
-- 자막: **"밤을 새워 동대문의 길을 익혔습니다"**
+**#11 ○ 4s · 직접 만든 옷**
+- IMG: `{DAD-90s} at a cutting table late at night, sketching and pinning an oversized hip-hop suit design, fabric swatches everywhere`
 
-### 2막-1: 2001–2004, 동타닷컴 (1:45–2:05)
+### 1막-5: 2002, 붉은 악마 + 동타닷컴 (1:30–1:55)
 
-**#13 · 5s · 작은 사무실, 첫 주문**
-- IMG: `2001 small cramped office, bulky CRT monitor, {40s Shin} and [2–3] young staff staring at the screen, cardboard boxes of clothes stacked behind`
-- VID: `a new order notification pops on the screen, everyone jumps and cheers, Shin laughs and grips a staff member's shoulder`
-- CAM: Medium, Quick Push-in
-- 자막: **dongta.com · 2001**
+**#12 ★ 6s · 빨간 티셔츠 산더미**
+- IMG: `June 2002, Ewha alley, E-space overflowing with stacks of red "Be the Reds" T-shirts, a crowd of young people in red buying shirts, World Cup fever, {DAD-00s} wearing a red T-shirt and red sneakers handing out shirts`
+- VID: `customers grab shirts, Shin quickly hands them out and takes cash, the crowd chants and claps`
+- CAM: Wide → Fast Push-in
+- 자막: **2002 · Be the Reds**
 
-**#14 · 5s · 쏟아지는 택배**
-- IMG: `warehouse room full of parcels, {40s Shin} packing boxes late at night with staff, tape guns, shipping labels`
-- VID: `fast-paced packing, boxes stacking up higher, montage energy`
-- CAM: Speed ramp / Time-lapse
+**#13 ○ 5s · 붉은 물결**
+- IMG: `night of June 2002, Seoul streets filled with a sea of people in red T-shirts celebrating, {DAD-00s} standing at the edge of the crowd in front of his shop, arms raised, joyful`
 
-### 2막-2: 눈물의 이별 ([연도]) (2:05–2:35) ★ 감정 정점
+**#14 ○ 4s · 동타닷컴**
+- IMG: `2002, late night at home, {DAD-00s} typing on a bulky CRT computer, a simple early-2000s web page with a wiki-style list about Dongdaemun markets on screen, notebook full of market notes beside the keyboard`
+- 자막: **dongta.com · "동대문의 모든 것"**
 
-**#15 · 6s · 공항 출국장**
-- IMG: `[year] Incheon airport departure gate, {40s Shin} hugging his wife and two children [ages], the children crying, carry-on luggage`
-- VID: `he hugs them tightly, kisses his daughter's forehead, ruffles his son's hair, forces a smile`
-- CAM: Slow Orbit around the family
+### 2막-1: 2003, 눈물의 이별 (1:55–2:20) · 감정 정점
 
-**#16 · 6s · 유리창 너머**
-- IMG: `{40s Shin} standing alone behind a large airport window, an airplane taking off in the distance, his reflection in the glass`
-- VID: `the plane rises, he presses his palm on the glass, a tear rolls down, he quickly wipes it`
-- CAM: Static → Slow Push-in on his face
+**#15 ★ 6s · 인천공항 출국장**
+- IMG: `2003, Incheon airport departure gate, {DAD-00s} hugging {MOM}, his 11-year-old daughter and 8-year-old son, children crying, carry-on luggage`
+- VID: `he hugs them tightly, kisses his daughter's forehead, ruffles his son's hair, forces a smile as they walk through the gate`
+- CAM: Slow Orbit
+- 자막: **2003**
 
-**#17 · 5s · 빈 집**
-- IMG: `{40s Shin} entering a dark, quiet apartment, children's shoes still at the entrance, empty rooms`
-- VID: `he turns on the light, stands still, looks at the small shoes, sits down slowly`
-- CAM: Static wide, long take
-
-**#18 · 6s · 기러기 아빠의 밤**
-- IMG: `late night, {40s Shin} alone eating instant noodles at a small table, video call on a laptop with his wife and kids [abroad, daytime on their side]`
-- VID: `kids wave and talk on screen, he laughs, then after the call ends the room goes silent, he looks at the dark screen`
-- CAM: Slow Dolly Out
+**#16 ★ 6s · 유리창 너머**
+- IMG: `{DAD-00s} alone behind a large airport window, a plane taking off, his reflection in the glass`
+- VID: `the plane rises, he presses his palm on the glass, a tear rolls down, he wipes it quickly`
+- CAM: Static → Slow Push-in
 - 자막: **"더 넓은 세상을 위해, 눈물로 가족을 보냈습니다"**
 
-### 2막-3: 2004, 교수가 되다 (2:35–2:50)
+**#17 ○ 5s · 빈 집**
+- IMG: `{DAD-00s} sitting alone in a dark quiet apartment, two pairs of small children's shoes still at the entrance, his red sneakers beside them`
 
-**#19 · 6s · 첫 강의**
-- IMG: `2004 university lecture room, {40s Shin} in a new suit at the podium for the first time, students looking at him, fashion design sketches on the board`
-- VID: `he nervously straightens his tie, then begins speaking passionately, students start taking notes`
-- CAM: Crane Down to podium
+**#18 ★ 5s · 기러기 아빠의 밤**
+- IMG: `late night, {DAD-00s} eating instant noodles alone, a mid-2000s laptop with a webcam video call showing his wife and two kids in daylight abroad`
+- VID: `kids wave on screen, he laughs, the call ends, the room goes silent, he looks at the dark screen`
+- CAM: Slow Dolly Out
+
+### 2막-2: 2004, 교수가 되다 / 2006, 안경 (2:20–2:35)
+
+**#19 ★ 6s · 첫 강의**
+- IMG: `2004 university classroom, {DAD-00s} in a stylish jacket and red sneakers at the podium for the first time, fashion sketches on the board, students watching`
+- VID: `he nervously adjusts his collar, then starts speaking with passion, students begin taking notes`
+- CAM: Crane Down
 - 자막: **2004 · 교수 신용남**
 
-**#20 · 5s · 연구실의 밤 (시간 경과)**
-- IMG: `professor's office at night, {40s→50s Shin} working at a desk piled with books and fabric samples`
-- VID: `time-lapse of years passing: his hair slowly greys, books pile up, seasons change outside the window`
-- CAM: Locked-off Time-lapse
+**#20 ○ 4s · 안경을 쓰다**
+- IMG: `2006, close-up of Shin putting on thin-frame glasses for the first time at his desk, looking at fashion students' sketches`
+- 자막: **2006**
 
-### 3막: 결혼, 그리고 박사 (2:50–3:20)
+### 2막-3: 2008, 다시 만나다 (2:35–2:50)
 
-**#21 · 6s · 딸의 결혼식 ([연도])**
-- IMG: `elegant wedding hall, {50s Shin} in a tuxedo standing at the entrance with his daughter in a white wedding dress, arm in arm, doors about to open`
+**#21 ★ 6s · 입국장 재회**
+- IMG: `2008, Incheon airport arrivals hall, {DAD-glasses} holding flowers, a 16-year-old daughter and a 13-year-old son running toward him with suitcases, {MOM} behind them`
+- VID: `the kids run into his arms, he lifts his son, hugs his daughter, his wife joins, they all cry and laugh`
+- CAM: Slow motion, Orbit
+- 자막: **2008 · 다시, 다섯 식구**
+
+### 3막: 결혼, 박사, 할아버지 (2:50–3:20)
+
+**#22 ★ 6s · 딸의 결혼 (2019)**
+- IMG: `2019, elegant wedding hall, {DAD-now} in a tuxedo with his daughter in a white wedding dress, arm in arm at the closed doors`
 - VID: `doors open, light floods in, he pats her hand, they walk down the aisle, his eyes glisten`
 - CAM: Dolly back in front of them
-- 자막: **"딸을 축복 속에 보내고"**
+- 자막: **2019 · 딸을 보내며**
 
-**#22 · 5s · 아들의 결혼식 ([연도])**
-- IMG: `Korean wedding hall, {50s Shin} and his wife in hanbok seated as parents, their son in a tuxedo and his bride bowing deeply to them`
-- VID: `the couple bows, Shin nods and claps, his wife wipes tears, he holds her hand`
-- CAM: Medium, Slow Push-in
+**#23 ○ 5s · 아들의 결혼 (2021)**
+- IMG: `2021, Korean wedding hall, {DAD-now} and {MOM} in hanbok seated as parents, their son in a tuxedo and his bride bowing deeply to them, Shin smiling with tears`
+- 자막: **2021 · 아들을 보내며**
 
-**#23 · 5s · 다시 책상 앞에**
-- IMG: `{60s Shin} at night studying AI and fashion on a laptop, code and garment designs on screen, reading glasses, stacks of papers`
-- VID: `he types, rubs his eyes, smiles at the screen when a generated fashion design appears`
-- CAM: Over-the-shoulder → face
-
-**#24 · 6s · 박사 학위 (2023)**
-- IMG: `2023 university graduation ceremony, {60s Shin} in a doctoral gown and hood receiving his diploma on stage, family applauding in the crowd`
-- VID: `he receives the diploma, bows, looks to the crowd, his wife waves`
+**#24 ★ 6s · AI 패션 박사 (2023)**
+- IMG: `2023, {DAD-now} in a doctoral gown on a graduation stage receiving his diploma, translucent holographic AI-generated fashion designs floating around him`
+- VID: `he receives the diploma and bows, holographic garments slowly assemble around him in light`
 - CAM: Wide → Push-in
 - 자막: **2023 · AI 패션 박사**
 
+**#25 ○ 5s · 할아버지가 되다 ([연도])**
+- IMG: `{DAD-now} gently holding his baby granddaughter in a white dress and bonnet at her 100-day celebration, elegant table with flowers and rice cakes, his family around him` (가족사진 참조)
+- 자막: **[연도] · 할아버지**
+
 ### 클라이맥스: 2026년 12월 14일, 마지막 강의 (3:20–3:50)
 
-**#25 · 5s · 다시 현재로 (전환)**
-- IMG: `close-up of {60s Shin} at the chalkboard, opening his eyes, same framing as #04`
-- VID: `he opens his eyes, the sound of a full room fades in, he turns around`
+**#26 ★ 5s · 눈을 뜬다 (현재로)**
+- IMG: `close-up of {DAD-now} in front of a chalkboard, same framing as #03`
+- VID: `he opens his eyes, sound of a full room fades in, he turns toward the audience`
 - CAM: Pull back → reveal
-- #04와 같은 구도로 회상에서 돌아옴
 
-**#26 · 6s · 꽉 찬 강의실**
-- IMG: `the same lecture hall now packed with students, {60s Shin} at the podium giving his final lecture, chalkboard behind with [마지막으로 쓴 문장]`
-- VID: `he speaks warmly, students listening intently, some wiping tears`
-- CAM: Slow Pan across faces
+**#27 ★ 6s · 꽉 찬 강의실, "응, 인정!"**
+- IMG: `packed lecture hall, {DAD-now} giving his final lecture, a student raising a hand and saying something, everyone smiling`
+- VID: `a student says something funny, Shin points at him and says with a grin "응, 인정!", the whole class bursts into laughter`
+- CAM: Medium → Slow Pan across laughing students
+- 말풍선 자막: **"응, 인정!"**
 
-**#27 · 6s · 기립박수**
-- IMG: `all students and colleagues standing and applauding, {60s Shin} at the front with his hand over his heart, bowing`
-- VID: `wave of standing ovation spreads across the room, flower petals, he bows deeply`
+**#28 ○ 5s · 칠판 마지막 문장**
+- IMG: `{DAD-now} writing his final words on the chalkboard, chalk in hand, students quiet` (칠판 문구: [마지막 메시지])
+
+**#29 ★ 6s · 기립박수**
+- IMG: `all students standing and applauding, {DAD-now} at the front with hand over his heart, bowing deeply, flower bouquet on the desk`
+- VID: `a wave of standing ovation spreads across the room, petals fall, he bows deeply, then straightens with tears and a smile`
 - CAM: Crane Up / Wide reveal
-
-**#28 · 6s · 가족 등장**
-- IMG: `the door at the back opens, his wife, [his mother], grown daughter and son with their spouses [and grandchildren] walk in holding a large bouquet`
-- VID: `he sees them, freezes, then his face breaks into tears and a smile, the daughter hands him the flowers, they hug`
-- CAM: Handheld, Orbit around the hug
 - 자막: **2026. 12. 14 · 마지막 강의**
 
-### 에필로그: 세 번째 문 (3:50–4:10)
+### 에필로그: 세 번째 문 (3:50–4:05)
 
-**#29 · 6s · 캠퍼스를 걸어 나가다**
-- IMG: `{60s Shin} walking out of the campus gate in golden winter afternoon light, holding his worn leather bag and flowers, his wife beside him`
-- VID: `they walk away slowly, he looks back at the building once, smiles, and walks on`
-- CAM: Back tracking shot
+**#30 ○ 5s · 캠퍼스를 나서다**
+- IMG: `golden winter afternoon, {DAD-now} walking out of the campus gate with a bouquet, seen from behind, his red sneakers on the snowy path`
 
-**#30 · 6s · 세 번째 문**
-- IMG: `{60s Shin} seen from behind, standing before a large open door glowing with warm light, sunrise, symbolic and dreamlike`
-- VID: `he steps forward into the light, the frame fills with golden glow`
-- CAM: Slow Dolly In → white
+**#31 ★ 6s · 빨간 신발, 세 번째 문**
+- IMG: `low-angle close-up of red sneakers standing before a tall open door glowing with warm golden light, dreamlike`
+- VID: `the red sneakers step forward over the threshold into the light, the frame fills with golden glow`
+- CAM: Low Dolly In → 화이트 아웃
 - 자막: **"이제, 세 번째 문을 엽니다"**
 
-### 엔딩 카드 (4:10–4:25), Higgsfield 아님 (편집에서 넣음)
+### 엔딩 카드 (4:05–4:20), Higgsfield 아님 (편집)
 ```
 신용남 교수님
 1990 — 2026
 그동안 정말 수고 많으셨습니다
 당신의 제3막을 진심으로 응원합니다
+                    "응, 인정!"
 사랑하는 아버지께 · 가족 일동
 ```
 
 ---
 
-## 3. 제작 팁 (Higgsfield)
-1. **Soul ID 먼저:** 아버님 사진 15–20장으로 캐릭터를 학습시킵니다. 젊은 시절 사진이 따로 있으면 시기별로 2개를 만드는 게 가장 좋습니다.
-2. **이미지 → 영상 순서:** 이미지로 첫 프레임을 확정한 뒤 영상화해야 실패 크레딧이 줄어듭니다.
-3. 컷당 이미지 2–4장을 뽑아 고르고, 영상은 1–2회 생성합니다.
-4. 전환 컷(#04 ↔ #25)은 **Start/End frame** 기능을 쓰면 자연스럽습니다.
-5. 최종 편집(자막, 음악, 내레이션, 엔딩 카드)은 CapCut이나 제가 만든 스크립트로 합칩니다.
+## 3. 크레딧 계획 (스타터)
+- ★ 영상 컷 **18개**와 ○ 이미지 컷 **13개**로 나눴습니다.
+- 순서
+  1. 이미지 31장을 먼저 전부 생성합니다 (컷당 2–3장 중 고르기).
+  2. ★ 컷을 영상으로 만듭니다 (컷당 1–2회).
+  3. 크레딧이 남으면 ○ 컷도 영상으로 올립니다.
+- 크레딧이 부족하면 줄일 순서: #05 → #11 → #13 → #20 → #23 (이 컷들은 이미지로 둬도 흐름이 끊기지 않아요)
+- 편집에서 할 일: ○ 컷은 줌·팬 처리, 자막, 음악, 엔딩 카드. 마지막 합치기는 제가 스크립트로 해드릴 수 있습니다.

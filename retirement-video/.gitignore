@@ -4,3 +4,4 @@ __pycache__/
 seg_*/
 alt/
 still_*.jpg
+dad_*_ref.jpg

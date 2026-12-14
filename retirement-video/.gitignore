@@ -1,3 +1,6 @@
 *.mp4
 *.wav
 __pycache__/
+seg_*/
+alt/
+still_*.jpg

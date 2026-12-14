@@ -34,7 +34,7 @@
 ## 1. 캐릭터 바이블
 
 ### 얼굴 일관성 준비 (가장 중요)
-- 가족사진 속 아버님 얼굴을 **잘라서 참조 이미지**로 씁니다 (Higgsfield 이미지 생성 시 Reference/Character 업로드).
+- 참조 이미지 3장: `dad_face_ref.jpg`(가족사진 얼굴), `dad_face_ref2.jpg`(강의 사진 얼굴), `dad_lecture_ref.jpg`(강의하는 모습, #19·#26–#29의 자세와 의상 참조). Higgsfield 이미지 생성 시 Reference/Character로 업로드하세요.
 - **Soul ID**(캐릭터 학습)는 사진이 여러 장 필요합니다. 휴대폰 앨범이나 옛날 앨범 사진을 휴대폰으로 찍은 것이라도 **10장 이상** 모으면 정확도가 크게 올라갑니다.
 - 젊은 시절(1990년대) 사진이 한 장이라도 있으면 그 시절 컷에 따로 참조로 쓰세요.
 
@@ -44,8 +44,8 @@
 |---|---|---|
 | `{DAD-90s}` | 1990–1999 (27–36세) | `Shin, a slim Korean man in his late 20s to early 30s, thick black hair slightly long for a man, covering the ears, soft side-swept bangs, gentle eyes, no glasses, fashionable: bold floral-print shirt, slim trousers, red sneakers` |
 | `{DAD-00s}` | 2002–2005 (39–42세) | `Shin, a slim Korean man around 40, thick black hair slightly long for a man, no glasses, stylish: floral or patterned shirt, red sneakers` |
-| `{DAD-glasses}` | 2006–2018 (43–55세) | `Shin, a slim Korean man in his 40s–50s, thick slightly long black hair, thin-frame glasses, stylish patterned shirt or smart jacket, red sneakers` |
-| `{DAD-now}` | 2019–2026 (56–63세) | `Shin, a Korean man in his early 60s who looks much younger than his age, slim with a slight belly, thick slightly long jet-black hair with no grey, smooth youthful skin with almost no wrinkles, thin-frame glasses, warm gentle smile, stylish: white shirt or floral shirt under a smart jacket, red sneakers` |
+| `{DAD-glasses}` | 2006–2018 (43–55세) · 안경 여부 확인 필요 | `Shin, a slim Korean man in his 40s–50s, thick slightly long black hair, thin-frame glasses, stylish patterned shirt or smart jacket, red sneakers` |
+| `{DAD-now}` | 2019–2026 (56–63세) | `Shin, a Korean man in his early 60s who looks much younger than his age, slim with a slight belly, thick voluminous jet-black hair slightly long for a man, covering the ears with full bangs, no grey, smooth youthful skin with almost no wrinkles, no glasses, warm gentle smile, stylish: dark wool coat or jacket, red scarf, white or floral shirt, red sneakers` |
 
 ### 가족
 
@@ -227,7 +227,7 @@ cinematic still, shot on 35mm film, Korean film cinematography, shallow depth of
 - CAM: Pull back → reveal
 
 **#27 ★ 6s · 꽉 찬 강의실, "응, 인정!"**
-- IMG: `packed lecture hall, {DAD-now} giving his final lecture, a student raising a hand and saying something, everyone smiling`
+- IMG: `packed lecture hall, {DAD-now} in a dark wool coat and red scarf giving his final lecture with a presentation clicker in hand, one hand gesturing, a projector screen beside him, a student raising a hand, everyone smiling` (`dad_lecture_ref.jpg` 참조)
 - VID: `a student says something funny, Shin points at him and says with a grin "응, 인정!", the whole class bursts into laughter`
 - CAM: Medium → Slow Pan across laughing students
 - 말풍선 자막: **"응, 인정!"**

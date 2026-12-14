@@ -44,14 +44,18 @@
 |---|---|---|
 | `{DAD-90s}` | 1990–1999 (27–36세) | `Shin, a slim Korean man in his late 20s to early 30s, thick black hair slightly long for a man, covering the ears, soft side-swept bangs, gentle eyes, no glasses, fashionable: bold floral-print shirt, slim trousers, red sneakers` |
 | `{DAD-00s}` | 2002–2005 (39–42세) | `Shin, a slim Korean man around 40, thick black hair slightly long for a man, no glasses, stylish: floral or patterned shirt, red sneakers` |
-| `{DAD-glasses}` | 2006–2018 (43–55세) · 안경 여부 확인 필요 | `Shin, a slim Korean man in his 40s–50s, thick slightly long black hair, thin-frame glasses, stylish patterned shirt or smart jacket, red sneakers` |
+| `{DAD-40s50s}` | 2006–2018 (43–55세) | `Shin, a slim Korean man in his 40s–50s, thick slightly long black hair, no glasses, stylish patterned shirt or smart jacket, red sneakers` |
 | `{DAD-now}` | 2019–2026 (56–63세) | `Shin, a Korean man in his early 60s who looks much younger than his age, slim with a slight belly, thick voluminous jet-black hair slightly long for a man, covering the ears with full bangs, no grey, smooth youthful skin with almost no wrinkles, no glasses, warm gentle smile, stylish: dark wool coat or jacket, red scarf, white or floral shirt, red sneakers` |
+
+> 👓 **안경 규칙:** 아버님은 **일할 때만** 안경을 쓰십니다 (2006년부터).
+> 책상, 컴퓨터, 서류 작업 컷에만 `wearing thin-frame reading glasses while working`을 붙이고, 강의·가족·야외 컷은 안경 없이 갑니다.
+> 해당 컷: #20(2006 안경을 쓰다), #24+(연구소에서 노트북 작업 중일 때)
 
 ### 가족
 
 | 코드 | 프롬프트 |
 |---|---|
-| `{MOM}` 어머니 (아버님의 아내) | `his wife, a kind Korean woman, short bob hair, warm bright smile` (2006년 이후에는 `round glasses` 추가) |
+| `{MOM}` 어머니 (아버님의 아내) | `his wife, a kind Korean woman, short bob hair, warm bright smile` (어머님은 2006년 이후 `round glasses`) |
 | `{GRANDMA}` 할머니 | `his mother, a small elderly Korean woman, short permed hair, elegant` |
 | `{DAUGHTER}` 누나 (1992생) | `daughter, long wavy black hair` (나이는 컷마다 표기) |
 | `{SON}` 아들 (1995생) | `son` (나이는 컷마다 표기) |
@@ -186,7 +190,7 @@ cinematic still, shot on 35mm film, Korean film cinematography, shallow depth of
 ### 2막-3: 2008, 다시 만나다 (2:35–2:50)
 
 **#21 ★ 6s · 입국장 재회**
-- IMG: `2008, Incheon airport arrivals hall, {DAD-glasses} holding flowers, a 16-year-old daughter and a 13-year-old son running toward him with suitcases, {MOM} behind them`
+- IMG: `2008, Incheon airport arrivals hall, {DAD-40s50s} holding flowers, a 16-year-old daughter and a 13-year-old son running toward him with suitcases, {MOM} behind them`
 - VID: `the kids run into his arms, he lifts his son, hugs his daughter, his wife joins, they all cry and laugh`
 - CAM: Slow motion, Orbit
 - 자막: **2008 · 다시, 다섯 식구**

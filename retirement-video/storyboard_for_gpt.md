@@ -33,6 +33,10 @@ Stop after each step and wait for "다음 단계".
 
 ## STEP 1: CHARACTER ANGLE SHEET
 
+**FACE (all eras, follow strictly):** long **oval face, NOT round**; slim cheeks; narrow tapered jaw and slightly pointed chin; high cheekbones; narrow monolid eyes with slightly downturned outer corners; straight nose; thin lips.
+**HAIR:** thick **straight** black hair (**NOT curly, NOT permed, NOT puffy**), shaggy layered cut, heavy straight bangs falling to the eyebrows, hair covering the ears, flatter on top.
+**AGE PROGRESSION must be visible:** 1990s = clearly young (late 20s), lean face, smooth skin; 2000s = around 40; 2010s = around 50; 2026 = 63 but youthful, no grey hair, no wrinkles, only slightly fuller cheeks.
+
 One image, 4 rows (one per era). Each row shows the same man in **front view, three-quarter view and side profile**, head and shoulders.
 
 | Row | Era / age | Look |

@@ -16,7 +16,7 @@
 [1막]  1990 이대 앞 'E-space' 오픈 → 동대문 사입의 밤 → 1992·1995 다섯 식구
        → 1997 힙합 양복 대박 → 2002 붉은 악마 티셔츠 대박 + 동타닷컴
 [2막]  2003 공항 이별 → 기러기 아빠 → 2004 교수 → 2006 안경 → 2008 재회
-[3막]  2019 딸의 결혼 → 2021 아들의 결혼 → 2023 AI 패션 창업 박사 → 2026.09 할아버지가 되다
+[3막]  2019 딸의 결혼 → 2021 아들의 결혼 → 2023 인천대 의류학 박사 → 저서·연구소(AI Literacy Lab) → 2026.09 할아버지가 되다
 [클라이맥스]  2026.12.14 마지막 강의, "응, 인정!", 기립박수
 [에필로그]  빨간 신발로 '세 번째 문'을 넘는다
 ```
@@ -173,10 +173,11 @@ cinematic still, shot on 35mm film, Korean film cinematography, shallow depth of
 ### 2막-2: 2004, 교수가 되다 / 2006, 안경 (2:20–2:35)
 
 **#19 ★ 6s · 첫 강의**
-- IMG: `2004 university classroom, {DAD-00s} in a stylish jacket and red sneakers at the podium for the first time, fashion sketches on the board, students watching`
+- IMG: `2004 fashion design department classroom with mannequins and fabric samples, {DAD-00s} in a stylish jacket and red sneakers at the podium for the first time, a whiteboard with a hand-drawn business plan for a small fashion startup, fashion students watching`
 - VID: `he nervously adjusts his collar, then starts speaking with passion, students begin taking notes`
 - CAM: Crane Down
-- 자막: **2004 · 교수 신용남**
+- 자막: **2004 · 신구대학교 패션디자인과**
+- 강의 과목: 패션소자본창업, 글로벌패션비즈니스
 
 **#20 ○ 4s · 안경을 쓰다**
 - IMG: `2006, close-up of Shin putting on thin-frame glasses for the first time at his desk, looking at fashion students' sketches`
@@ -203,10 +204,16 @@ cinematic still, shot on 35mm film, Korean film cinematography, shallow depth of
 - 자막: **2021 · 아들을 보내며**
 
 **#24 ★ 6s · AI 패션 박사 (2023)**
-- IMG: `2023, {DAD-now} in a doctoral gown on a graduation stage of a Seoul university graduate school, receiving his doctoral diploma, translucent holographic AI-generated fashion designs and startup growth charts floating around him`
-- VID: `he receives the diploma and bows, holographic garments slowly assemble around him in light`
+- IMG: `2023, {DAD-now} in a doctoral gown on a university graduation stage, receiving his doctoral diploma in clothing and textiles, proud smile, warm stage light, confetti`
+- VID: `he receives the diploma, bows deeply, raises it slightly toward the audience with a shy proud smile, confetti falls`
 - CAM: Wide → Push-in
-- 자막: **2023 · 한양대학교 대학원 박사 (AI 패션 창업)**
+- 자막: **2023 · 인천대학교 의류학과 박사**
+
+**#24+ ○ 5s · 책과 연구소 (선택 컷)**
+- IMG: `{DAD-now} in a modern lab-like studio teaching a small group of young fashion entrepreneurs how to use generative AI, laptops showing AI-generated fashion images, a shelf behind him with his own published book, Dongdaemun skyline visible through the window`
+- VID (크레딧 여유 있을 때): `he points at a screen, an AI fashion image appears, the entrepreneurs react with excitement, he says "응, 인정!" with a grin`
+- 자막: **동대문패션클러스터연구소 · AI Literacy Lab 소장**
+- 보조 자막 (선택): 저서 『재래시장에서 패션 네트워크로』
 
 **#25 ○ 5s · 할아버지가 되다 (2026년 9월)**
 - IMG: `{DAD-now} gently holding his baby granddaughter in a white dress and bonnet at her 100-day celebration, elegant table with flowers and rice cakes, his family around him` (가족사진 참조)
@@ -226,7 +233,7 @@ cinematic still, shot on 35mm film, Korean film cinematography, shallow depth of
 - 말풍선 자막: **"응, 인정!"**
 
 **#28 ○ 5s · 칠판 마지막 문장**
-- IMG: `{DAD-now} writing his final words on the chalkboard covered with notes about AI, fashion and startups, chalk in hand, students quiet`
+- IMG: `{DAD-now} writing his final words on the chalkboard covered with notes about small fashion startups, global fashion business and AI, chalk in hand, students quiet`
 - 칠판 문구 제안 (하나 고르세요): ① **"AI × Fashion × 나"** ② **"세 번째 문은 언제나 열려 있다"** ③ **"응, 인정! 그리고 도전!"**
 - 칠판 글씨는 AI가 한글을 깨뜨리는 경우가 많으니, 편집에서 자막으로 얹는 게 안전합니다.
 
@@ -234,7 +241,7 @@ cinematic still, shot on 35mm film, Korean film cinematography, shallow depth of
 - IMG: `all students standing and applauding, {DAD-now} at the front with hand over his heart, bowing deeply, flower bouquet on the desk`
 - VID: `a wave of standing ovation spreads across the room, petals fall, he bows deeply, then straightens with tears and a smile`
 - CAM: Crane Up / Wide reveal
-- 자막: **2026. 12. 14 · 마지막 강의**
+- 자막: **2026. 12. 14 · 신구대학교 패션디자인과, 마지막 강의**
 
 ### 에필로그: 세 번째 문 (3:50–4:05)
 

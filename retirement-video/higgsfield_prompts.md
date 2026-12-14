@@ -1,4 +1,4 @@
-# 신용남 교수님 헌정영상: Higgsfield 장면별 프롬프트 v2
+# 신용남 교수님 헌정영상: Higgsfield 장면별 프롬프트 v3 (제작 확정본)
 
 > 프롬프트는 영어(결과가 더 좋음), 설명은 한국어입니다.
 > ⚠️ **아버님은 지금도 흰머리와 주름이 거의 없습니다.** AI가 60대를 자동으로 늙게 그리는 경향이 있으니, 결과에 흰머리나 주름이 생기면 `no grey hair, no wrinkles, youthful`을 추가하고, Negative 프롬프트에는 `grey hair, white hair, wrinkles, old man`을 넣으세요.
@@ -21,7 +21,7 @@
 [에필로그]  빨간 신발로 '세 번째 문'을 넘는다
 ```
 
-- 31컷, 약 3분 40초에 엔딩 카드를 더하면 **약 4분**
+- 32컷(#24+ 포함), 약 3분 45초에 엔딩 카드를 더하면 **약 4분**
 - 톤: 실사 시네마틱 (한국 영화 색감, 35mm 필름)
 - 연대별 색감
   - 90년대: 따뜻한 필름 그레인
@@ -55,7 +55,7 @@
 
 | 코드 | 프롬프트 |
 |---|---|
-| `{MOM}` 어머니 (아버님의 아내) | `his wife, a kind Korean woman, short bob hair, warm bright smile` (어머님은 2006년 이후 `round glasses`) |
+| `{MOM}` 어머니 (아버님의 아내) | `his wife, a kind Korean woman, short bob hair, warm bright smile` (현재 사진 기준 `round glasses`, 젊은 시절은 안경 없이) |
 | `{GRANDMA}` 할머니 | `his mother, a small elderly Korean woman, short permed hair, elegant` |
 | `{DAUGHTER}` 누나 (1992생) | `daughter, long wavy black hair` (나이는 컷마다 표기) |
 | `{SON}` 아들 (1995생) | `son` (나이는 컷마다 표기) |
@@ -207,7 +207,7 @@ cinematic still, shot on 35mm film, Korean film cinematography, shallow depth of
 - IMG: `2021, Korean wedding hall, {DAD-now} and {MOM} in hanbok seated as parents, their son in a tuxedo and his bride bowing deeply to them, Shin smiling with tears`
 - 자막: **2021 · 아들을 보내며**
 
-**#24 ★ 6s · AI 패션 박사 (2023)**
+**#24 ★ 6s · 의류학 박사 (2023)**
 - IMG: `2023, {DAD-now} in a doctoral gown on a university graduation stage, receiving his doctoral diploma in clothing and textiles, proud smile, warm stage light, confetti`
 - VID: `he receives the diploma, bows deeply, raises it slightly toward the audience with a shy proud smile, confetti falls`
 - CAM: Wide → Push-in
@@ -235,10 +235,11 @@ cinematic still, shot on 35mm film, Korean film cinematography, shallow depth of
 - VID: `a student says something funny, Shin points at him and says with a grin "응, 인정!", the whole class bursts into laughter`
 - CAM: Medium → Slow Pan across laughing students
 - 말풍선 자막: **"응, 인정!"**
+- AI 영상은 한국어 입모양과 음성이 어색하므로, **소리 없이 웃는 모습만** 만들고 "응, 인정!"은 자막으로 넣습니다.
 
 **#28 ○ 5s · 칠판 마지막 문장**
 - IMG: `{DAD-now} writing his final words on the chalkboard covered with notes about small fashion startups, global fashion business and AI, chalk in hand, students quiet`
-- 칠판 문구 제안 (하나 고르세요): ① **"AI × Fashion × 나"** ② **"세 번째 문은 언제나 열려 있다"** ③ **"응, 인정! 그리고 도전!"**
+- 칠판 문구: **"응, 인정! 그리고 도전!"** (확정, 다른 문구로 바꾸려면 알려주세요)
 - 칠판 글씨는 AI가 한글을 깨뜨리는 경우가 많으니, 편집에서 자막으로 얹는 게 안전합니다.
 
 **#29 ★ 6s · 기립박수**

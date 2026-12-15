@@ -41,7 +41,7 @@ One image, 4 rows (one per era). Each row shows the same man in **front view, th
 
 | Row | Era / age | Look |
 |---|---|---|
-| 1 | 1990s, age 27–36 | Slim Korean man. Thick, slightly long black hair covering the ears, soft side-swept bangs. Gentle eyes. No glasses. Bold floral-print shirt. Red sneakers (draw them small at the side). |
+| 1 | 1990s, age 27–36 | Slim Korean man. Thick, slightly long black hair covering the ears, soft side-swept bangs. Gentle eyes. No glasses. Plain white tee under an oversized denim jacket. NO floral shirt. Red sneakers (draw them small at the side). |
 | 2 | 2000s, age 39–45 | Same man, slightly more mature. Same slightly long thick black hair. No glasses. Patterned shirt. |
 | 3 | 2010s, age 46–55 | Same man. Smart jacket. Thin reading glasses **only when working**, so draw one small extra sketch of him with glasses at a desk. |
 | 4 | 2026, age 63 | Looks much younger than his age. **No grey hair, no wrinkles.** Thick voluminous jet-black hair, slightly long with full bangs. Slim with a slight belly. Dark wool coat, red scarf. (Match `dad_lecture_ref.jpg`.) |
@@ -63,7 +63,7 @@ Winter morning, university campus path with fresh snow and bare trees. Extreme l
 Empty lecture hall in morning sunbeams. He stands alone at the podium in front of a chalkboard, looks at the empty seats, then closes his eyes. Light flares to white.
 
 **V03 · 8s · MEDIUM WIDE · EYE LEVEL · slow dolly in**
-1990. Narrow shopping alley near Ewha Womans University in Seoul: tangled power lines, small clothing boutiques with awnings, shoe racks. (Use the attached alley photos.) Young Shin (1990s look) pulls up the metal shutter of his tiny boutique "E-space", next to a bright green shop, and hangs a floral shirt on the outside rack.
+1990. Narrow shopping alley near Ewha Womans University in Seoul: tangled power lines, small clothing boutiques with awnings, shoe racks. (Use the attached alley photos.) Young Shin (1990s look) pulls up the metal shutter of his tiny boutique "E-space", next to a bright green shop, and hangs a denim jacket on the outside rack.
 
 **V04 · 8s · MEDIUM · OVER-THE-SHOULDER · handheld follow**
 2 a.m. at the Dongdaemun wholesale market. Crowded narrow aisles, bare bulbs, porters carrying huge black bundles. We follow young Shin as he feels fabric, haggles and writes in a small notebook.

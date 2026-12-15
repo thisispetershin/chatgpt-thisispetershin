@@ -40,10 +40,10 @@
 
 | 코드 | 시기 (나이) | 프롬프트 |
 |---|---|---|
-| `{DAD-90s}` | 1990–1999 (27–36세) | `Shin, a slim Korean man in his late 20s to early 30s, thick black hair slightly long for a man, covering the ears, soft side-swept bangs, gentle eyes, no glasses, fashionable: bold floral-print shirt, slim trousers, red sneakers` |
-| `{DAD-00s}` | 2002–2005 (39–42세) | `Shin, a slim Korean man around 40, thick black hair slightly long for a man, no glasses, stylish: floral or patterned shirt, red sneakers` |
+| `{DAD-90s}` | 1990–1999 (27–36세) | `Shin, a slim Korean man in his late 20s to early 30s, thick black hair slightly long for a man, covering the ears, soft side-swept bangs, gentle eyes, no glasses, fashionable: plain white t-shirt under an oversized stonewashed denim jacket, slim trousers, red sneakers, no floral or patterned shirt` |
+| `{DAD-00s}` | 2002–2005 (39–42세) | `Shin, a slim Korean man around 40, thick black hair slightly long for a man, no glasses, stylish: solid-color shirt or knit with a tailored jacket, red sneakers, no floral or patterned shirt` |
 | `{DAD-40s50s}` | 2006–2018 (43–55세) | `Shin, a slim Korean man in his 40s–50s, thick slightly long black hair, no glasses, stylish patterned shirt or smart jacket, red sneakers` |
-| `{DAD-now}` | 2019–2026 (56–63세) | `Shin, a Korean man in his early 60s who looks much younger than his age, slim with a slight belly, thick voluminous jet-black hair slightly long for a man, covering the ears with full bangs, no grey, smooth youthful skin with almost no wrinkles, no glasses, warm gentle smile, stylish: dark wool coat or jacket, red scarf, white or floral shirt, red sneakers` |
+| `{DAD-now}` | 2019–2026 (56–63세) | `Shin, a Korean man in his early 60s who looks much younger than his age, slim with a slight belly, thick voluminous jet-black hair slightly long for a man, covering the ears with full bangs, no grey, smooth youthful skin with almost no wrinkles, no glasses, warm gentle smile, stylish: dark wool coat or jacket, red scarf, plain white shirt, red sneakers` |
 
 > 👓 **안경 규칙:** 아버님은 **일할 때만** 안경을 쓰십니다 (2006년부터).
 > 책상, 컴퓨터, 서류 작업 컷에만 `wearing thin-frame reading glasses while working`을 붙이고, 강의·가족·야외 컷은 안경 없이 갑니다.
@@ -89,7 +89,7 @@ cinematic still, shot on 35mm film, Korean film cinematography, shallow depth of
 ### 1990 · 이대 앞 E-space
 **V03 · 8s · 가게 문을 열다** (구 #04)
 - IMG: `1990, a narrow shopping alley near Ewha Womans University in Seoul, tangled power lines, small clothing shops with awnings, {DAD-90s} pulling up the metal shutter of his small boutique with a sign reading "E-space", next to a bright green shop, morning light` (2·3번 사진 참조)
-- VID: `he rolls up the shutter, hangs a floral shirt on the rack outside, steps back and looks at his shop proudly`
+- VID: `he rolls up the shutter, hangs a denim jacket on the rack outside, steps back and looks at his shop proudly`
 - CAM: Medium wide, Slow Dolly In
 - 자막: **1990 · 이대 앞 E-space**
 **V04 · 8s · 새벽 2시 동대문** (구 #06)
@@ -104,7 +104,7 @@ cinematic still, shot on 35mm film, Korean film cinematography, shallow depth of
 - 자막: **"지켜야 할 다섯 식구가 생겼습니다"**
 ### 1997 · 힙합 양복
 **V06 · 8s · 줄 선 10대들** (구 #10)
-- IMG: `1997 Ewha alley, a long line of excited teenagers in front of E-space, inside racks of oversized late-90s K-pop style hip-hop suits in bold colors, {DAD-90s} in a flashy floral shirt handing a suit to a customer`
+- IMG: `1997 Ewha alley, a long line of excited teenagers in front of E-space, inside racks of oversized late-90s K-pop style hip-hop suits in bold colors, {DAD-90s} in a sharp solid-color shirt handing a suit to a customer`
 - VID: `teenagers cheer and hold up the oversized suits, Shin laughs and quickly restocks the racks`
 - CAM: Handheld, energetic
 - 자막: **1997 · 힙합 양복 대박**

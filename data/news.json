@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-17T22:13:10.932035+00:00",
+ "updated": "2026-12-18T05:33:46.265269+00:00",
  "items": [
+  {
+   "category": "ai_workflow",
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "source": "Hugging Face",
+   "summary": "",
+   "published": "2026-12-18T05:00:13+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+   "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "summary": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
+   "published": "2026-12-18T04:43:46+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+   "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "summary": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally.",
+   "published": "2026-12-18T01:45:14+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "Quoting Gilad Edelman",
+   "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+   "source": "Simon Willison",
+   "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe,…",
+   "published": "2026-12-18T00:27:27+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "summary": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.",
+   "published": "2026-12-18T00:18:02+00:00"
+  },
+  {
+   "category": "ai_creative",
+   "title": "Artists Want More Control Over Generative AI’s Creative Look",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LaE9uXzYyUTgwYXFLU2dKRE1oeVhjYlRKT1RfaS1SLTFmcUJoR20yZWNBb1FkQUh3WTA2dlpaaXU2aHZkR3haZWF1bGM5dHZoRFAtZlZ2UWJKVlZlRlVCSXR2VThjY1RGMGRaSDhGNWg?oc=5",
+   "source": "WeRSM",
+   "summary": "",
+   "published": "2026-12-18T00:13:57+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+   "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+   "source": "Decrypt",
+   "summary": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s support staff.",
+   "published": "2026-12-17T22:59:41+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+   "link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+   "source": "Decrypt",
+   "summary": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years.",
+   "published": "2026-12-17T22:41:13+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "UK mountains in the Grand Canyon",
+   "link": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+   "source": "Simon Willison",
+   "summary": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest…",
+   "published": "2026-12-17T22:32:19+00:00"
+  },
   {
    "category": "web3",
    "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
@@ -8,14 +80,6 @@
    "source": "Cointelegraph",
    "summary": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months.",
    "published": "2026-12-17T22:02:28+00:00"
-  },
-  {
-   "category": "web3",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": "2026-12-17T21:59:21+00:00"
   },
   {
    "category": "web3",
@@ -162,20 +226,20 @@
    "published": "2026-12-17T16:26:58+00:00"
   },
   {
-   "category": "ai_workflow",
-   "title": "Blotato Launches an Official Zapier App for Social Media",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaE51ZVpZRmJNMXR3NHJNemEtZjFVRExFdGJ4S1N6cFZOeUVZR2V3a3lkeDFMd1ZVMHg1UUU3S3M0SFdodkFEeEVWOWZrNWwtLUxTOTVDbmFKbDBkSDZiZnE3MHBuTzJoRFptUWJ0QWhQLVhGaHJjRE9hMEdwemdqZHRGOVRIZUR0ejFvR0ZOeWdONUZoQURvdk9RcUF0ck9sV3lEalhPYjhqMGZQMVRNTHZ3RQ?oc=5",
-   "source": "Florida Today",
-   "summary": "",
-   "published": "2026-12-17T16:10:57+00:00"
-  },
-  {
    "category": "ai_creative",
    "title": "Best AI Music Video Generators for Full-Length Songs in 2027: Which Tools Can Finish a Whole Track?",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlNGpIUkV1b2pLRGpPWmZQdy0zYWxCUVJESHQ1aS0xWWlkMXNuTGVzQnp6U2dnUmR6a0NSS1F6djVlMEtTQURnS2ZXT2NQNDIybUdzNUZYVl9HdW9iUU9mZjRJMzF2c0ZqeEpIN2w4YWpCUQ?oc=5",
    "source": "SIDE-LINE",
    "summary": "",
    "published": "2026-12-17T15:42:05+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "Blotato Launches an Official Zapier App for Social Media",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcmZJYktBQ0xLWV9rSzU3ZUN1bmtjVUJyQTNUd1dOZXBaUWdvN0g3VktMZThDenVSUC13RkY1WVAtakZkSHBuQXJtNFdYTkVzcDlTSmluY2pEWVQ5RDhwalBkZWI1OENrM2NTQmdmdFQ3b2txajZlaU9KUFdxVEJTTFdSXzI0RXRvX0wteFlLSUJJeTFfVWpGQkpXaGhPM0I2REJXeXlrSk5vNDNldE1VMjM0NXZwR1ZxdzFj?oc=5",
+   "source": "Daytona Beach News-Journal",
+   "summary": "",
+   "published": "2026-12-17T15:41:39+00:00"
   },
   {
    "category": "web3",
@@ -203,35 +267,19 @@
   },
   {
    "category": "web3",
+   "title": "CZ Sold $2 Billion of Trump’s Stablecoin Before Holders Pulled $3 Billion",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVlR2NDJ6Rk9la1o1cWU0OHJJR1hCMVhoZHZ0dHg3N3Zna2NiUDVmbmNzRkNqaE1ncVpmUmN1SXJvNnEzbkZQLTdocWdHYURVbmhGalVvakFDWkhsU1d5YXM1ZUgyR2ZlVXBaaVBNLUJIcm5GS1JnSmJQN28wQzFSc3AzcGNVTU02LUVPQ01CTmZGQQ?oc=5",
+   "source": "Yahoo Finance",
+   "summary": "",
+   "published": "2026-12-17T13:53:31+00:00"
+  },
+  {
+   "category": "web3",
    "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
    "link": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
    "summary": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.",
    "published": "2026-12-17T13:13:17+00:00"
-  },
-  {
-   "category": "web3",
-   "title": "Tokenized stocks find an unlikely growth engine in memecoins",
-   "link": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "summary": "A Birdeye report found that tokenized stocks were the fastest-growing real-world asset class in 2026, with memecoin pairings helping fuel trading volumes.",
-   "published": "2026-12-17T13:00:00+00:00"
-  },
-  {
-   "category": "web3",
-   "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
-   "link": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "summary": "Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September.",
-   "published": "2026-12-17T12:30:46+00:00"
-  },
-  {
-   "category": "ai_creative",
-   "title": "Reed Smith's Gregor Pryor tackles 3 key issues for 2027: AI music, consolidation and artist earnings",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMEhIekN0aHFlTVIycFcydUdLWE9lRW96UENNQVRVLXc2bTQtREVBcHhyVmhtandJQ3BtcXhkNUgwaTJydm5zMjZWWGFfZ0NNQmdxQWFSdW1BdU5mUGZsdkc5MW5pQ3NhUDdOM2xPX0lBRTJ3c3ZCZmJhN1hMU0h2OUs4UmdydmlBWjZBdlZhU3MwbjkycmxRekx3LVFhTjgxa0JrZXliYk5fWHIxMDFESWxkSVdIZXBxNEpfdDItclc5RUI2eFFCZWUzcHlGVUtReExNX1JEaU5MODZT?oc=5",
-   "source": "MusicWeek.com",
-   "summary": "",
-   "published": "2026-12-17T12:30:00+00:00"
   },
   {
    "category": "ai_creative",
@@ -251,11 +299,27 @@
   },
   {
    "category": "ai_creative",
+   "title": "One of Germany’s Christmas markets is playing AI music to skirt licensing fees this year",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOVJONUxRTHNsUXRocnNoTWtsenFiUXcwNkRVUGFGNEpHUUJGdzlTYUxfMTVrUWNIYkNraFFQZER4Zlh6SzRuT20zZEZueUNPaEpCQ0cxNTBtNmVYbkZ1clZKaEEyZWdhN3NGVVBteEI4Z3dZOWhNWWVVRS1IdGlyd1l5anktcTVLUkN3ODdxeG1KNjJha1dtSXJrc2Fra1JNUlhzRi04WGkxMkg4N0VCQk5wazVKNUg2NmJoWHZoTDRKLWlId003NnRsZURwczJNdEpET0FSTzFGdE82eEE?oc=5",
+   "source": "AP News",
+   "summary": "",
+   "published": "2026-12-17T07:40:00+00:00"
+  },
+  {
+   "category": "ai_creative",
    "title": "How Higgsfield built a fast-growing business around AI video",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa3A1OWlJT2M4TVl2Ri1KTFllZkphdlVFa2JzSEFOa2g5dmp4OXlrWkg1TnRMMUhrUUVBbDY5NFBsS3BueDZsOE9sSDM2aENkZjRNaFJrRW0xemRJUTgwdEF6cXZHRFIydlRyV2JFUjdWZGl1UGZDc2F5OEt1N1cxb3B4dkNnOF9TMHE0U3BMTUhTUEhIbnF6NFZOZw?oc=5",
    "source": "TechCrunch",
    "summary": "",
    "published": "2026-12-17T04:53:24+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "TikTok API for AI Agents: 137 Tools on One API Key",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04VTl2anh3akN5eF9pMlRHT25oOFlZRGI0Vk1oaW41WGlteFRYazJtbHlXcElNamtDTXppem53Q2FIWE1sREFTM3NQSy1TLVBoTm1iUTFySV9ReUlVeUN2WnBYa0E3UQ?oc=5",
+   "source": "OrcaRouter",
+   "summary": "",
+   "published": "2026-12-17T04:23:26+00:00"
   },
   {
    "category": "ai_workflow",
@@ -346,6 +410,14 @@
    "published": "2026-12-16T20:45:00+00:00"
   },
   {
+   "category": "ai_workflow",
+   "title": "Platform Teams Can Govern AI Agents by Enforcing Rules Outside the Agent",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX1lvUTJPRzBzMk5KMldFUVJYSEtkSTY3SWNuLVZiYlEyVU5RMUJUOG8ya1dBTUhDUVZ5YXppLTBsemg2TkZnZC10Sm9pMHRvUmlSZ29TWEp5eE01TFVoVXpITUpqTnF0TDVyQUJTaE8wMWFCLU4yb2l4Y0hxMmVrTFBBWEtKWE1lVnA0cTdrT2NhcUtIYkl0R2xSZDJySE5tY2l1LW1UbkgwNkI1MzF1OGY5Mm8?oc=5",
+   "source": "IDC | Trusted Tech Intelligence",
+   "summary": "",
+   "published": "2026-12-16T20:40:57+00:00"
+  },
+  {
    "category": "web3",
    "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
    "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
@@ -360,22 +432,6 @@
    "source": "Decrypt",
    "summary": "The Claude developer offered a private briefing instead, citing commercial and safety risks, as lawmakers seek evidence of how quickly artificial intelligence is accelerating the development of its own successors.",
    "published": "2026-12-16T19:46:03+00:00"
-  },
-  {
-   "category": "web3",
-   "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-   "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
-   "source": "Decrypt",
-   "summary": "The ARK Innovation ETF added about $16.2 million of Coinbase and Circle on Tuesday, funded by trimming Nvidia, as both crypto-linked stocks hit fresh one-year lows.",
-   "published": "2026-12-16T19:17:12+00:00"
-  },
-  {
-   "category": "web3",
-   "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
-   "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
-   "source": "Decrypt",
-   "summary": "The Justice Department's emergency communications system reportedly fell victim to a growing wave of AI-assisted cyberattacks that has already compromised government and corporate servers across dozens of countries.",
-   "published": "2026-12-16T18:19:29+00:00"
   },
   {
    "category": "ai_workflow",
@@ -416,6 +472,14 @@
    "source": "Startup Fortune",
    "summary": "",
    "published": "2026-12-16T14:30:02+00:00"
+  },
+  {
+   "category": "ai_creative",
+   "title": "Start With the Song: A Practical Guide to AI Music Videos for Independent Artists",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV0pjcDNoZTNtYUw3WkNvdkJENWM1cUJENDAyb3c1eVRhN1FTZWI1Wk53Vk5NN0xncUJ0eGFLZUhHM1g3LTh4TFVZODZCTkRvdTEyRU5raWtKZ3hCQk8yc1FaTWJCSFA1c0JJVTh4allfRmpEckpyaDJTY2hjS0d3dXVKaV9DN2RWa18xX0N5cndUdncxdm9HeWk5VkZvQWtTdlhoUElZT2R1cVpzX0hweXN3WU9uckE3X2pTUkdHOVBOdw?oc=5",
+   "source": "New Wave Magazine",
+   "summary": "",
+   "published": "2026-12-16T14:29:52+00:00"
   },
   {
    "category": "ai_creative",
@@ -466,28 +530,12 @@
    "published": "2026-12-16T07:58:38+00:00"
   },
   {
-   "category": "ai_creative",
-   "title": "MVLAND Launches “Cinema Mode”, Turning Written Stories Into Full-Length AI Music Videos",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNFZMRWpnSVhHLU5WSHMzU05zZnVZanVCNVRmMUFLSTc2bG9FMEt4OGZmbU05VTRLYkZNMDZzcnowa3RYbFR5UnZMVG1SQUxTSzFCMG1Ma1FlMDg2YUhJTnJYUmhMZldfYWlZXzlSYzNpNGpQazdETVpta2pDWWIyWFNNX0xqSkpfa0xoZEdMd2RzUHY3bEtKSGlhU3ZXYUs3YUZpZW4tZEtSOTdNQTFTbg?oc=5",
-   "source": "Macau Business",
-   "summary": "",
-   "published": "2026-12-16T05:38:44+00:00"
-  },
-  {
    "category": "ai_workflow",
    "title": "datasette 1.0a49",
    "link": "https://simonwillison.net/2026/Dec/16/datasette/",
    "source": "Simon Willison",
    "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to…",
    "published": "2026-12-16T05:30:37+00:00"
-  },
-  {
-   "category": "ai_creative",
-   "title": "Top 6 AI Music Generators Tested in 2026: Best Tools for Creators, Streamers, and DAW Workflows",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWGlUcU94YUJobTM1ZUNjbVNmREI2ZjdOSHVDbGdYSkI0S2lhMkNWVl9kMkNpUkhTT2NPemVIWVZvT1NJMXRTOVN0WF9uUmpBUEJqTnluZzAwTmk2QUtsZlNzR3pQMGpNQWVNU3owcHdGSklvOUJMSGVFb1dTTVNGOThBZmoxVjFkY1A0bU0yb2lGTDN1SE0wZTZXM2s2YjlhZGswcnZGdDdmZnRVY0h6LXFvY2dzX05US3EzRXhaOA?oc=5",
-   "source": "Tech Critter",
-   "summary": "",
-   "published": "2026-12-16T02:53:12+00:00"
   },
   {
    "category": "ai_workflow",
@@ -515,22 +563,6 @@
   },
   {
    "category": "ai_workflow",
-   "title": "datasette-agent-sandbox 0.1a0",
-   "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
-   "source": "Simon Willison",
-   "summary": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
-   "published": "2026-12-15T22:50:58+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "datasette-secrets 0.3a1",
-   "link": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
-   "source": "Simon Willison",
-   "summary": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes…",
-   "published": "2026-12-15T22:27:05+00:00"
-  },
-  {
-   "category": "ai_workflow",
    "title": "Anthropic's 43,000 AI agents at work: The takeaways",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOXzlvTmlzUHdfMFQ5akZ3N200ZXliU2I0TlB5R2VYMlBkMFRNOFZqXzdvaDhrLUpyZzB5dUtyclZuRWFyT01teHBIZkdBRUI0T2NhZGdfY3FjU0FENmFKQ01nZmE3a2c2WDNmLUQ0djA0ZnJSZWtZNTJjMk83ay1kRjVHMHA2ZEdaMlIwRWRrYw?oc=5",
    "source": "Constellation Research",
@@ -544,14 +576,6 @@
    "source": "TechCrunch",
    "summary": "",
    "published": "2026-12-15T19:48:51+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-   "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-   "source": "Hugging Face",
-   "summary": "",
-   "published": "2026-12-15T18:00:53+00:00"
   },
   {
    "category": "ai_workflow",
@@ -594,14 +618,6 @@
    "published": "2026-12-15T15:07:56+00:00"
   },
   {
-   "category": "ai_workflow",
-   "title": "How native AI workflows are replacing glue code in 2027",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaU5CSlVVUS1RMmJoaHVoeHhYVVdrR3dlTldfc1lEcjRJNlMxUjdiWDY4YTJPQU5jLVRxbFFSRDBSRWRNbXBkNHZib3B2SHNPcHlGdlN6U0xEVlhsTlBLOWxfd3otbWlOeVFNb0k5cmhnRTNvakxGRXdrX2ZjOGhvVnRhLWdjQWJORC1Vd0FpOA?oc=5",
-   "source": "Spiceworks",
-   "summary": "",
-   "published": "2026-12-15T14:08:23+00:00"
-  },
-  {
    "category": "ai_creative",
    "title": "Star Wars: Knights of the Old Republic Remake Won’t Use Generative AI for Art or Code, Say Directors",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPenp5OWlrOXgteXdiSDdtVW96cl9MTDRYcGR0WGhLZlhQRGlnaFFSanJzSC1JdTI4WEE5WWdfUlBDbTlWczRQUE4xTXdrMXE4WXNhdXVQcFloSkswNTNXOTRSNDBycjRfRWdiU3JQWEVOWVh3dnRya3FDMWJ6NkE3dHUwRzNzQkRIdzFHdUZQYmhEeDgzNDVma2k0NGFBNGtPWWNQZEM5djNjei13WjM4NG5sSnJtVk1WdmsxTQ?oc=5",
@@ -618,12 +634,28 @@
    "published": "2026-12-15T13:35:47+00:00"
   },
   {
+   "category": "ai_workflow",
+   "title": "Hostinger Managed apps: How to set up and manage n8n",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVTZscFFNUnNTWEhzS2VyLXBfbXdYV1NPUU1UdnY0VmczUmpDMUJfbnVKYmZ5Q0hYNG5tbXJUZFlFN0sxbTgxOTZpRks1cXRvWV9YWFJWOWllZnlYWExPbFRwZUgtM3N2X3dfNEJycDE2N2FwOVF3eDA1WndNcWlYdlJxclRkV2RaQVBqS1RVbw?oc=5",
+   "source": "Hostinger",
+   "summary": "",
+   "published": "2026-12-15T10:57:14+00:00"
+  },
+  {
    "category": "ai_creative",
    "title": "Best AI Music Generators 2026: Ranked, Tested & Compared",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yaW1BVlR5QVh0SFVDYi12bkh3RWRKbGt3azg4NURoNWlwYmNLc1J3MkVmQmdEVkZ5Y0YtcWI5UkstN2hJenh3VFZmdnY1WGo0b19CazZqaXk?oc=5",
    "source": "Fello AI",
    "summary": "",
    "published": "2026-12-15T08:00:00+00:00"
+  },
+  {
+   "category": "ai_creative",
+   "title": "MVLAND Launches “Cinema Mode”, Turning Written Stories Into Full-Length AI Music Videos",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc1dCdmdVT0phLWp0R2ZFTWs1ZTg2RVViamx4QllUaXJUZHlDdGs4dXVKVUhqcEZMZTlVV2VKYTdhMHBpQnlKYnRaWlJaT3lXZjVJYlBQLW1RbDZVSUVnOHlqSFBVeTFlXzk0dFoxaFZwNk5rSVhoQmJYNHVnWnRFSWlJMk9Uc09CTm9FMVNfUGhCOVlrVkpSSDEyVUwtR0pW?oc=5",
+   "source": "Yahoo Finance",
+   "summary": "",
+   "published": "2026-12-15T05:02:00+00:00"
   },
   {
    "category": "ai_workflow",
@@ -648,22 +680,6 @@
    "source": "shattered.io",
    "summary": "",
    "published": "2026-12-14T23:46:33+00:00"
-  },
-  {
-   "category": "web3",
-   "title": "Block by Block: How DeFi Lending Markets Weathered ‘Mathpocalypse’ Meltdown",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaVg2YldGN2xaRE9CRjlqOXJGUUotNk43M0hmaFo3VG5ZMjB0cGZxd0lXSTJxRFNzNVBfSjZEVWQwbE9lUDNyMG1WZmwzTms1cFVhVHZxZVVYVnQwS081UGlOZ0tZanNYeE5ia1BFSlljcGtBZ2RFYy1kMFVoZmdGY1ZPdnBrT0kyUE9aamIwcnhJYkVwV3NrNXZOVEhnTHBfU1FQUE9LSWRCeklqUUM4MlMtN24wT0N5Ry1iUDdPT19XRkc2RGc?oc=5",
-   "source": "Galaxy",
-   "summary": "",
-   "published": "2026-12-14T22:27:04+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "Hostinger Managed apps: How to set up and manage n8n",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVTZscFFNUnNTWEhzS2VyLXBfbXdYV1NPUU1UdnY0VmczUmpDMUJfbnVKYmZ5Q0hYNG5tbXJUZFlFN0sxbTgxOTZpRks1cXRvWV9YWFJWOWllZnlYWExPbFRwZUgtM3N2X3dfNEJycDE2N2FwOVF3eDA1WndNcWlYdlJxclRkV2RaQVBqS1RVbw?oc=5",
-   "source": "Hostinger",
-   "summary": "",
-   "published": "2026-12-14T21:59:49+00:00"
   },
   {
    "category": "ai_creative",
@@ -741,7 +757,7 @@
    "category": "ai_general",
    "title": "Anthropic CEO Says None of Its Models Are Too Risky to Release",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVVpWd1RKZjRrNl9RMjVVbm1vMlJhSFJiTnZ4dGthVE5IM1JKWEE2QXQ5TWR2dHVHZ2NTcGVENklCTjJGWmNTVWZ1TGFfeWVPX0JCbzVJVXI5VGlaVUJfNW96MnNQZUtQUlQ3bUk3Wmh0M1BQbkh0YkJyS0M1b2dDbEhiSUNRN19xX1ByelJBWkxvM0psZ0I2bVlzS2t4SUZpZnR2S0dfUENLdHRkLUZsSWRsTQ?oc=5",
-   "source": "Bloomberg.com",
+   "source": "Bloomberg",
    "summary": "",
    "published": "2026-12-14T04:43:00+00:00"
   },
@@ -882,14 +898,6 @@
    "published": "2026-12-11T17:33:39+00:00"
   },
   {
-   "category": "ai_creative",
-   "title": "10 Best AI Music Video Generator Options in 2026",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZU9nUDFYemdZNHh5dUphT242SGdWXzFLdmJPemRTOGsxaGJaTGRtSThsTU8wNk1DbC1qSzZQX0R2d3pzVUUtTjVMVjJFbVdTOVhMbl9XblRWUzlDOXFkNFRwSld4SGRseEh0R3dRMEhTcUJGT1dfNFdOWWtCR0FsT3liVV9hcG1zRksxQlNhejhyTmd1a1dv?oc=5",
-   "source": "New Wave Magazine",
-   "summary": "",
-   "published": "2026-12-11T16:27:34+00:00"
-  },
-  {
    "category": "ai_workflow",
    "title": "Another Duo and n8n Crush the AI Black Box, Without AI — LBB",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMDBFdEpJRm5tNHlJVmQtcExhUk5xOXpmX2QwSjMxWTNFRWlCVTU1aTNCcmRwWU16ekp1eUlxVnU5MGs0WTdUNHhWdFhCZTgxMHJWRUhtNTlDRHFDWDhHVHFjWWkyc2dfeS15bWNTc0Vjcjg2ZldmdkhvdHlNQUNtdE9EcjlUTnM?oc=5",
@@ -944,14 +952,6 @@
    "source": "Hugging Face",
    "summary": "",
    "published": "2026-12-11T00:00:00+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "Databricks launches Genie for Financial Services to tie AI agents to a firm’s own data",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOXZFNW9ma3JxZ1VWcE1pSEM3VGxTcFNjQWF4cDJwRlBiOXdmRlBVYTNVSWFlY2FpQUtxYmFfS3lnUWdaalBzQ3UtQlhucVlUMWdwWFVmWkhLWGlFdl9mZmlRRzlwUDhraXg4WkppaUktVTBMUFlXTGdKZ0kzaHZRMVdoSUJjQmhoTVlGRnZRRDdsQV9FYS12Z00yNGozaVlGZGNGeERpNnhsekgzcHV4cURJdFhBSHBJNG1ZRmhNVQ?oc=5",
-   "source": "SiliconANGLE",
-   "summary": "",
-   "published": "2026-12-10T22:19:00+00:00"
   }
  ],
  "errors": [

@@ -1,21 +1,29 @@
 {
- "updated": "2026-12-19T00:38:35.715712+00:00",
+ "updated": "2026-12-19T09:22:46.782840+00:00",
  "items": [
   {
+   "category": "ai_workflow",
+   "title": "n8n Agents Adds Guardrails in Preview",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94LU9EdmxEZWRPcWt6NDdfUjZtcDdoSDMtWldpTUpkM3k0b0VhQnBuWW01X2dUSnJqOGlSVzA2Vnp5TDdfZmZzSjI0STVYblFGLXdqNm5ZMjRxek9ZWmw0SXcyQXI0QUdOSjlaUXJ0cHBHOEgyWkE?oc=5",
+   "source": "remio",
+   "summary": "",
+   "published": "2026-12-19T08:49:42+00:00"
+  },
+  {
    "category": "ai_general",
-   "title": "Google, OpenAI and Meta release new AI models",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNam9GQnlUWnVJVU1uT3hrOW1JUmVpVFZRdEZFdGNTX2tCdkRKZWhrdEp1TjRhdW1vMkh5SjhoNWtMNms2MU11LWlldFNnRTVzVGFCalp0WFJqVkM1eEtLanowanVrOHRYQzFwZ29YQXVNNzd3dXlmVm96S2ptVk5ZMkhjMXZQbkJf?oc=5",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5",
+   "source": "OpenAI",
+   "summary": "",
+   "published": "2026-12-19T08:08:17+00:00"
+  },
+  {
+   "category": "ai_general",
+   "title": "Foundation Friday: Google, OpenAI and Meta release new AI models",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWEtbjFmWHVmNDJvNXk4N0xNd2JZbFJjaUdOa0hkSGEwYWgwTHdLQnE1U3cyaUhHeDJpWlRVX0htMHdlM01iRTZzLThrWHVGX25EVTZnTm85WnB6VFhVSGtLTEtna1owQ2hWTm1lZTRsemhNVVFvc25pWmNoZHlUby1jVDk3aVFtNGlnSTJrcWNrd3l1aUFiR3J4cnlzUTNE?oc=5",
    "source": "SiliconANGLE",
    "summary": "",
    "published": "2026-12-19T00:17:00+00:00"
-  },
-  {
-   "category": "web3",
-   "title": "Stablecoin Expansion Creates New Business for Financial Crime Specialists",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN2pFQW0tQkNHYUlUYThkOE1XeTJ0X3pLdHB2SXdmMEpnVzUxaU4ycWFYX2JvQl9DOG5hZ0ZqbEU5c3I3VGRCcGROSFU1RDVzel9wTnVrblBMLTRQRkQ3dEZpQV9sX2FLcWw0OVFJeXFaY1cwYVJQNFk3Yk9ZN2U4RnZCNk1hQmRQRVFfb004cVN3QzNtV2sySV9BN2tBYURUdXhHR2xoaTJfd29lUjRweTU3cw?oc=5",
-   "source": "PYMNTS.com",
-   "summary": "",
-   "published": "2026-12-18T22:47:01+00:00"
   },
   {
    "category": "web3",
@@ -74,6 +82,22 @@
    "published": "2026-12-18T20:49:01+00:00"
   },
   {
+   "category": "ai_general",
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNzNOdlVBZE54NmpIU29JVU9vV3llTUxwcWxHV05QTlNxZEhrU3RzS1hlNFZIVVRqZk1OZjlDY0pqQnZnT1BLRzRNR01vSVRUVm5GWGxmbU9nSjc0WnFuOFAxXzlBLVlERFhrQkRscXR0ZFViZ25MbTMtYUhNTHpVTlJETGhyOU93UGtYVnRxTE4weEhUSHBCd0JHdkhpQUlGLTFsaFZMUl9ZeFRIU0xvalBB?oc=5",
+   "source": "TechCrunch",
+   "summary": "",
+   "published": "2026-12-18T20:48:26+00:00"
+  },
+  {
+   "category": "ai_creative",
+   "title": "Streaming platforms like Tidal have implemented AI music bans, even as some listeners embrace AI-generated tracks",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTThITml2RHdpZk9TVWFUNFVFRDNxSTQyNUk3MElhQkNiODB2eHRjeHF3T25GVlVoZEVlcGYtODhsa0lia21sa19ia015T3hnTlBEU2toU191cGZoaWxWYUd1QndpQVVNYll1bzFjY2hES0FYdnJMM3dPdHpobE9iV2xCdk1OWUJXYzV4TG1lOVo?oc=5",
+   "source": "Iosco County News Herald",
+   "summary": "",
+   "published": "2026-12-18T20:47:01+00:00"
+  },
+  {
    "category": "web3",
    "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
    "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -88,14 +112,6 @@
    "source": "CBS News",
    "summary": "",
    "published": "2026-12-18T20:22:13+00:00"
-  },
-  {
-   "category": "ai_general",
-   "title": "Introducing GPT-Live-1.2 with full-duplex video",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5",
-   "source": "OpenAI",
-   "summary": "",
-   "published": "2026-12-18T20:10:59+00:00"
   },
   {
    "category": "ai_workflow",
@@ -130,14 +146,6 @@
    "published": "2026-12-18T19:36:02+00:00"
   },
   {
-   "category": "ai_creative",
-   "title": "Streaming platforms like Tidal have implemented AI music bans, even as some listeners embrace AI-generated tracks",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUzd0b0RRdWh0NWhzdHBXRUxXbmhjdXFLSVNqZ2Y1dkx4bk5ZYTh4ck1JekVqeHhwZmNSWFF1WTdaVF9EMUp4TVh4SERFUHNPMVVscjhzenM2Y2FYQmVrQzctWU5nak5VODZ1RUtvVm03dWFVcTBRU2VUM3hHRXZFQXlHNU9MczVCVWI3RjhleGJSZ0NSMURMb0tOTHBVZ05aWjNTM0VIWVdPMm9wcVpySVBuRUliZ0MwVm1rZVA0Zy01V0p6TUh0QnRSeVFCMmdlaFBUYkFMR3NSYmZYT090Nw?oc=5",
-   "source": "The Conversation",
-   "summary": "",
-   "published": "2026-12-18T18:14:29+00:00"
-  },
-  {
    "category": "web3",
    "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
    "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
@@ -160,6 +168,14 @@
    "source": "Simon Willison",
    "summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap…",
    "published": "2026-12-18T17:30:39+00:00"
+  },
+  {
+   "category": "ai_creative",
+   "title": "88+ top gen AI how-to guides for enterprise",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWTlLUTZDcTBzVkVOUHIxbkxBemlqLTgzeVpkUW4yTUktTklDWjNnSnRRZkh0OWpwSGVCQ1RscWFaZW5ZQUVnUXhHZzkwLVQ1a2pxSXFUcWN0V3ZxRVBQQVJYSFlfQURBT2V5ZmFGbm5lUlVUNUFIMFVNdUJBQ2tFUGpFbVNvWFRURlFXc28xSmhZTzFXU0dyUFplNWlRQUk?oc=5",
+   "source": "Google Cloud",
+   "summary": "",
+   "published": "2026-12-18T17:22:08+00:00"
   },
   {
    "category": "web3",
@@ -339,14 +355,6 @@
   },
   {
    "category": "ai_workflow",
-   "title": "Hostinger Managed apps: How to set up and manage n8n",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVTZscFFNUnNTWEhzS2VyLXBfbXdYV1NPUU1UdnY0VmczUmpDMUJfbnVKYmZ5Q0hYNG5tbXJUZFlFN0sxbTgxOTZpRks1cXRvWV9YWFJWOWllZnlYWExPbFRwZUgtM3N2X3dfNEJycDE2N2FwOVF3eDA1WndNcWlYdlJxclRkV2RaQVBqS1RVbw?oc=5",
-   "source": "Hostinger",
-   "summary": "",
-   "published": "2026-12-18T04:06:37+00:00"
-  },
-  {
-   "category": "ai_workflow",
    "title": "Quoting Gilad Edelman",
    "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
    "source": "Simon Willison",
@@ -450,6 +458,22 @@
    "published": "2026-12-17T17:52:43+00:00"
   },
   {
+   "category": "ai_general",
+   "title": "Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I.",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUVPWGExa0ExTS1nbEhIWTNqUkgtZFUzaFV4NDcwMS11aFRwSkRWZEtPY21fRXVOY0thaU1JMjZJTTN3elJaNzFkSVgxT2JMZDZWWFIyem1RSGx6QzlxWTdZQ0RFR1hwUVhPNkNXckJDX0JQQkJ1dEZqSkhCT01qVkctUFhnQkk?oc=5",
+   "source": "The New York Times",
+   "summary": "",
+   "published": "2026-12-17T17:00:07+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "U.S. Bank completes its first stablecoin-enabled fund subscription",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUWx0ZUFYS05nR0pwV1V6eFVDWF9MRE40OVhoTjJWTXBKU1lyNGxWREVfSF9oWVI4b0xRZFFmTkpIVFlVNXJ5bHRGNHZXbEoyNjAxWHM5VEd5Q3hvd3VPOVRnZ2F3RUViZEt6V3M0QUhBVy10TE4xNmhZWElaeHJaRzVCOUVoSEN2N3FWNE1wZEVpdEFSd0NENENqWGY5VnB0TE1GZDZ1N1p0eExQUzEteDRScDdyWmNGVDdrRHhlZ3NsT3RrTnhKeHJfTWwya1RBS21BWFZB?oc=5",
+   "source": "U.S. Bank",
+   "summary": "",
+   "published": "2026-12-17T16:37:52+00:00"
+  },
+  {
    "category": "ai_creative",
    "title": "Best AI Music Video Generators for Full-Length Songs in 2027: Which Tools Can Finish a Whole Track?",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlNGpIUkV1b2pLRGpPWmZQdy0zYWxCUVJESHQ1aS0xWWlkMXNuTGVzQnp6U2dnUmR6a0NSS1F6djVlMEtTQURnS2ZXT2NQNDIybUdzNUZYVl9HdW9iUU9mZjRJMzF2c0ZqeEpIN2w4YWpCUQ?oc=5",
@@ -460,10 +484,10 @@
   {
    "category": "ai_workflow",
    "title": "Blotato Launches an Official Zapier App for Social Media",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZVlJUWc4T1NTT0ZTQmtma0JTMzVGS09SQ1YxTUJaMFIwcTBoTEFkWmVfNnBVUTF4S1h3alQzdVlRTXppY3pJd1k0Y29GUUhXUWNhUXFFb3BYWGdxaXJvNzdiSE1XSnVsZzdJbHZ6SFE5bnJZbHUtZFJkS1ZqemJ0QW9sLXRHUGNCenM4b1BiR2s5Yi1kQzhGV2dKam5YazZOUllYZXVtcUhWbC1VZXZVNQ?oc=5",
-   "source": "The Jackson Sun",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcmZJYktBQ0xLWV9rSzU3ZUN1bmtjVUJyQTNUd1dOZXBaUWdvN0g3VktMZThDenVSUC13RkY1WVAtakZkSHBuQXJtNFdYTkVzcDlTSmluY2pEWVQ5RDhwalBkZWI1OENrM2NTQmdmdFQ3b2txajZlaU9KUFdxVEJTTFdSXzI0RXRvX0wteFlLSUJJeTFfVWpGQkpXaGhPM0I2REJXeXlrSk5vNDNldE1VMjM0NXZwR1ZxdzFj?oc=5",
+   "source": "Daytona Beach News-Journal",
    "summary": "",
-   "published": "2026-12-17T15:41:42+00:00"
+   "published": "2026-12-17T15:41:39+00:00"
   },
   {
    "category": "web3",
@@ -488,6 +512,14 @@
    "source": "Music Week",
    "summary": "",
    "published": "2026-12-17T12:30:00+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "Current price of Ethereum for December 17, 2026",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01cExUaHB6eGpsdjJMcDRwaldYM1pTNV8yWXBHaTNvMEdkVUp0WnhiOEo2Y0x5LVAwV21BbElJaUU2VFlzdW1JWGlOZm4telEyWXhraUdZeDdiZVNFS0MweXJrZ3pudF9o?oc=5",
+   "source": "Fortune",
+   "summary": "",
+   "published": "2026-12-17T12:00:00+00:00"
   },
   {
    "category": "ai_creative",
@@ -634,6 +666,22 @@
    "published": "2026-12-16T08:05:40+00:00"
   },
   {
+   "category": "ai_creative",
+   "title": "Grace Bowers slams older musicians who use AI in their music after discovering deepfake videos: “It makes you look extremely out of touch with the younger generations”",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKWE9uS1R4N2Fsbi1nU0dLTEtTZjVIbXNBb1ZGYjhqVTU3Tmc1NTBVNU90Qmgwd0xwQlV0QXhQejFmY3JpR2pxTXlFSE9IRkdGSXNqZ1NNNW5ZX2wtOTZpSU55LTVfbVNB?oc=5",
+   "source": "Guitar.com",
+   "summary": "",
+   "published": "2026-12-16T03:27:35+00:00"
+  },
+  {
+   "category": "ai_creative",
+   "title": "Top 6 AI Music Generators Tested in 2026: Best Tools for Creators, Streamers, and DAW Workflows",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWGlUcU94YUJobTM1ZUNjbVNmREI2ZjdOSHVDbGdYSkI0S2lhMkNWVl9kMkNpUkhTT2NPemVIWVZvT1NJMXRTOVN0WF9uUmpBUEJqTnluZzAwTmk2QUtsZlNzR3pQMGpNQWVNU3owcHdGSklvOUJMSGVFb1dTTVNGOThBZmoxVjFkY1A0bU0yb2lGTDN1SE0wZTZXM2s2YjlhZGswcnZGdDdmZnRVY0h6LXFvY2dzX05US3EzRXhaOA?oc=5",
+   "source": "Tech Critter",
+   "summary": "",
+   "published": "2026-12-16T02:53:12+00:00"
+  },
+  {
    "category": "ai_workflow",
    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
    "link": "https://huggingface.co/blog/tokenizers-v1-release",
@@ -643,19 +691,19 @@
   },
   {
    "category": "ai_workflow",
-   "title": "Anthropic's 43,000 AI agents at work: The takeaways",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOXzlvTmlzUHdfMFQ5akZ3N200ZXliU2I0TlB5R2VYMlBkMFRNOFZqXzdvaDhrLUpyZzB5dUtyclZuRWFyT01teHBIZkdBRUI0T2NhZGdfY3FjU0FENmFKQ01nZmE3a2c2WDNmLUQ0djA0ZnJSZWtZNTJjMk83ay1kRjVHMHA2ZEdaMlIwRWRrYw?oc=5",
-   "source": "Constellation Research",
-   "summary": "",
-   "published": "2026-12-15T22:24:46+00:00"
-  },
-  {
-   "category": "ai_workflow",
    "title": "AI agents are running into a busywork problem",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUDRDMmUxUGJON0hWdDl3Q2ptYU9ZNzdqVE53a0JuNHhKTkNxSTIwVG5XSUtmUWZWR1BsUDVic1NUYUJKdk4xZlFjR3ZoZmhRaUlLNTVOSmlNM3pUbTFYOTVOZU5qV2lCSFRVT1pJMVd4RU5GVmZrenAydXQ3R1ZSc1Y3VnQwNmc?oc=5",
    "source": "TechCrunch",
    "summary": "",
    "published": "2026-12-15T19:48:51+00:00"
+  },
+  {
+   "category": "ai_creative",
+   "title": "Meet Google Flow Music, the AI Team for Vibe Coding Music Production Tools",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzQnk2Z2Mwdk9NOGdhNHJtV3VZRTU1TkplazZydC0xaWstX2ZvRk9sbWM4R1lBUzV2cmxEQ1NINlU3dEJoWXowdXJLclNFZFdlcUpONjRoV3dQRDlGOTVIN3hNOURRblJHQXJKMngwZ0I?oc=5",
+   "source": "Billboard",
+   "summary": "",
+   "published": "2026-12-15T18:01:00+00:00"
   },
   {
    "category": "ai_workflow",
@@ -706,14 +754,6 @@
    "published": "2026-12-15T15:07:56+00:00"
   },
   {
-   "category": "ai_workflow",
-   "title": "How native AI workflows are replacing glue code in 2027",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaU5CSlVVUS1RMmJoaHVoeHhYVVdrR3dlTldfc1lEcjRJNlMxUjdiWDY4YTJPQU5jLVRxbFFSRDBSRWRNbXBkNHZib3B2SHNPcHlGdlN6U0xEVlhsTlBLOWxfd3otbWlOeVFNb0k5cmhnRTNvakxGRXdrX2ZjOGhvVnRhLWdjQWJORC1Vd0FpOA?oc=5",
-   "source": "Spiceworks",
-   "summary": "",
-   "published": "2026-12-15T14:08:23+00:00"
-  },
-  {
    "category": "web3",
    "title": "RedStone to Deliver Post-Quantum-Signed Data to Ethereum, Starting With Securitize Tokenized Funds",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQXVHbU1KTjBpbUtzOEk3ZU8ydkZ5QkhiSmI4TTZHQ0I1QnFhd0dnRGkyeUk4dk5LUnotWm5yYnQ3blhfMmJNN3lndTk1X2xLYXBwZGhEMEN6TEkzNVJYa2l4bndOVzNPNnFWSktDdEx0OW5yR2xrVUhKWk9IN2VGVjE1dXlGMnpTNjJCR1pXclYtUVdETThid3d6bE5kOUk1V0dOZ3huQXBzUVVyMTZrQ181ZlhtOUFMX1pmUUFaMEN3OWhyWF8xOExjLW1VdHlBZmlFdnhB?oc=5",
@@ -722,28 +762,20 @@
    "published": "2026-12-15T14:05:29+00:00"
   },
   {
-   "category": "ai_creative",
-   "title": "Star Wars: Knights of the Old Republic Remake Won’t Use Generative AI for Art or Code, Say Directors",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPenp5OWlrOXgteXdiSDdtVW96cl9MTDRYcGR0WGhLZlhQRGlnaFFSanJzSC1JdTI4WEE5WWdfUlBDbTlWczRQUE4xTXdrMXE4WXNhdXVQcFloSkswNTNXOTRSNDBycjRfRWdiU3JQWEVOWVh3dnRya3FDMWJ6NkE3dHUwRzNzQkRIdzFHdUZQYmhEeDgzNDVma2k0NGFBNGtPWWNQZEM5djNjei13WjM4NG5sSnJtVk1WdmsxTQ?oc=5",
-   "source": "GamingBolt",
-   "summary": "",
-   "published": "2026-12-15T13:38:22+00:00"
-  },
-  {
-   "category": "web3",
-   "title": "Current price of Ethereum for December 15, 2026",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4TG5SbERFVVd0OVUzS3FvX3EzRUpUWDJHRkVrcjdFcjlWRTBPQVVEMzJMYUY3YVBqYm1fakoxdEpZZjRtVGN4MlktRE1la1VfY2s2Ukc4eEhEa3JKN2hWQjVZdlItR2ph?oc=5",
-   "source": "Fortune",
-   "summary": "",
-   "published": "2026-12-15T12:00:00+00:00"
-  },
-  {
    "category": "ai_general",
    "title": "Anthropic Economic Index data release: December 2026",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYllzc2w2OThLM1pJSl9HMGpTZUVkZ0lpYTI4V1VIZUFSQWRiOHRoN0V5QUdsWWpSSzNkemRySGhsSnFaSUwxQmVNNzdCV1BrcU9Xcy1scmtkSHZ4ZDFVdmltTlBDcGxzbTVycnYwZHNFbllyMUFCazVnN3gyR3ZtMktR?oc=5",
    "source": "Anthropic",
    "summary": "",
    "published": "2026-12-15T10:12:09+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "HP’s plan to defend PCs against rogue AI agents",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdHZPb2x6MVhORVhGcElqUjVFWG4xYnhMdTRxZ1N1Vlpsdk5fYzRuUWlfSUhaSU80QmllU1h6ckVqUFJhNkVnZVlMZXc1MmZRMnoyRTVkdG9wcFJvTU11d3BnTUsyNzV3UW05Zm1ZbS1MSkRNX21KNVcyZktGdWljNEpYSmtLYUtBdmluLV9OMUwyQ2sxc21SXw?oc=5",
+   "source": "CSO Online",
+   "summary": "",
+   "published": "2026-12-15T10:03:50+00:00"
   },
   {
    "category": "ai_creative",
@@ -784,6 +816,14 @@
    "source": "shattered.io",
    "summary": "",
    "published": "2026-12-14T23:46:33+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "Hostinger Managed apps: How to set up and manage n8n",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVTZscFFNUnNTWEhzS2VyLXBfbXdYV1NPUU1UdnY0VmczUmpDMUJfbnVKYmZ5Q0hYNG5tbXJUZFlFN0sxbTgxOTZpRks1cXRvWV9YWFJWOWllZnlYWExPbFRwZUgtM3N2X3dfNEJycDE2N2FwOVF3eDA1WndNcWlYdlJxclRkV2RaQVBqS1RVbw?oc=5",
+   "source": "Hostinger",
+   "summary": "",
+   "published": "2026-12-14T20:40:20+00:00"
   },
   {
    "category": "ai_creative",
@@ -861,7 +901,7 @@
    "category": "ai_general",
    "title": "Anthropic CEO Says None of Its Models Are Too Risky to Release",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVVpWd1RKZjRrNl9RMjVVbm1vMlJhSFJiTnZ4dGthVE5IM1JKWEE2QXQ5TWR2dHVHZ2NTcGVENklCTjJGWmNTVWZ1TGFfeWVPX0JCbzVJVXI5VGlaVUJfNW96MnNQZUtQUlQ3bUk3Wmh0M1BQbkh0YkJyS0M1b2dDbEhiSUNRN19xX1ByelJBWkxvM0psZ0I2bVlzS2t4SUZpZnR2S0dfUENLdHRkLUZsSWRsTQ?oc=5",
-   "source": "Bloomberg.com",
+   "source": "Bloomberg",
    "summary": "",
    "published": "2026-12-14T04:43:00+00:00"
   },
@@ -920,38 +960,6 @@
    "source": "Nasdaq",
    "summary": "",
    "published": "2026-12-12T11:18:00+00:00"
-  },
-  {
-   "category": "ai_creative",
-   "title": "Best Ai Music Video Generators in 2027",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40b0kxSzViMGp6OXhBYW82RndxQzZ3a2haWE5oZ3VSR0htSkFtc2lfQkdKV2JRWjItWnQtc2ZCX0tQNk1fUUpzMlJDUW8zNzlaSEJEQVlmNVdMSGxHb0hoU3N6d0JNVVFpemg0YmJjbVo?oc=5",
-   "source": "GigWise",
-   "summary": "",
-   "published": "2026-12-12T10:19:04+00:00"
-  },
-  {
-   "category": "ai_general",
-   "title": "Anthropic pauses some AI work and warns its technology has gotten riskier",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQjdTdldsT0I1LTFLWkFsLUo5aTdkU0JnMkFEZ0RYYjE1cEdfelJTS0UwU1VhY2ZpclNNb2lQWE82Z09Ldi0xaDFMcm5EdHdUUjhtQXpKMWI3anczemo3QWtqSmQ2ak90MGlGSDFRTmZXUVpsb2daRjZIZFRHc2lsZFgtNDRZZUEzNGpSR0ZUalk2QnFSakliMW16RUtQYkd0NFA3R1Rrbm9jSzlqZnRSRmNPWGotYVhsRmZObjBnOURiZw?oc=5",
-   "source": "The Washington Post",
-   "summary": "",
-   "published": "2026-12-12T06:01:06+00:00"
-  },
-  {
-   "category": "ai_general",
-   "title": "OpenAI GPT 6.3 Astra Will Force Anthropic to Release an Internal Model",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSkt1VUdsblpCYUVTUTU5d2EzQ09ncXN0V052N2Zrc3ZXZk5CLU9GQXZjak85NkEwY1lqQ0NTUFJMV2w3WmVRR1dvOVB4MTVDUzhSeWFRaGZvM2p3T2Z6N0NmdE92QkkwT2dBWGpaai1QdlYxck1DdTRXcWctWTQyOTZqWVFzSVMwbnlwVFhQRlRyNVoya01QTnpYMURiblRpUUdZUk9DX2lTekpPTUZkLUtnTQ?oc=5",
-   "source": "NextBigFuture.com",
-   "summary": "",
-   "published": "2026-12-12T01:44:57+00:00"
-  },
-  {
-   "category": "ai_creative",
-   "title": "11 Best AI Music Video Generator Tools in 2026",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMWR2enIxQVBSNDRoQXRNcWl1c256MDJzT3NvaUV6bVd1ZDZQbV8tU2FXVTd1RkZCUksyd0RwVlVfUEVzTjJvRXRacXJ2Y2g3eGhSUTFGU1Z5UDIySUwxSHpxNVRGazV6VG1JT1VhNXBHOFR6RXFldDByRXMtcDliODYtR3ZHUQ?oc=5",
-   "source": "Film Threat",
-   "summary": "",
-   "published": "2026-12-12T01:05:25+00:00"
   }
  ],
  "errors": [

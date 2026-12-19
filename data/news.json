@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:10:32.198837+00:00",
+ "updated": "2026-12-19T21:27:00.556869+00:00",
  "items": [
   {
    "category": "web3",
@@ -64,6 +64,14 @@
    "source": "Skadden, Arps, Slate, Meagher & Flom",
    "summary": "",
    "published": "2026-12-18T22:48:04+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "Stablecoin Expansion Creates New Business for Financial Crime Specialists",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN2pFQW0tQkNHYUlUYThkOE1XeTJ0X3pLdHB2SXdmMEpnVzUxaU4ycWFYX2JvQl9DOG5hZ0ZqbEU5c3I3VGRCcGROSFU1RDVzel9wTnVrblBMLTRQRkQ3dEZpQV9sX2FLcWw0OVFJeXFaY1cwYVJQNFk3Yk9ZN2U4RnZCNk1hQmRQRVFfb004cVN3QzNtV2sySV9BN2tBYURUdXhHR2xoaTJfd29lUjRweTU3cw?oc=5",
+   "source": "PYMNTS.com",
+   "summary": "",
+   "published": "2026-12-18T22:47:01+00:00"
   },
   {
    "category": "web3",
@@ -290,6 +298,14 @@
    "published": "2026-12-18T13:18:36+00:00"
   },
   {
+   "category": "ai_workflow",
+   "title": "Hostinger Managed apps: How to set up and manage n8n",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVTZscFFNUnNTWEhzS2VyLXBfbXdYV1NPUU1UdnY0VmczUmpDMUJfbnVKYmZ5Q0hYNG5tbXJUZFlFN0sxbTgxOTZpRks1cXRvWV9YWFJWOWllZnlYWExPbFRwZUgtM3N2X3dfNEJycDE2N2FwOVF3eDA1WndNcWlYdlJxclRkV2RaQVBqS1RVbw?oc=5",
+   "source": "Hostinger",
+   "summary": "",
+   "published": "2026-12-18T13:08:51+00:00"
+  },
+  {
    "category": "web3",
    "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
    "link": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
@@ -395,14 +411,6 @@
   },
   {
    "category": "ai_workflow",
-   "title": "Hostinger Managed apps: How to set up and manage n8n",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVTZscFFNUnNTWEhzS2VyLXBfbXdYV1NPUU1UdnY0VmczUmpDMUJfbnVKYmZ5Q0hYNG5tbXJUZFlFN0sxbTgxOTZpRks1cXRvWV9YWFJWOWllZnlYWExPbFRwZUgtM3N2X3dfNEJycDE2N2FwOVF3eDA1WndNcWlYdlJxclRkV2RaQVBqS1RVbw?oc=5",
-   "source": "Hostinger",
-   "summary": "",
-   "published": "2026-12-18T04:06:37+00:00"
-  },
-  {
-   "category": "ai_workflow",
    "title": "Quoting Gilad Edelman",
    "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
    "source": "Simon Willison",
@@ -464,6 +472,14 @@
    "source": "Simon Willison",
    "summary": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his…",
    "published": "2026-12-17T21:14:21+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdHhEOFRaSllmUDhxWDhwVzZ4Tll3RWd3b3pWR0NFdUxKdXJoX05iZUFKWGtiTTVhamRwWENUUVdjU0JsdVUzMWplMDVpZC1NWVdJWi1FallpeVl1MS0zUHF6NkQ4d3M1QTVKXzJ3ZTFnbms0ZV94NS1uLWNJcW9qdEh5NDlwTGV0cGZuelMybnhRQjZLRnEyMHJHVGxSbnhjMlQ1aTk2V0tsaThDWndHOGNGczFVQmh6TDd1MjFqQThRUQ?oc=5",
+   "source": "CoinDesk",
+   "summary": "",
+   "published": "2026-12-17T20:44:33+00:00"
   },
   {
    "category": "ai_workflow",
@@ -549,7 +565,7 @@
    "category": "web3",
    "title": "Trump Stablecoin Sheds $3 Billion in Latest Hit to Crypto Empire",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRFNaVXV3X1VaSUM3TVhUZWZuV0g4WFdIVjVVVEJka01ScmxoZW5PcExnc2pXQ0hVM1lYbWYyQ2JFR210NVk0ck1Qc0NMWDJaVDhMajZ2MGN6ZWt4bnp2cjdIcmVVeDV1LUdJZGd3dGtHMVRDTUJyZHhzYWhETjZyQUtGOVVtSDNXZnFDR3lrM3NoQ2hySERMNDFtLTdYbk5jOGwyNVpjSUVJVjlzWjlMQmNUNDA?oc=5",
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "summary": "",
    "published": "2026-12-17T12:49:13+00:00"
   },
@@ -747,14 +763,6 @@
   },
   {
    "category": "ai_workflow",
-   "title": "SPONSORED: AI agents: be prepared to fail",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTHd5OS1xSTNOZXIyakx1YTVFM1g1Ni1lT2pTQUN5TTdXN3d3VVRkRkF6ZWI3NEZtY01fVFkyaEYzYUszenM3R2RRdHRiMjZFLUszRlpwRV9QUFpKY2oxc0hfcmZvM3lEQUhsZ0l2bGRCS0VRbWFOak9pZjF3NlJPdkdEMF9yMjludDdreUpsY2I2TmpYSkZOM0xtOXQ?oc=5",
-   "source": "The Register",
-   "summary": "",
-   "published": "2026-12-15T16:00:00+00:00"
-  },
-  {
-   "category": "ai_workflow",
    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
    "source": "Hugging Face",
@@ -768,14 +776,6 @@
    "source": "Hugging Face",
    "summary": "",
    "published": "2026-12-15T15:13:08+00:00"
-  },
-  {
-   "category": "web3",
-   "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0ySHdwbk9FeGRKaXRPd19uSDlDOFkxQTUyUkowQmRhRmVxaThpbUVzR1RjN3FWcVZvQ2gydVNyWTlYOXJYMWlPaEltc2RDWUZfZDg1dl8tVGYtaEgwTjRwSXN3OXlTV0NvMHp4ZEg2aEhRVGo3UTZnQkdIaw?oc=5",
-   "source": "Unit 42",
-   "summary": "",
-   "published": "2026-12-15T15:07:56+00:00"
   },
   {
    "category": "ai_workflow",
@@ -803,6 +803,14 @@
   },
   {
    "category": "ai_workflow",
+   "title": "GitLab backs off from hidden messages to AI agents after online pushback",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbHBUNFB1bVlnLVBNdDhyUXhndnFOZlFhZldHUjI4dFV3WmJjOVJYMzFuTEpVVTZfVXFOcllXX3FGekVKTGYzdVg2NTlIclMzUFhCVHlQNXRMVXBmQWNOcWx1dGZaQWRKOFFOX3l3aVdRQUJvX1lCUEJ2WkJMQV9BTnBTa2hsTlRackMyLXdfU09nOG5GRklZdkphVVE1c0lpTjJFWVRQZnMxUlYzQkhua1Z0UzJWdXhDQ2dv?oc=5",
+   "source": "InfoWorld",
+   "summary": "",
+   "published": "2026-12-15T01:37:54+00:00"
+  },
+  {
+   "category": "ai_workflow",
    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
    "link": "https://huggingface.co/blog/diffusersjs",
    "source": "Hugging Face",
@@ -819,11 +827,11 @@
   },
   {
    "category": "ai_general",
-   "title": "Amodei: 0 Anthropic Models Too Dangerous to Release",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdUl3YjItNjhhWHZxeUIzM2l2N3dSLTN3UUVhVVlwZXJocXQ2MmFqV0g4QjJWOVpOZk9WbXNiRk5HdHBWRDZqSWlmX3EzNVdWQmVSNWVPMjBWeUJWdjhXS3JNRXdwRjlwZ1VyYXN4cWpiOXV4a3AxZVdVYnFyOThHdnJ0Y0t3RE9TcjBERnA3R1ZpRWJY?oc=5",
-   "source": "shattered.io",
+   "title": "OpenAI’s Skydive AI model can see your screen, listen to your commands, and operate desktop software in real time",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14WGdrZmlzdFVsQVAzMXZldGwyek1QekJGMmRzYTFFaklzTGg1RmpOWFdmRFdWSnZKSTFoUlduQWx4OW9FbE4tWTgzcFJjM2lSU1MwOXNRT1huemdhU2hJOXcxc2Ztcm9VRFg2YVh4SmJnOWJxQnVZ?oc=5",
+   "source": "Fast Company",
    "summary": "",
-   "published": "2026-12-14T23:46:33+00:00"
+   "published": "2026-12-14T21:36:38+00:00"
   },
   {
    "category": "ai_creative",
@@ -898,6 +906,14 @@
    "published": "2026-12-14T07:26:00+00:00"
   },
   {
+   "category": "ai_workflow",
+   "title": "Zapier says AutomationBench 1.5 makes AI agents go five for five",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE8tcWtNaUZFZXFaOFFNM3JYM25kZUstYm9MZGZ6VTJXcFZ2UUV4aXhIMzc5cmNndTRXMDRXVXJKUFBfdw?oc=5",
+   "source": "Digg",
+   "summary": "",
+   "published": "2026-12-14T07:01:19+00:00"
+  },
+  {
    "category": "ai_general",
    "title": "Anthropic CEO Says None of Its Models Are Too Risky to Release",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVVpWd1RKZjRrNl9RMjVVbm1vMlJhSFJiTnZ4dGthVE5IM1JKWEE2QXQ5TWR2dHVHZ2NTcGVENklCTjJGWmNTVWZ1TGFfeWVPX0JCbzVJVXI5VGlaVUJfNW96MnNQZUtQUlQ3bUk3Wmh0M1BQbkh0YkJyS0M1b2dDbEhiSUNRN19xX1ByelJBWkxvM0psZ0I2bVlzS2t4SUZpZnR2S0dfUENLdHRkLUZsSWRsTQ?oc=5",
@@ -944,22 +960,6 @@
    "source": "The Motley Fool",
    "summary": "",
    "published": "2026-12-13T10:05:01+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "Zapier’s Next Gen Zaps give AI-built workflows a life after chat",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE41WGZPbGd0ZTBaOGFOLWQzd1VjdjFNdkFPQWF5TjdZYzJkclJNNmloNkxHZkxHX05UenZGOGxadlRodw?oc=5",
-   "source": "Digg",
-   "summary": "",
-   "published": "2026-12-12T19:46:58+00:00"
-  },
-  {
-   "category": "web3",
-   "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORjY2cnlkMlI5VEtyRDNKTWJYZGRUMXY4eDR4MURZSXlZSXdjVWpWcFFPcENhSnVzajhzZVplWVRlVENqRVpzUzVfLXliZXJXeU5TTEF0dk5qMFlWS2hOOU5lOEl0TEdFWGo5QjdWS2ZUb0FEMXZfTTE5QU8waldNV2Q3Z2lMQkphbHVfa0VYYUxhelZvQ2kzdnlONzlJVnFuZVNXZ0Q2YURkRTRwU3RMNkgyUS1jdUFGNUNxaXQwTnBqSl81dnd6bVNiYTRyRk4xTWtRajlEV3dXelk?oc=5",
-   "source": "CoinDesk",
-   "summary": "",
-   "published": "2026-12-12T17:16:39+00:00"
   }
  ],
  "errors": [

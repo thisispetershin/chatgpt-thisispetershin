@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-19T21:27:00.556869+00:00",
+ "updated": "2026-12-20T05:14:39.581209+00:00",
  "items": [
+  {
+   "category": "ai_workflow",
+   "title": "I Let AI Agents Manage My Portfolio. Here’s How They Did.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQREQwczVyV2ZHTVlPc1VBSTM2SlRoMUlQLUktQ1QwN1k4d01rZ3JWWWFzcjJtMzltMjRZMmNXRWJpOXlfOEFzUmxVQ1g1OWNSdExySzIzc1RubTRVZTZCM0ZncGdqZWJwQ09ZTnVTeEVsSXlKVGFKWFU4d1JIQVRmbjlvTW5FOF9jOWotUWh6OUNrc1Voc0hv?oc=5",
+   "source": "WSJ",
+   "summary": "",
+   "published": "2026-12-20T00:00:00+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+   "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+   "source": "Simon Willison",
+   "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the…",
+   "published": "2026-12-19T23:56:01+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "Quoting Maciej Cegłowski",
+   "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+   "source": "Simon Willison",
+   "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely…",
+   "published": "2026-12-19T21:53:24+00:00"
+  },
   {
    "category": "web3",
    "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
@@ -24,6 +48,14 @@
    "source": "Howl.link",
    "summary": "",
    "published": "2026-12-19T12:37:23+00:00"
+  },
+  {
+   "category": "ai_general",
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
+   "source": "NPR",
+   "summary": "",
+   "published": "2026-12-19T10:00:00+00:00"
   },
   {
    "category": "ai_workflow",
@@ -56,14 +88,6 @@
    "source": "SiliconANGLE",
    "summary": "",
    "published": "2026-12-19T00:17:00+00:00"
-  },
-  {
-   "category": "web3",
-   "title": "GENIUS Act Updates for Banks — Including Banks Not Issuing Payment Stablecoins",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRzVKNmZUemhzbzlnMFhoMm5RRW1zYUxQalAteklDUmNTQi1VdjV6YUpMQkVMWHBDc2F3SWZKOGRIZ0VDQnhESmoyckNQUlV6bUQ1bEhFTGpSSkF5ZXpsNmh4Sy1Mb1l1bE5faXFlVU9JeFc5MWw4OXVqOUdzbnQ3a3o4bjY2T2toREE?oc=5",
-   "source": "Skadden, Arps, Slate, Meagher & Flom",
-   "summary": "",
-   "published": "2026-12-18T22:48:04+00:00"
   },
   {
    "category": "web3",
@@ -224,6 +248,14 @@
    "source": "Simon Willison",
    "summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap…",
    "published": "2026-12-18T17:30:39+00:00"
+  },
+  {
+   "category": "ai_creative",
+   "title": "Musicful Introduces AI Music Agent for Music Generation and Audio Editing",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNHc3NUlERHBDWmFXQnlLUTd3Ul9RN3ZiOWhtOGU0QW1zLXFMZkpCbkJhMTl3ZTAwNW5ZSFQwdm5LX1M5bXZtUEVlWXAxaGx0WUxaV0pHaVFvNVIwUUxEcTJoYzVBdHlZRHVuNklwZmxZSU43c2tRU2hLSm4tT0pFZlVpNEVkODNBLTJLQldKRVNWSFhxcGNEbkNHSkN5d3Z5Z3R3eXFYYV9pUUl0V3BOODFWSGxXZm8wQXJ4RWVodXp6NFkwQWxaOXRqMWROVGdmUG4xMlp6NWxDQ0RIWTFYdjh5QldUdFRCMlN1VGFLcFhkUkE?oc=5",
+   "source": "wdtimes.com",
+   "summary": "",
+   "published": "2026-12-18T17:28:15+00:00"
   },
   {
    "category": "ai_creative",
@@ -482,6 +514,14 @@
    "published": "2026-12-17T20:44:33+00:00"
   },
   {
+   "category": "web3",
+   "title": "Questions linger about how stablecoin issuers can fail safely",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbHVqcDd0QjVwV19yRXRDTjFZeS1KS0ViczNpYkItWnNWYTROdFJZNVE3TWs2dGh4LXBoQ3pHbjFzTUVoQnZMcXNvZGhnbU1RMTlHTGxEalNFOVgwQ283d1VBUTRvNFNHU0VFcG9PLVNkcGU2MnpyV192WnNYY2pXUWxTbXBBRGI2SXAwT29FNlhrTGlZaE9MdlhTWDFVQQ?oc=5",
+   "source": "American Banker",
+   "summary": "",
+   "published": "2026-12-17T19:24:25+00:00"
+  },
+  {
    "category": "ai_workflow",
    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
    "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
@@ -520,6 +560,14 @@
    "source": "The New York Times",
    "summary": "",
    "published": "2026-12-17T17:00:07+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "Box tightens its integration with Anthropic's Claude so AI agents can handle more complex work",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVFFTbVBVRHJ0bUFJRGpMX3pWa0NRaWZiLUIwM2dUSElEeG1sS09Hd01Db1lRU3F1Qk1QaHlYNklMZC0wTVFrZDFydlBnZFVmTW5oWC1wOERvcHhxcXpFb1F6Y2VoSllJZTNBSHkzMi1Rdkh5cmJsTDJYaVVfaC1EOXEtX081X2s5S3dETFFfZ19Fc1huckw2WXJFWTBWNTlaVE9tNnQybEM1Z3JCdEFQSVZDdG9yWmlac2lwcTQzcWJaYUZ1QlF1WXl3?oc=5",
+   "source": "SiliconANGLE",
+   "summary": "",
+   "published": "2026-12-17T17:00:00+00:00"
   },
   {
    "category": "web3",
@@ -584,22 +632,6 @@
    "source": "OrcaRouter",
    "summary": "",
    "published": "2026-12-17T04:23:26+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "datasette-enrichments-re2 0.2a0",
-   "link": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
-   "source": "Simon Willison",
-   "summary": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see…",
-   "published": "2026-12-17T01:02:01+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "re2-pyodide v1.1.20261208",
-   "link": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
-   "source": "Simon Willison",
-   "summary": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example)…",
-   "published": "2026-12-17T00:42:42+00:00"
   },
   {
    "category": "ai_workflow",
@@ -722,14 +754,6 @@
    "published": "2026-12-16T03:27:35+00:00"
   },
   {
-   "category": "ai_creative",
-   "title": "Top 6 AI Music Generators Tested in 2026: Best Tools for Creators, Streamers, and DAW Workflows",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWGlUcU94YUJobTM1ZUNjbVNmREI2ZjdOSHVDbGdYSkI0S2lhMkNWVl9kMkNpUkhTT2NPemVIWVZvT1NJMXRTOVN0WF9uUmpBUEJqTnluZzAwTmk2QUtsZlNzR3pQMGpNQWVNU3owcHdGSklvOUJMSGVFb1dTTVNGOThBZmoxVjFkY1A0bU0yb2lGTDN1SE0wZTZXM2s2YjlhZGswcnZGdDdmZnRVY0h6LXFvY2dzX05US3EzRXhaOA?oc=5",
-   "source": "Tech Critter",
-   "summary": "",
-   "published": "2026-12-16T02:53:12+00:00"
-  },
-  {
    "category": "ai_workflow",
    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
    "link": "https://huggingface.co/blog/tokenizers-v1-release",
@@ -778,14 +802,6 @@
    "published": "2026-12-15T15:13:08+00:00"
   },
   {
-   "category": "ai_workflow",
-   "title": "AI agents could make a fortune by helping us spend less",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ2s0UEJjRGFzZFJRRW4tTGxLZGJYX2ZWLVJIa19rZ1NxLTcwRGdhMkVZTTFmeXlwcXp5Sm5VNmNKVFFMMFhHLWhibDJPZ05BcEItR2VVRWdaQUpnYWFBZmprZldOUmlDb1lSeTJQVzFVZE5jYVo5cTZaTWVSUnJ2QlJlTFpmclNsT3dDdktERQ?oc=5",
-   "source": "Fortune",
-   "summary": "",
-   "published": "2026-12-15T10:30:00+00:00"
-  },
-  {
    "category": "ai_creative",
    "title": "Best AI Music Generators 2026: Ranked, Tested & Compared",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yaW1BVlR5QVh0SFVDYi12bkh3RWRKbGt3azg4NURoNWlwYmNLc1J3MkVmQmdEVkZ5Y0YtcWI5UkstN2hJenh3VFZmdnY1WGo0b19CazZqaXk?oc=5",
@@ -803,14 +819,6 @@
   },
   {
    "category": "ai_workflow",
-   "title": "GitLab backs off from hidden messages to AI agents after online pushback",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbHBUNFB1bVlnLVBNdDhyUXhndnFOZlFhZldHUjI4dFV3WmJjOVJYMzFuTEpVVTZfVXFOcllXX3FGekVKTGYzdVg2NTlIclMzUFhCVHlQNXRMVXBmQWNOcWx1dGZaQWRKOFFOX3l3aVdRQUJvX1lCUEJ2WkJMQV9BTnBTa2hsTlRackMyLXdfU09nOG5GRklZdkphVVE1c0lpTjJFWVRQZnMxUlYzQkhua1Z0UzJWdXhDQ2dv?oc=5",
-   "source": "InfoWorld",
-   "summary": "",
-   "published": "2026-12-15T01:37:54+00:00"
-  },
-  {
-   "category": "ai_workflow",
    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
    "link": "https://huggingface.co/blog/diffusersjs",
    "source": "Hugging Face",
@@ -824,14 +832,6 @@
    "source": "Hugging Face",
    "summary": "",
    "published": "2026-12-15T00:00:00+00:00"
-  },
-  {
-   "category": "ai_general",
-   "title": "OpenAI’s Skydive AI model can see your screen, listen to your commands, and operate desktop software in real time",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14WGdrZmlzdFVsQVAzMXZldGwyek1QekJGMmRzYTFFaklzTGg1RmpOWFdmRFdWSnZKSTFoUlduQWx4OW9FbE4tWTgzcFJjM2lSU1MwOXNRT1huemdhU2hJOXcxc2Ztcm9VRFg2YVh4SmJnOWJxQnVZ?oc=5",
-   "source": "Fast Company",
-   "summary": "",
-   "published": "2026-12-14T21:36:38+00:00"
   },
   {
    "category": "ai_creative",

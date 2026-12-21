@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-20T19:23:33.286906+00:00",
+ "updated": "2026-12-21T00:28:57.630231+00:00",
  "items": [
+  {
+   "category": "ai_workflow",
+   "title": "The Web Component (Datasette Advent Day 20)",
+   "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+   "source": "Simon Willison",
+   "summary": "The Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting…",
+   "published": "2026-12-20T22:50:17+00:00"
+  },
   {
    "category": "web3",
    "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
@@ -171,6 +179,14 @@
   },
   {
    "category": "web3",
+   "title": "GENIUS Act Updates for Banks — Including Banks Not Issuing Payment Stablecoins",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRzVKNmZUemhzbzlnMFhoMm5RRW1zYUxQalAteklDUmNTQi1VdjV6YUpMQkVMWHBDc2F3SWZKOGRIZ0VDQnhESmoyckNQUlV6bUQ1bEhFTGpSSkF5ZXpsNmh4Sy1Mb1l1bE5faXFlVU9JeFc5MWw4OXVqOUdzbnQ3a3o4bjY2T2toREE?oc=5",
+   "source": "Skadden, Arps, Slate, Meagher & Flom",
+   "summary": "",
+   "published": "2026-12-18T22:48:04+00:00"
+  },
+  {
+   "category": "web3",
    "title": "Stablecoin Expansion Creates New Business for Financial Crime Specialists",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN2pFQW0tQkNHYUlUYThkOE1XeTJ0X3pLdHB2SXdmMEpnVzUxaU4ycWFYX2JvQl9DOG5hZ0ZqbEU5c3I3VGRCcGROSFU1RDVzel9wTnVrblBMLTRQRkQ3dEZpQV9sX2FLcWw0OVFJeXFaY1cwYVJQNFk3Yk9ZN2U4RnZCNk1hQmRQRVFfb004cVN3QzNtV2sySV9BN2tBYURUdXhHR2xoaTJfd29lUjRweTU3cw?oc=5",
    "source": "PYMNTS.com",
@@ -218,20 +234,20 @@
    "published": "2026-12-18T21:09:22+00:00"
   },
   {
+   "category": "ai_general",
+   "title": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvX19hSEpkOE1kQklndTdEUjhUankycWRINnlfbE10eTQzN2hPQkcySGRtWkNIa3RCS2FQS29wZGtSWTVZWHlmZ0lYZ0hTNURvOG5reGJxTUdhQQ?oc=5",
+   "source": "Meta AI",
+   "summary": "",
+   "published": "2026-12-18T21:07:33+00:00"
+  },
+  {
    "category": "web3",
    "title": "French Parliament passes 2027 budget without stablecoin swap tax",
    "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
    "summary": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.",
    "published": "2026-12-18T20:49:01+00:00"
-  },
-  {
-   "category": "ai_general",
-   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNzNOdlVBZE54NmpIU29JVU9vV3llTUxwcWxHV05QTlNxZEhrU3RzS1hlNFZIVVRqZk1OZjlDY0pqQnZnT1BLRzRNR01vSVRUVm5GWGxmbU9nSjc0WnFuOFAxXzlBLVlERFhrQkRscXR0ZFViZ25MbTMtYUhNTHpVTlJETGhyOU93UGtYVnRxTE4weEhUSHBCd0JHdkhpQUlGLTFsaFZMUl9ZeFRIU0xvalBB?oc=5",
-   "source": "TechCrunch",
-   "summary": "",
-   "published": "2026-12-18T20:48:26+00:00"
   },
   {
    "category": "ai_creative",
@@ -330,14 +346,6 @@
    "published": "2026-12-18T17:08:44+00:00"
   },
   {
-   "category": "web3",
-   "title": "Banks Are Joining the Stablecoin Race. What Changes for Users in 2027?",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuaXJvdV9tTFRZeWtTbkEzenNRMXl1eXVLSzZCOHNBRHNrX3dTLWJYTnF1TUk4dVNuV0Fhbl9KNUhBeXRERTg0eHVxbENHNFpCVEphVHk4YmFYOWZmaWJNbk0xejZGTERtMW1vUXBnTDJOc2dkeWc?oc=5",
-   "source": "BeInCrypto",
-   "summary": "",
-   "published": "2026-12-18T16:47:58+00:00"
-  },
-  {
    "category": "ai_workflow",
    "title": "n8n Adds Preview Guardrails and Approval Controls for AI Agents",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQjVqLWlGVi1zZEdETERjT0dCLU83a3luSmdrQkFmTXpuTTFkU2l0ZS1pbVhBVnJ6WXpGT2QzMW42Y2MtZGNzdTJCODlaT2JHZjJuSE01YzVZN2xTc2tEYTJJV0E4NWJQQWdlWFV5eFFwcnhFRjRHRW0tMERlb2UtQjl6MDJJVklEcGZuWFhR?oc=5",
@@ -368,14 +376,6 @@
    "source": "Decrypt",
    "summary": "The FBI said North Korea's TraderTraitor used fake job listings and \"code review tests\" to plant malware and steal crypto from companies.",
    "published": "2026-12-18T13:18:36+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "Hostinger Managed apps: How to set up and manage n8n",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVTZscFFNUnNTWEhzS2VyLXBfbXdYV1NPUU1UdnY0VmczUmpDMUJfbnVKYmZ5Q0hYNG5tbXJUZFlFN0sxbTgxOTZpRks1cXRvWV9YWFJWOWllZnlYWExPbFRwZUgtM3N2X3dfNEJycDE2N2FwOVF3eDA1WndNcWlYdlJxclRkV2RaQVBqS1RVbw?oc=5",
-   "source": "Hostinger",
-   "summary": "",
-   "published": "2026-12-18T13:08:51+00:00"
   },
   {
    "category": "web3",
@@ -515,11 +515,11 @@
   },
   {
    "category": "ai_workflow",
-   "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
-   "link": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
-   "source": "Simon Willison",
-   "summary": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his…",
-   "published": "2026-12-17T21:14:21+00:00"
+   "title": "Hostinger Managed apps: How to set up and manage n8n",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVTZscFFNUnNTWEhzS2VyLXBfbXdYV1NPUU1UdnY0VmczUmpDMUJfbnVKYmZ5Q0hYNG5tbXJUZFlFN0sxbTgxOTZpRks1cXRvWV9YWFJWOWllZnlYWExPbFRwZUgtM3N2X3dfNEJycDE2N2FwOVF3eDA1WndNcWlYdlJxclRkV2RaQVBqS1RVbw?oc=5",
+   "source": "Hostinger",
+   "summary": "",
+   "published": "2026-12-17T20:55:45+00:00"
   },
   {
    "category": "web3",
@@ -571,11 +571,11 @@
   },
   {
    "category": "ai_workflow",
-   "title": "Panzura opens enterprise file systems to AI agents with real-time security",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTlVVWHJ4cGJiWTlnN3RhMGhBakJOUlc5TF9KaGJqZEVpa0dIMmxBSHRnLXNkSFROZi1mRHF2VGpfb1F6OFdtZjd1ZWVyRWxVSzJvejlsLU1HdmZzY05CQ1J6SUMwNWJlbHl2TXlOS05tWXpEYW1USzJOZjUtY0FCMHlvNHk0S2lBTlE1cEc1VnlDU0l1N0tLTmNBVEdtTWVLTzdiRFdJWEN3OGxLeEdocg?oc=5",
+   "title": "Box tightens its integration with Anthropic's Claude so AI agents can handle more complex work",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVFFTbVBVRHJ0bUFJRGpMX3pWa0NRaWZiLUIwM2dUSElEeG1sS09Hd01Db1lRU3F1Qk1QaHlYNklMZC0wTVFrZDFydlBnZFVmTW5oWC1wOERvcHhxcXpFb1F6Y2VoSllJZTNBSHkzMi1Rdkh5cmJsTDJYaVVfaC1EOXEtX081X2s5S3dETFFfZ19Fc1huckw2WXJFWTBWNTlaVE9tNnQybEM1Z3JCdEFQSVZDdG9yWmlac2lwcTQzcWJaYUZ1QlF1WXl3?oc=5",
    "source": "SiliconANGLE",
    "summary": "",
-   "published": "2026-12-17T16:05:00+00:00"
+   "published": "2026-12-17T17:00:00+00:00"
   },
   {
    "category": "ai_workflow",
@@ -699,6 +699,22 @@
   },
   {
    "category": "ai_creative",
+   "title": "Adobe Adds Generative AI Opt-Outs to Photoshop and Lightroom Classic",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWlotWDFGTEJJcFQwNDVYckxTTWE1eWdwMkNUSWpRQkdoRUNtcUl3UWd2UXlyb043bk1tSFB5MkdNNTN6dVpCRjkyRnJQZ0lZUGQ2aTV3QjFmZm1VMUpubzQ3aXpTN3lkRjhxd3EtWTJXczhhTEtDTWs4dWM1MmxNNW00ZlBucDN2clJpSVpaR19IMmVB?oc=5",
+   "source": "Unite.AI",
+   "summary": "",
+   "published": "2026-12-16T14:42:05+00:00"
+  },
+  {
+   "category": "ai_creative",
+   "title": "Start With the Song: A Practical Guide to AI Music Videos for Independent Artists",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV0pjcDNoZTNtYUw3WkNvdkJENWM1cUJENDAyb3c1eVRhN1FTZWI1Wk53Vk5NN0xncUJ0eGFLZUhHM1g3LTh4TFVZODZCTkRvdTEyRU5raWtKZ3hCQk8yc1FaTWJCSFA1c0JJVTh4allfRmpEckpyaDJTY2hjS0d3dXVKaV9DN2RWa18xX0N5cndUdncxdm9HeWk5VkZvQWtTdlhoUElZT2R1cVpzX0hweXN3WU9uckE3X2pTUkdHOVBOdw?oc=5",
+   "source": "New Wave Magazine",
+   "summary": "",
+   "published": "2026-12-16T14:29:52+00:00"
+  },
+  {
+   "category": "ai_creative",
    "title": "Adobe adds an off switch for generative AI in Photoshop",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNExmQjN2WWFrOW8taHpxV0F2QTdmUmxCcVJtODNrVG1CMTBWWFEwTERBZ3Rac0doQ1RjRnhnQVFmaGZsS2wzeVJLekZOMnlBeDRWY3FFaVItNXpBazNSRF85d1kzOWc3ZkdNeUVseS1oZldwS0lkQzBFTkNzTW1CazhDWVI0NWJqTXNRMTZUdDE3amZORVNZ?oc=5",
    "source": "Creative Boom",
@@ -752,14 +768,6 @@
    "source": "The Hype Magazine",
    "summary": "",
    "published": "2026-12-16T08:05:40+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "25 best AI business ideas to start in 2026",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DWWhOV010azNKM3FaLXNOenRDa2NXN2hqeVowdWpEWlFydVdMSjFxZEZKWWFOUGxhMi1tdDh5aDRSd2h3TnItYXFGN3FpVUJNMUh6TjZDdkJSd3c0Y0N4cDZVbzhycl9Z?oc=5",
-   "source": "Hostinger",
-   "summary": "",
-   "published": "2026-12-16T08:00:00+00:00"
   },
   {
    "category": "ai_creative",
@@ -867,6 +875,14 @@
   },
   {
    "category": "ai_workflow",
+   "title": "n8n Agents Add Teams, WhatsApp and API Channels: Setup and Security Considerations",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMFZ3OEJucDBpMmJWM0FETTBtaXNTdWVEWDhBZjB2SWc1dEEyRmdfUm42cVFJOHIyQjRJVndDR2dud1FEZzM1Q0ZJaERxaEwwbUVOZEU2LWxkaVNaUWV4SGpDX0ZtNkloWFRuc2FuRFVVbnhlTnQ1cm90eklqSS15RnFBWkRiUEhWYmZYNDdsckR6TmJ1TDVyRDk3amhRMTJORFZTUFpkWVZ4QnBZNXNITlBBSmtrbUFvUmc?oc=5",
+   "source": "Windows Forum",
+   "summary": "",
+   "published": "2026-12-14T19:11:41+00:00"
+  },
+  {
+   "category": "ai_workflow",
    "title": "AI Agents Go Beyond Productivity to Drive Client Engagement",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQWJTZUxIdGdxeEJNQnR4WWFQMnhtdzF4bFVEa3hPb2xXbzk5aUhGbzVJYXBFTWNlcHMwZ09OWXZpa0hjTkFOWVIxdHB0UHpzMnlVbG9pZXgtWEQ4N2tZRXlGR01yOWZmSnRLMFpQcVhCTnVkdWtmendQNGYtdDZvLVE5RFBPNTBnbXA0ZFNTZFloM2xNZ1Z2RjNMZE5MeFRPSVdTaXlCakFiQQ?oc=5",
    "source": "Goldman Sachs",
@@ -880,14 +896,6 @@
    "source": "Office of the Comptroller of the Currency (OCC) (.gov)",
    "summary": "",
    "published": "2026-12-14T18:48:53+00:00"
-  },
-  {
-   "category": "ai_creative",
-   "title": "ADC 106th Annual Awards Announces New CapCut AI Filmmaking Category",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZHJKMlNGa1l6SGJPdHJrRGQyTi1KNFFjeWFxV2NtUG9jQ1daX2xTNlZFRWlqZWNJYzN3WGpWelBreHNfS1ZtUFlCZnU4OF8xa0VJdE15ZzBqLTljMExDWDgteU9DQzBOQ1RMLW4tUnZyZmlXallBMEFnQ3pYQlVwcG81M20xOUhrSEZ2THFQUERIMExi?oc=5",
-   "source": "Roastbrief US",
-   "summary": "",
-   "published": "2026-12-14T17:34:16+00:00"
   },
   {
    "category": "ai_workflow",
@@ -949,17 +957,9 @@
    "category": "ai_general",
    "title": "Anthropic CEO Says None of Its Models Are Too Risky to Release",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVVpWd1RKZjRrNl9RMjVVbm1vMlJhSFJiTnZ4dGthVE5IM1JKWEE2QXQ5TWR2dHVHZ2NTcGVENklCTjJGWmNTVWZ1TGFfeWVPX0JCbzVJVXI5VGlaVUJfNW96MnNQZUtQUlQ3bUk3Wmh0M1BQbkh0YkJyS0M1b2dDbEhiSUNRN19xX1ByelJBWkxvM0psZ0I2bVlzS2t4SUZpZnR2S0dfUENLdHRkLUZsSWRsTQ?oc=5",
-   "source": "Bloomberg.com",
+   "source": "Bloomberg",
    "summary": "",
    "published": "2026-12-14T04:43:00+00:00"
-  },
-  {
-   "category": "ai_creative",
-   "title": "All the latest in AI ‘music’",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaXl2XzVuUmRDck92VFVjRTNRSkthcnZiakEzMnY0T01qMHpmMGduS2ZaUHJiOVFETy12SHBGelNCZlpRN2twVFJRaDM1ZzROWGJkcHhUNUFJUWU1Z1Y4bFBQRzIyeU1EVjdieDhNWXNPdUZaR0Y4VlVZTHJqcFdfU0NXVF9kUWF4NzBIMjNpbHRXQUE?oc=5",
-   "source": "The Verge",
-   "summary": "",
-   "published": "2026-12-13T20:57:22+00:00"
   }
  ],
  "errors": [

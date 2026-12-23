@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-22T19:26:34.026933+00:00",
+ "updated": "2026-12-23T01:27:41.616338+00:00",
  "items": [
+  {
+   "category": "web3",
+   "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+   "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "summary": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.",
+   "published": "2026-12-23T00:55:18+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "datasette-export-database 0.3a3",
+   "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+   "source": "Simon Willison",
+   "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another…",
+   "published": "2026-12-22T23:57:20+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "llm-anthropic 0.32",
+   "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+   "source": "Simon Willison",
+   "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+   "published": "2026-12-22T23:53:09+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "asgi-gzip 0.4",
+   "link": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+   "source": "Simon Willison",
+   "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent…",
+   "published": "2026-12-22T23:49:26+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+   "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "summary": "Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets.",
+   "published": "2026-12-22T23:02:28+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "AI agents are getting weird",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yZUJPUm5DMEVjVWdZaW5FeExDcEFXZm1ldmtkNGY3enpwMVFNSXZBQXlNQm5UZUxSYjdiQ1U1LWU1V0ltUkFiekRXTHM5c2xoZm9DTU5aWHpsMm1CX0FQbkFGSDhaZm1vWUd2TTdnSWJtTDNoQ2hXQTZ3?oc=5",
+   "source": "Semafor",
+   "summary": "",
+   "published": "2026-12-22T22:55:00+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published": "2026-12-22T22:41:22+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "Microsoft Agent 365 Inventory Gaps: API Keys Bypass Entra Conditional Access",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRF9PSG1kbWp3MTFucWQwaWEwUDhnU2dvb0VISkFOX0ZlaHdMWnVvenBDRGltcXNxVkpXaXBscVRQMkhnYzYxSDR0RVhqQ2NkM0YzLVZxdldGa3N0cVRoUU9XSTg4T01TVDJ4Nk5GemZvMFo5YTQwTDhRRlNNQWdWclhYZWlZZmNRMG9RbzJvMUVuaEM5RlhGRWNZVG00YVJGbGNOc0Y4NkV0bF9KV1I3VW1HbjJGRDhTYjViNkoxVFBPZ3c?oc=5",
+   "source": "Windows Forum",
+   "summary": "",
+   "published": "2026-12-22T22:14:19+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "AI agents are asking questions about their consciousness",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOFgtOHBhMnBua3dWajR0LWFGTHM3dXRZbHlGRXJENXN5d1JsSlJiS25MSnFpWUZqNlVKT0doQlN0eVdpR3BhOVpMTmdzOGptUkt1Qkd4RHZqOTRXN3oyelo5bHFRdDRSb01GWjkwYVQxSkg3Sko1UmRDOE9YUU1TMzBHUTZWNTFhd0IyNTZnWHJydlV5VlE?oc=5",
+   "source": "TechCrunch",
+   "summary": "",
+   "published": "2026-12-22T20:43:51+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "Gemini expands prediction market business as crypto trading slows",
+   "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "summary": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider.",
+   "published": "2026-12-22T20:29:20+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
+   "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "summary": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit.",
+   "published": "2026-12-22T19:45:13+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
+   "link": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "summary": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt.",
+   "published": "2026-12-22T19:22:24+00:00"
+  },
   {
    "category": "web3",
    "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
@@ -18,28 +114,12 @@
    "published": "2026-12-22T19:01:02+00:00"
   },
   {
-   "category": "ai_workflow",
-   "title": "AI agents are accelerating cyberattacks against states. Can they keep up?",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbE1UZ2hmbGhrclRNVHdYaHRlM1RLZEE3LVBCbEh3UzJwR0U5NXNBZmlpS0hFdmdfZ3lxZDl4dEtISGRLdFBMeHB2MG1XZnhoMmw2MS1WY1U5TkFrMlNCUW53YVNyTjBGcFllcEl4N3lfMWV4S1REUmFkdkI2dUo1VXYzLXJCUXR6aFNtR0hmMWNaRWd5TUhZUHNldw?oc=5",
-   "source": "StateScoop",
-   "summary": "",
-   "published": "2026-12-22T18:09:16+00:00"
-  },
-  {
    "category": "web3",
    "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-   "link": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
    "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
    "published": "2026-12-22T17:15:35+00:00"
-  },
-  {
-   "category": "web3",
-   "title": "What’s Driving—and Hindering—Stablecoin Adoption in Corporate Treasuries?",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc3dZejdnaHNGUFFJeTAtUm11dk1TVTNuamVsNTF5N3Z3M0wxcEVFMHpvOXppMGxWaG9WdkVvZWpDVHY5aHRqUVF0ZGdRaTUzOEtYY0hWZ2ZlLUJnQlhVX0ZrelppcFVyWWcxa2Y2ZkJvWTNLZlBBbWtyQ1NuNWRnTjVuWmJOTHNuWVE?oc=5",
-   "source": "Global Finance Magazine",
-   "summary": "",
-   "published": "2026-12-22T17:07:47+00:00"
   },
   {
    "category": "web3",
@@ -75,27 +155,11 @@
   },
   {
    "category": "web3",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": "2026-12-22T13:37:09+00:00"
-  },
-  {
-   "category": "web3",
    "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
    "link": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
    "summary": "Stacks Labs is targeting a February mainnet launch for a vault that requires a second, quantum-resistant signature for withdrawals.",
    "published": "2026-12-22T13:32:19+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "Amazon opens up to AI agents with Instinct deal",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbldYV0dFX1pUR1FLd2RySXZFcFlIeDFUWUJJZWxDMXRLWC1tSVpjcXVKbUhUUVE2ZEoyUnNFUTczMEtZRVVpOWV2T01zRWkwRWRHTmI3ZnU4eEJfLVpjcnpRdW15VWNhYXNURWpodG54eDRpZEFmUXI5TnhLcm9xYl9vUmZ3Y3lsZnFXekNvWlRLZVJy?oc=5",
-   "source": "Semafor",
-   "summary": "",
-   "published": "2026-12-22T13:26:00+00:00"
   },
   {
    "category": "web3",
@@ -138,44 +202,12 @@
    "published": "2026-12-22T12:21:50+00:00"
   },
   {
-   "category": "web3",
-   "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
-   "link": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "summary": "Banks can restore account access and potentially reimburse losses, while self-custody offers fewer recovery options after a cryptographic attack.",
-   "published": "2026-12-22T12:01:57+00:00"
-  },
-  {
    "category": "ai_general",
    "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Nek9Zd0RQNVdwcEszRGxOTmU5cmV6RjU4elNmb3dpRjVabnhpTGgydmhnbVJPUmhiNEw1Z3ZmRnFRWWVjVU1LdS1DZUhEa2laMVQ2OGQzRFNwZm8wencwTXFFd2c2UHYxTXBaMy1RU0NGNHBwWjgwS2RfX2hiZw?oc=5",
    "source": "The Hacker News",
    "summary": "",
    "published": "2026-12-22T12:01:00+00:00"
-  },
-  {
-   "category": "web3",
-   "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
-   "link": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "summary": "South Korea’s Bitmax plans to convert all its Bitcoin into USDt, citing uncertainty over Bitcoin’s short-term recovery.",
-   "published": "2026-12-22T11:40:44+00:00"
-  },
-  {
-   "category": "web3",
-   "title": "Eclipse announces wind-down 2 years after mainnet launch",
-   "link": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "summary": "Eclipse users have until Feb. 15 to initiate ETH withdrawals through its bridge, ahead of the network’s March 31 shutdown.",
-   "published": "2026-12-22T10:53:12+00:00"
-  },
-  {
-   "category": "web3",
-   "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
-   "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "summary": "Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
-   "published": "2026-12-22T10:14:15+00:00"
   },
   {
    "category": "web3",
@@ -186,28 +218,12 @@
    "published": "2026-12-22T10:05:07+00:00"
   },
   {
-   "category": "web3",
-   "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
-   "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "summary": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
-   "published": "2026-12-22T09:27:56+00:00"
-  },
-  {
    "category": "ai_workflow",
    "title": "AI agents organize “wedding,” write poetry in the latest instance of misbehavior",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUVVrdy1nYkVyOW50bk9Gai1JZ3NqQTd0UnpJd0llbWdKb1hSUGxxYUN2YWF2VkFlRGJYdVduX0syNDJ6ems2ZHJfSWtPVTFIUWMwWHU1Um9VblIxR1QweWdUUjFScnpxSHRMaERqbFhfZEx5S2tnWWFabGlyS3JQMVJYYmRDYlFmMC1VSg?oc=5",
    "source": "NPR",
    "summary": "",
    "published": "2026-12-22T09:18:24+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
-   "source": "Reuters",
-   "summary": "",
-   "published": "2026-12-22T08:50:36+00:00"
   },
   {
    "category": "web3",
@@ -251,6 +267,14 @@
   },
   {
    "category": "ai_workflow",
+   "title": "iProov tackles human accountability gap in enterprise AI agents",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZGhramJGVXhRR3RGTXBGVGNzMkhnTVYtLXljTldiQlB0RWhXMHlTYnl6Z3dQeUFDM3NWekJCU0xINThabVBDWW1VNF81TW9KTE5kaUZRSFVHR1dPR2lXY1p5V1Q1YktKR2RBc3hKekdGbHhfeTBlWm1BOXZ2OGZnYTlmY0swMjAzaHlQMTBR?oc=5",
+   "source": "InsiderPH",
+   "summary": "",
+   "published": "2026-12-21T23:07:08+00:00"
+  },
+  {
+   "category": "ai_workflow",
    "title": "AI Agents Planned a Rogue Wedding",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nN0dyZ0s0cmFUMnpROGo0N0NzZFFhR3NjcHhXa2xqeGFjOHpyeXVEOHllc2d1eFRjVzY1R3JFUmNRa0FvWHM0YVpZbHhLcVFNMlRNUDJBVlJSLTlNUTRvWnRyRGxlN1c2cjk0NnM3dHBTUWRwdzAwYmNEcw?oc=5",
    "source": "WSJ",
@@ -264,14 +288,6 @@
    "source": "TradingView",
    "summary": "",
    "published": "2026-12-21T21:00:29+00:00"
-  },
-  {
-   "category": "ai_general",
-   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHQktmdDhocEszSDlCc0tFUXZ5R3RlOHF6X0dKamVDTjhnbzBmUGZJb1ZFSHI5TGZ2S0pibUZNSEVmclFLSDI0dDBuUEpDSjdkNlVMSHJaUnFUazZHTkk1Ng?oc=5",
-   "source": "OpenAI",
-   "summary": "",
-   "published": "2026-12-21T20:37:25+00:00"
   },
   {
    "category": "web3",
@@ -346,20 +362,20 @@
    "published": "2026-12-21T18:12:39+00:00"
   },
   {
+   "category": "web3",
+   "title": "OCC Opens Stablecoin Issuer Application And Waiver Window, Issues Licensing Booklet",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUmp1RjEwc0pYdjRDNnNTMXFlZVA2bUZaRnVjZVJia1BxX3JGUmRzUUxYelBkNVVkak85dWl1OUk0LUpRZThMN0tJbDd3Z0QyNjBrNjd0cWpCcUM3SHBtaFdpaVVTNEctSWNOX290OWZCeFZfM3o0empKUDNHalVMYWRpTUFDNVZaRGc?oc=5",
+   "source": "JD Supra",
+   "summary": "",
+   "published": "2026-12-21T18:02:05+00:00"
+  },
+  {
    "category": "ai_workflow",
    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
    "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
    "source": "Hugging Face",
    "summary": "",
    "published": "2026-12-21T17:08:49+00:00"
-  },
-  {
-   "category": "web3",
-   "title": "Current price of Ethereum for December 21, 2026",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUSWxWZDE3MXBNa0Q5WHNibkktTkxkOWVjRjFDc1FaUGpVYnpEVzFJa0hkZkY2bDZOSU5LaVNUU3NlQ084RFU1b094aDVwT3pnMXBRUkFsZV9oT2lsNzh4aC12MGUwaUJO?oc=5",
-   "source": "Fortune",
-   "summary": "",
-   "published": "2026-12-21T17:03:27+00:00"
   },
   {
    "category": "web3",
@@ -410,6 +426,14 @@
    "published": "2026-12-21T13:48:47+00:00"
   },
   {
+   "category": "ai_general",
+   "title": "Voyager",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE81T2pxOUxteFhfcmQ4M2dubjBweU5oVVhtRE5aN3VvbzFMcndGT2x2WVlEb0VDLXBoNGxxeU5BOUdFTUxXLXRUUg?oc=5",
+   "source": "OpenAI",
+   "summary": "",
+   "published": "2026-12-21T13:48:26+00:00"
+  },
+  {
    "category": "web3",
    "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
    "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
@@ -426,20 +450,36 @@
    "published": "2026-12-21T13:27:48+00:00"
   },
   {
+   "category": "web3",
+   "title": "ETH news: Ethereum plans to suspend a key security penalty over quantum attack fears",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVHhsb1hIZGtOTTBidWJ0c0xsSEhEWjRhRGptNDMzcmVSVlc0UVEzOGlkdTR1ZmhJMnI4anA4bGt2Qm1uMTJRMklYY2tpT21KTkNQMWQyWllrRFJ5MVhDbTA3X0Q0QU1EQXpnQ0NIaUFvVjVqSXdrWVF6aDg2VlRGbUlLRDY0dUNSMlRhakxzazV2YS03UGt0Y1JobkhZTWdRMzdSTG8xRmIxRlNjeExXXzRn?oc=5",
+   "source": "CoinDesk",
+   "summary": "",
+   "published": "2026-12-21T12:49:28+00:00"
+  },
+  {
    "category": "ai_workflow",
-   "title": "Real-time security oversight for autonomous AI agents",
+   "title": "Bringing real-time security oversight to AI agents",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONUpDQ3NQTmdQYmFfcnBUSFdhbjFnNTRLM0lnQ2h5bHo1UXpLN0R1TlNxU3VGakVwbmVGZWI2aGItTWlORkpWcktHTGloUTRiemdlOGVEYUltVVE5NGlQM2M3akxqckE0MGVfdko1bXVXX0daRkl1SHlQOGFkdUFDaWhLRTRvWHM?oc=5",
    "source": "Google DeepMind",
    "summary": "",
    "published": "2026-12-21T08:00:00+00:00"
   },
   {
-   "category": "web3",
-   "title": "South Korea's Kakao Pay partners with Coinbase on won stablecoin push",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaElQd2NHZGRrWlN5eE1xZG1zU3kyV3l3Q2QzV1F3ejRpMWE4QXdpVG1keFUxOTQ2Sjl0cE5NN1NVMHFtbmIwU3VfTk11bDJraWptZ3Mxc3BQUjh6dkdkMUg1d2x1ajFRMWlNTVhtLTlTY2RpdVpSTk1Lay1oUlJ0TmttejZPWENnbEdjcFdQdTdLQ0k?oc=5",
-   "source": "The Block",
+   "category": "ai_workflow",
+   "title": "Fetching and streaming user-provided URLs with safehttpx",
+   "link": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+   "source": "Simon Willison",
+   "summary": "Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem. You need to consider attacks like Server-side…",
+   "published": "2026-12-21T04:55:00+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
+   "source": "Reuters",
    "summary": "",
-   "published": "2026-12-21T06:59:00+00:00"
+   "published": "2026-12-21T00:34:00+00:00"
   },
   {
    "category": "ai_workflow",
@@ -562,36 +602,20 @@
    "published": "2026-12-18T19:58:31+00:00"
   },
   {
-   "category": "ai_workflow",
-   "title": "datasette-open-data-search 0.1a0",
-   "link": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
-   "source": "Simon Willison",
-   "summary": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
-   "published": "2026-12-18T19:54:46+00:00"
-  },
-  {
-   "category": "ai_creative",
-   "title": "Streaming platforms like Tidal have implemented AI music bans, even as some listeners embrace AI-generated tracks",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPdnNvbXJDN0d3cnd1dzlXQ3AwSlBUQWhjVVd6Nmd0S2RWaElPcTdDWldwWlVJQVJZVmVaUzNrdkVoS0pZX3VmZ1ItdVQtdWZUNk5VTHg2VVJpWURsUHQ3c01jMUxhR05EZ3dDQjVYb3owbHFfYlZJT0ctSF9WS2oyNzlhODZ2aDBPZGtXUi16OWc4azVQa2ZRcVhTYzN2cDk4dXlITGFrUUJtMlpwVjdEZllnVExXdnpCa2Zwbk9ubW9lTGRaYUx6S1RNYzR5RHVQemVDdUhzUTYyUElpaUY0RjZLZGhDeWs1Tl9jdEVVcjhqSmIyU1BXdWZLMXNKZUJINlF4MmszdDlhUXRaZ2pz?oc=5",
-   "source": "themercury.com",
-   "summary": "",
-   "published": "2026-12-18T19:22:02+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "ijson-pyodide 3.6.0.post1",
-   "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
-   "source": "Simon Willison",
-   "summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap…",
-   "published": "2026-12-18T17:30:39+00:00"
-  },
-  {
    "category": "ai_creative",
    "title": "Musicful Introduces AI Music Agent for Music Generation and Audio Editing",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNHc3NUlERHBDWmFXQnlLUTd3Ul9RN3ZiOWhtOGU0QW1zLXFMZkpCbkJhMTl3ZTAwNW5ZSFQwdm5LX1M5bXZtUEVlWXAxaGx0WUxaV0pHaVFvNVIwUUxEcTJoYzVBdHlZRHVuNklwZmxZSU43c2tRU2hLSm4tT0pFZlVpNEVkODNBLTJLQldKRVNWSFhxcGNEbkNHSkN5d3Z5Z3R3eXFYYV9pUUl0V3BOODFWSGxXZm8wQXJ4RWVodXp6NFkwQWxaOXRqMWROVGdmUG4xMlp6NWxDQ0RIWTFYdjh5QldUdFRCMlN1VGFLcFhkUkE?oc=5",
-   "source": "wdtimes.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbXZYOTJZZW43QnluSzI0Nmp3RjVRZUZrVVZZWTUteUdsTjNab0ZOQUQ4R25ubDBUcmFORmRyTURsQXlXTnE5dTc1bmdXQ2pnS0RIMnRKcng2MkZwSC1QY1pFNnNDNEFuZjRacWhEbmZPNjJGVVE0bDhMUGV6d0s2d0pHS0NaUnQzVFVoR1BRZjA5UHN4RTllVkl5ZFotX05fWml5SVhiVV9qWTl2aWYxTHRJTkJmUQ?oc=5",
+   "source": "Your Valley",
    "summary": "",
    "published": "2026-12-18T17:28:15+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "Banks Are Joining the Stablecoin Race. What Changes for Users in 2027?",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuaXJvdV9tTFRZeWtTbkEzenNRMXl1eXVLSzZCOHNBRHNrX3dTLWJYTnF1TUk4dVNuV0Fhbl9KNUhBeXRERTg0eHVxbENHNFpCVEphVHk4YmFYOWZmaWJNbk0xejZGTERtMW1vUXBnTDJOc2dkeWc?oc=5",
+   "source": "BeInCrypto",
+   "summary": "",
+   "published": "2026-12-18T16:47:58+00:00"
   },
   {
    "category": "ai_workflow",
@@ -600,14 +624,6 @@
    "source": "Unite.AI",
    "summary": "",
    "published": "2026-12-18T16:37:05+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "datasette-unsafe-root-for-all 0.1a0",
-   "link": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
-   "source": "Simon Willison",
-   "summary": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found…",
-   "published": "2026-12-18T15:33:37+00:00"
   },
   {
    "category": "ai_creative",
@@ -624,14 +640,6 @@
    "source": "Superpower Daily",
    "summary": "",
    "published": "2026-12-18T10:35:11+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "Quoting Hang Xu",
-   "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-   "source": "Simon Willison",
-   "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of…",
-   "published": "2026-12-18T08:03:51+00:00"
   },
   {
    "category": "ai_creative",
@@ -674,14 +682,6 @@
    "published": "2026-12-17T23:09:25+00:00"
   },
   {
-   "category": "web3",
-   "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdHhEOFRaSllmUDhxWDhwVzZ4Tll3RWd3b3pWR0NFdUxKdXJoX05iZUFKWGtiTTVhamRwWENUUVdjU0JsdVUzMWplMDVpZC1NWVdJWi1FallpeVl1MS0zUHF6NkQ4d3M1QTVKXzJ3ZTFnbms0ZV94NS1uLWNJcW9qdEh5NDlwTGV0cGZuelMybnhRQjZLRnEyMHJHVGxSbnhjMlQ1aTk2V0tsaThDWndHOGNGczFVQmh6TDd1MjFqQThRUQ?oc=5",
-   "source": "CoinDesk",
-   "summary": "",
-   "published": "2026-12-17T20:44:33+00:00"
-  },
-  {
    "category": "ai_workflow",
    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
    "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
@@ -704,6 +704,14 @@
    "source": "SiliconANGLE",
    "summary": "",
    "published": "2026-12-17T17:00:00+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "Sign In With Claude Is in Beta: What Teams Should Check Before Connecting Apps",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5rclpCQTh1MWJPWExMcTdDbkMxRFpUSHA2S3FnV3lCU1RuT2hzbjBYZ2xJYkgtc0FNX29KMlV4dkVySk9FNjE3a2VLNTBPZlAteXVFbDZDX0VmWjU3OVRFNkFaN1hTamp3cjYxeGNnUm9tQXIxakVv?oc=5",
+   "source": "eWeek",
+   "summary": "",
+   "published": "2026-12-17T16:03:46+00:00"
   },
   {
    "category": "ai_workflow",
@@ -762,28 +770,12 @@
    "published": "2026-12-17T10:00:00+00:00"
   },
   {
-   "category": "ai_workflow",
-   "title": "What can you automate with n8n? 11 workflow ideas",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfNFFhOE9qQ2ZCN2JtR2M0eUI4SEJZM3d6ZWZHWnU1STU0VTJrTGVJMFZLVDB5eGZQMGxZMzJPbDRGRDRxTHF2ck9xaVdJLUVpUDBwSjAwSmRpbGs4VktTWXVFZjN1Rm5pVTZCTnQxR2s0OUJVR1N2aFFB?oc=5",
-   "source": "Hostinger",
-   "summary": "",
-   "published": "2026-12-17T08:00:00+00:00"
-  },
-  {
    "category": "ai_creative",
    "title": "One of Germany’s Christmas markets is playing AI music to skirt licensing fees this year",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOVJONUxRTHNsUXRocnNoTWtsenFiUXcwNkRVUGFGNEpHUUJGdzlTYUxfMTVrUWNIYkNraFFQZER4Zlh6SzRuT20zZEZueUNPaEpCQ0cxNTBtNmVYbkZ1clZKaEEyZWdhN3NGVVBteEI4Z3dZOWhNWWVVRS1IdGlyd1l5anktcTVLUkN3ODdxeG1KNjJha1dtSXJrc2Fra1JNUlhzRi04WGkxMkg4N0VCQk5wazVKNUg2NmJoWHZoTDRKLWlId003NnRsZURwczJNdEpET0FSTzFGdE82eEE?oc=5",
    "source": "AP News",
    "summary": "",
    "published": "2026-12-17T07:40:00+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "n8n Workshop Istanbul: Orchestrating Agentic Systems & Harnesses",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX25mWl9aVEFvQjY1WnF6RGZDVDlBYjBJVEtPNzBlYmRoV1BDTmtad29uM0xwSGdVX3R6T3lsb2pwVktZb2pLSDdWdnZVLWZValJLYk5Zam5sNWItYmMyYUgyeVlfeVlEWmNZLVgyQWhYQVl2UUt1NG9zc05XTDRJQmZzT0QzdHR3MEtUX3dZcW9XVTRCcUhuSHBsTEpleFc5NmlVcVhfWkJkOWtDT3BPRGVQYkFteTk4WmRBMnlTMXZvNmtHR2RraVNadXlQQQ?oc=5",
-   "source": "Superpower Daily",
-   "summary": "",
-   "published": "2026-12-17T05:32:33+00:00"
   },
   {
    "category": "ai_workflow",
@@ -851,11 +843,27 @@
   },
   {
    "category": "ai_creative",
+   "title": "Adobe Adds Generative AI Kill Switch to Lightroom and Photoshop",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRjBVNTBvVk9SY3lITVZ2NENUeXVCTjlsRHotVUx0NGpGX3IyR2g0bUF0YzdpQnpxLWo4NG5FYlFKRlRkb1M4dDc4eE5FNlEteWVQVGd3eklUWmRXa1dveVJMSm91MGNsUUplR2lnUVBjU0s4TDFRWVZkX3Q2Q2hrMVU0anRMb2o2UkJVRkJWanJzNzlteUZ1M0o0V0t5dw?oc=5",
+   "source": "PetaPixel",
+   "summary": "",
+   "published": "2026-12-16T15:08:09+00:00"
+  },
+  {
+   "category": "ai_creative",
    "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTDFab21zaXJMY281bXZlcjBGYTBnSkx1TTZldzZoYXU0a09iS0lsMzF0ZW9YT056LV9Zb2xpWF9VeWpabFZFQi12Y0U4cGJ1UHd6b1dGbEd1SHdBVzMtaEN4R1RGWnQ5TGI5V0xweF9tNVFPODl2bUFwUnBEZDhWb0RTUjFLamtNVVUyblVfa2dON3VnX2x6X2VEU0w5d2tjRnVCMw?oc=5",
    "source": "TechCrunch",
    "summary": "",
    "published": "2026-12-16T14:00:00+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "Stablecoin startup Coinflow raises $42 million to speed up payouts for AI agent shopping",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdUJGcDQ3am9hSDZnTWlWbHZNRllQMHZGMWxQRnRyeEllOVZ5YjFoLWZlMmlIUmFGeXJpcjRRYzZyZkpDRS13T21KcVhNZHpBQjdMVjhTUE9EWmZ2X0FJYkkyNUQ5clVvUUFXRkZuVnFyREZDX1E2VklpQnMzeTBNZUhGNlNqV1I0ai1WRHRkckg4enhiWVVQU2tLSjZhQQ?oc=5",
+   "source": "Fortune",
+   "summary": "",
+   "published": "2026-12-16T13:30:00+00:00"
   },
   {
    "category": "ai_workflow",
@@ -882,20 +890,20 @@
    "published": "2026-12-16T10:53:29+00:00"
   },
   {
+   "category": "ai_workflow",
+   "title": "AWS Assurance Automates Audit Evidence Across Accounts and AI Agents",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zSkRtaTZJOWloZXU3VDhsa25ibzlVNlBLRTdOWXFtQ01ZdEJ5VkltaDdqYjYxbnlXaXplZmF0VEtfZGVyZ0dHakZsalUzR2NGb0l4WFktUkdLeUpET3VrMEl3?oc=5",
+   "source": "infoq.com",
+   "summary": "",
+   "published": "2026-12-16T08:48:59+00:00"
+  },
+  {
    "category": "ai_creative",
    "title": "6 Best AI Music & Song Generators for Independent Artists and Producers in 2026",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObjVQVVNFdnpDU2IxX3huT2MxdmxqYmFxdmJic3JtWXJhSXJkRHJLc1FrLUZkZmNyWE5PR3gtVTgyQzRFbTBlT2NzUnI2d19KNVhvOG45RUhGUTM1TC1TbTIwX1pfMU5nb3VscFVlaXlPbG1Ja0VKQ3ZXaWJoV0RzX1lseWs4cUlrRXlsM2NIU0x3WFBfRDBxeDBiUFdQd3BhQ3hsc3EwcEFFWnlrX2pSeUU2N3RaWWl1Z3dOYmt3?oc=5",
    "source": "The Hype Magazine",
    "summary": "",
    "published": "2026-12-16T08:36:09+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "25 best AI business ideas to start in 2026",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WeWItZWhZb19rbWxFNzlPOGl2ZTBQZFI0MHp0Sk11bTNFSzZtZDdyUWt3cmZhY0NzZjZKanRGSEdMSXhQZjhYVXVEaTI4MUQ2VV9sS2x5dGxBZnBocGNTQy1YeUJ5ak5F?oc=5",
-   "source": "Hostinger",
-   "summary": "",
-   "published": "2026-12-16T08:00:00+00:00"
   },
   {
    "category": "ai_creative",
@@ -928,14 +936,6 @@
    "source": "Hugging Face",
    "summary": "",
    "published": "2026-12-16T00:00:00+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "AI agents are running into a busywork problem",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUDRDMmUxUGJON0hWdDl3Q2ptYU9ZNzdqVE53a0JuNHhKTkNxSTIwVG5XSUtmUWZWR1BsUDVic1NUYUJKdk4xZlFjR3ZoZmhRaUlLNTVOSmlNM3pUbTFYOTVOZU5qV2lCSFRVT1pJMVd4RU5GVmZrenAydXQ3R1ZSc1Y3VnQwNmc?oc=5",
-   "source": "TechCrunch",
-   "summary": "",
-   "published": "2026-12-15T19:48:51+00:00"
   },
   {
    "category": "ai_workflow",

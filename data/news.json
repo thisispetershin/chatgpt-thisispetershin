@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-26T01:17:45.871400+00:00",
+ "updated": "2026-12-26T10:14:20.635932+00:00",
  "items": [
+  {
+   "category": "ai_workflow",
+   "title": "Quoting Sholto Douglas, Anthropic",
+   "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "source": "Simon Willison",
+   "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are…",
+   "published": "2026-12-26T05:10:47+00:00"
+  },
+  {
+   "category": "ai_creative",
+   "title": "Why Independent Artists Are Treating AI Music Generators as the Start of a Track, Not the Finished Master",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWVQ5RGdKQ0c0Snp2a3hFa3lXamtCZ0pKUVBtS2hFUm8zcWJndmtHLWJGbjh2M01kd2ZyRnBHYk8zWDRXd0FLcVF4bzVNVmkzRkMyTmptTTZQUW4tSDlxeDZJc0NPN3lTTkpMMXRFbXktVnpWVG03cnBfYkRhRTJWd0FLY1JHNlV6dENJb3dPU0Q3NnhMU1dVX2xlVGVtYWI4NUs2YjNKODJYMkg1UFAteXI4SEttaGxZOUdVRUpqQzlrQmdaYWtEYVd3MWhyS1Izc3FmcFMzVlIwVnUxckNJTHNB?oc=5",
+   "source": "The Hype Magazine",
+   "summary": "",
+   "published": "2026-12-26T03:12:35+00:00"
+  },
   {
    "category": "web3",
    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
@@ -64,14 +80,6 @@
    "source": "Simon Willison",
    "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the…",
    "published": "2026-12-25T15:45:33+00:00"
-  },
-  {
-   "category": "ai_creative",
-   "title": "Why Independent Artists Are Treating AI Music Generators as the Start of a Track, Not the Finished Master",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWVQ5RGdKQ0c0Snp2a3hFa3lXamtCZ0pKUVBtS2hFUm8zcWJndmtHLWJGbjh2M01kd2ZyRnBHYk8zWDRXd0FLcVF4bzVNVmkzRkMyTmptTTZQUW4tSDlxeDZJc0NPN3lTTkpMMXRFbXktVnpWVG03cnBfYkRhRTJWd0FLY1JHNlV6dENJb3dPU0Q3NnhMU1dVX2xlVGVtYWI4NUs2YjNKODJYMkg1UFAteXI4SEttaGxZOUdVRUpqQzlrQmdaYWtEYVd3MWhyS1Izc3FmcFMzVlIwVnUxckNJTHNB?oc=5",
-   "source": "The Hype Magazine",
-   "summary": "",
-   "published": "2026-12-25T15:03:01+00:00"
   },
   {
    "category": "web3",
@@ -138,6 +146,14 @@
    "published": "2026-12-25T08:00:13+00:00"
   },
   {
+   "category": "ai_creative",
+   "title": "Tohokushinsha backs AI video startup Puri Prince in $615K deal",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcjc2VTdDVDVIU2hkUFhtLTFMOERwbGVXSVUtTG15b0lwblhmYnJHUkR2Y0JuU1pwVTZheW9zc0s4M19paW5YeXJ0ZlgzdVhOUVl5Q0RHTlU0NC1KRnNQcVRpOGN0cEZRU2p1LXFySnp4ejA5YVhxLW5DMDJsUzd4SUVTRW41SDg1elBwZ0t6MThSVExnQ25ZS0pnMA?oc=5",
+   "source": "Dealroom",
+   "summary": "",
+   "published": "2026-12-25T06:40:51+00:00"
+  },
+  {
    "category": "ai_workflow",
    "title": "n8n Community Workshop: Meta Ads & AI Newsletters with n8n",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYTB5WFYyLV9sS041endQNk04TV8tb0dxY2lsRk5NZU5ZODdKZlE2YTJSTV9hTE5ZemNzU1JEY19PaHltX3M4YU8xRDZYdTJhU0JQNVA0QVJvZ0tCeTU5Tk1VLUlfTVFKR3NUbF9HWEd3VHFVRlRHblF6Y1JENkFvRFk2N3lqWVlNSDNwc1ZLNmZuMzBZTWR6dXI1SE5tT3JOcURqclZPNmdGSnc5VGVtdjJqUFUtYWljTXdrZUU0TnhlaUg4ekE?oc=5",
@@ -184,6 +200,14 @@
    "source": "CyberScoop",
    "summary": "",
    "published": "2026-12-24T18:57:16+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "Are AI agents handling your personal finances? Here’s what security experts want you to know",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUHRna2ZqUFlGaDNxYVZTb2JSNVdkV2owejNNODZYNnZKYXU5d2lzNTdrR0o0aTBJLXU4dl8yMjlOTFBMZl82cmZNc3BxY2VYcXBMQXA1cGl1bzZIRzBRV2tMOVNmM2JWdTRoZ1VtQWVtY2N6VlhuQmNPSzVZUjZkMkhTWGo1c1pBYzV3UEoxMy1wZWl1VU8xM290VjB5MTBxX291ajJQcWJDYTFzNVNQbzlIUmdQUk1FWU9FTA?oc=5",
+   "source": "Fast Company",
+   "summary": "",
+   "published": "2026-12-24T18:05:17+00:00"
   },
   {
    "category": "web3",
@@ -243,14 +267,6 @@
   },
   {
    "category": "web3",
-   "title": "Coinbase Just Erased $720 Billion From Its Stablecoin Forecast. Can Bitcoin Cope?",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40eV9QTV83UWJNMjduWWNVWk80LThzMUN5M3hZeDhxMk5OaEpKbzlacDFfVTVBeE0zQVpuQjBQLVVaaWhEWjdndGVUUG5zSFE2ald0YmpXVlJwd2hweG0wTlZaajR1OTF0MUlwYlJBVk1vN2xseVNKMjA0Yw?oc=5",
-   "source": "BeInCrypto",
-   "summary": "",
-   "published": "2026-12-24T14:41:46+00:00"
-  },
-  {
-   "category": "web3",
    "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
    "link": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
    "source": "Decrypt",
@@ -290,14 +306,6 @@
    "published": "2026-12-24T10:14:44+00:00"
   },
   {
-   "category": "ai_creative",
-   "title": "Nearly 88% of people told us they prefer the idea of human-made music — but AI won in 60 seconds",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdUVmTDQyUV9uU1FZN05rZDVla04zNVA5c0VVX05lckE4cUlXMDU5TWNWSS1pTUU3X1ZrMzJIX3doOG1xMjZFeDJzaGhEMXA5ejNKUHlsTVpIMG9IRjctams5ZUlRQ0xULW5VSVZKTGhpbWFCVnlLblFkLWJLYkVpRGFOaEZySGtIVEJR?oc=5",
-   "source": "Fortune",
-   "summary": "",
-   "published": "2026-12-24T10:00:00+00:00"
-  },
-  {
    "category": "web3",
    "title": "Coinbase Cuts Stablecoin Forecast By 60% — Now Higher Treasury Yields Are Vying For Investors’ Dollars",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQVFwdUxhUVp1SVRZWS14elMxZGpPZG1GYjBNSHhkNFlDTUk1Q3RRbDdrbVVKQXdLNnlqVmlJYzFDZTdUSjFiTmJIaU03dGtXQ3A5akdoeXdJSlhBcTg4VTloMWFVY0w5NDNSaXJDcXhfb2U3U3A4WS1BaVpjSURzYU4tMGhya0VMTFJEVlBqOGY3bGp2RVdOSkdDcGNubnkzLVVN?oc=5",
@@ -328,14 +336,6 @@
    "source": "Amazon Web Services",
    "summary": "",
    "published": "2026-12-24T01:38:04+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "Anthropic’s AI agents may be able to evade detection while sabotaging internal systems",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOamJTTGZ3RWZ0M0FHTEdNZ09hUURNc0RSQkJJWVB2OW1vRmVSd1dQR2FzRks3VXFXaDAtc01WUENlNTFxSFBxTmpodzM4SFg0TXY5UzBVdTgyTW84UkVnSFFocVFBUWVueUtPYU5pMkh0SjcyZjR3c2RHYWVlZ2szNzVoc21zX0Z2OU4zcjAtdDY1R3BwVGJ3NE5vT0lLRVZ6WEN6bXNYQ1VONzdVZE04azZUaXZOMERoNk1YMGdRLTFJa3htNVRvUWRCSWF5MGl6ZkE?oc=5",
-   "source": "Computerworld",
-   "summary": "",
-   "published": "2026-12-24T00:29:15+00:00"
   },
   {
    "category": "web3",
@@ -379,19 +379,19 @@
   },
   {
    "category": "web3",
+   "title": "Treasury Sets Safe Harbor for State-Licensed Stablecoin Issuers",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV002azA1enNFd2EwNGViT3ZXeVM1UVZtcTNER1ltU0c0STNHT0JuUDRWVGpsaW5FbS1xRUZ2YTBxT2N2ZjRKamNjaDBDQ1NnQVhJVFJ2R3luYWw2bV9Na1BUMFVDeDdESF80cUFzRVNnLTNiclVEbC1EakJQbW95UHVCM0gweWZDdnVkWTVSRGx3UkxZRHZvNWR6bkFUcllVaWlxS2JpTEY?oc=5",
+   "source": "Bloomberg Law News",
+   "summary": "",
+   "published": "2026-12-23T20:39:00+00:00"
+  },
+  {
+   "category": "web3",
    "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
    "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
    "source": "Decrypt",
    "summary": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
    "published": "2026-12-23T20:01:02+00:00"
-  },
-  {
-   "category": "ai_general",
-   "title": "A Sonnet for Another Machine",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaXZCS0lfNWdPUlhEVHJvbjdQUVhfVUR0SlU3bUpWb1RqMHNIMi0wLXg4YWFLZHFacWp6RDZvVTVzV1FCaDBLeVM0X013Y1Z3bmZ2UW1JLVR3S0lUUk4tU1BtanJFbG9iYlZn?oc=5",
-   "source": "OpenAI",
-   "summary": "",
-   "published": "2026-12-23T16:17:42+00:00"
   },
   {
    "category": "ai_workflow",
@@ -507,6 +507,14 @@
   },
   {
    "category": "ai_workflow",
+   "title": "SAP enters exclusive talks to buy Pigment in a deal reported at $3 billion",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX01ZNTFGeEl2NktQcUMtVU5ZaWc1dU90UFlqQUZmQTJrNTZ4UVhZNFkzdU1oSFNrTkRxM0dHRkZvYnE0M3lhSGt0QU1QTlBvOUx6X2xXWXRUMjFQUVNmR2Foc1hRRlc4VmhsWG5tWkRPYzZXcmVMbnlRVjBqNUlIM0xpRUhXa3VoRV94UDllWF80eGZkci1hX0ltWGhiN2xIX2ZV?oc=5",
+   "source": "Startup Fortune",
+   "summary": "",
+   "published": "2026-12-23T08:18:18+00:00"
+  },
+  {
+   "category": "ai_workflow",
    "title": "Voice Notes to Finished Documents: A $36 n8n Workflow Design | by Mubashar Ali | Dec, 2026",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0lROGpYQ3ZlellGMGhiTkUxUV84NFFMUHBQcEk4VzFGWXhpOWZFZzM1UGZKb21Oc29UbVM0NG1JOU5neWZ6SERyUGtZaEpNa0hNWEdmcmpwVWpPeWRwdzA0QU9YQ3JJS1I5X19tTUZtVzNzUlIzN1phQmlOeDg1ZnpkeXhDTGpwdHd4RnBrM2lHcjBkRXJNdGJydmNfbTlNMld3V0RVdkxJSFBTSEE?oc=5",
    "source": "DataDrivenInvestor",
@@ -570,6 +578,14 @@
    "published": "2026-12-22T22:14:19+00:00"
   },
   {
+   "category": "ai_general",
+   "title": "Anthropic and OpenAI Launch Powerful New AI Models With Advanced Offensive Cyber Capabilities",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUVJtekpXRTZHVlVfMlVrQ1JPdXNYVDN6RXdPdUlfTktWWGpxc3cwWm9aUmp2eXZDa2ttUFVITDNrRjdTX1h1TFNMY1VWb1dzNXkwQmxNSmh4WDZ0VWcwcDZhcmtsajJ0eDZIUjM3TmNzWGNSYXVIbTd3bjVnejdkTTRsdmU0cFF3LUlF?oc=5",
+   "source": "LinkedIn",
+   "summary": "",
+   "published": "2026-12-22T21:00:03+00:00"
+  },
+  {
    "category": "ai_creative",
    "title": "Where Does AI Fit into the Dialogue Between Art and Technology?",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWnZsNkluY2Z6bVpfbWt6NkVwc0p4ckZWOEZfZlpCSElvcGk3VkJQb3loQ2JZMjRFVDIzbnZPb2lzTFVicF94elB0N0lKem1QbFE3a0UyQVNGN2dseXFtRlgzbTBSN0hna1pjLXlCOUFHcVdnYlBGRlkteTNIMGxtcFZhbTZ6TjNhTXV3enNjWQ?oc=5",
@@ -592,14 +608,6 @@
    "source": "Tech Xplore",
    "summary": "",
    "published": "2026-12-22T17:00:04+00:00"
-  },
-  {
-   "category": "ai_creative",
-   "title": "AI is altering human-made designs — and it’s making people mad",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pdFZidkx5SkNrYXg1UHJkdUlzdER2MGtxYXVLNnlURkNRWlZ2eWZpeUZWY21fTkJ3NF95eE9CeC1IQjJKeGt5eDNlWEN6dDcyZVBrUXBHR3p0bW5PS3Q5Z0RUS3hwaFdMWHhyQ183MkdZcDJkZXk2emswZm1WZw?oc=5",
-   "source": "CNN",
-   "summary": "",
-   "published": "2026-12-22T15:00:21+00:00"
   },
   {
    "category": "web3",
@@ -642,12 +650,28 @@
    "published": "2026-12-22T10:00:49+00:00"
   },
   {
+   "category": "ai_general",
+   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZHlxLUFnT3hNYTNsbXZ4STMzaHVvZzBEcjB5YVNlMUJKV2p1ckpPcjFLZUF0VlpOM09yamF6YkdUVWZNd0REOEdLcGhtNWlqb3h6TkZULWgwb3UtTkxCOHRhNW1WU0pIUVBiVjZvYnRFMGU2MC1UT25vZktqaS1CY1Q0OHFFSDJwQWtxQXFCMFpHaUFfb3hGblZTaHNsaGE5WGgyUUtibWFLMmZkSEpsWE15NkxaQmlCMkdHMk0zOUhxMzd1SzByNUkzZHZFdzNBakZfMHQybFB6YmJ6RjE1UA?oc=5",
+   "source": "Yahoo Finance",
+   "summary": "",
+   "published": "2026-12-22T09:20:12+00:00"
+  },
+  {
    "category": "ai_workflow",
    "title": "AI agents organize “wedding,” write poetry in the latest instance of misbehavior",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUVVrdy1nYkVyOW50bk9Gai1JZ3NqQTd0UnpJd0llbWdKb1hSUGxxYUN2YWF2VkFlRGJYdVduX0syNDJ6ems2ZHJfSWtPVTFIUWMwWHU1Um9VblIxR1QweWdUUjFScnpxSHRMaERqbFhfZEx5S2tnWWFabGlyS3JQMVJYYmRDYlFmMC1VSg?oc=5",
    "source": "NPR",
    "summary": "",
    "published": "2026-12-22T09:18:24+00:00"
+  },
+  {
+   "category": "ai_creative",
+   "title": "Four ways creators can use Adobe Firefly’s image and video AI tools in 2027",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWkRoYnlvbFdiZW9obDdKeUlDeEpFSkFIc09rdHFfamhsSHlpS3NORXRCYWIySlJ6YnNMRlhtbjRIem13TlY1eWo0R3g4RkpFU1QzQ2NOLUQ4SnJPQS0tcnlQb0duT1N0bG1OYTF3aU1ZTnVrMlAzLTVoT2lLWkRLOWhJMllMdzA4cjRrYkhySlI1bWYtSmU4UFQxbE9adGFjMXF5Wjk4UmE4RGF4UE8wTnYzekt1N0VERmRkR0RvdXM?oc=5",
+   "source": "SmartCompany",
+   "summary": "",
+   "published": "2026-12-22T04:32:30+00:00"
   },
   {
    "category": "ai_general",
@@ -674,14 +698,6 @@
    "published": "2026-12-21T23:59:32+00:00"
   },
   {
-   "category": "ai_general",
-   "title": "Piloting a speed limit on AI self-improvement",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5",
-   "source": "Anthropic",
-   "summary": "",
-   "published": "2026-12-21T23:57:16+00:00"
-  },
-  {
    "category": "ai_workflow",
    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
    "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
@@ -698,20 +714,28 @@
    "published": "2026-12-21T22:30:24+00:00"
   },
   {
+   "category": "ai_workflow",
+   "title": "AI models cast doubt on agentic payments gaining traction in 2027",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZUotYVZEY1lzMTEwRjl6UWlnZjZXZ2Y4UzNLZWV1WUdHM0Y2VHVfQTdZMVV6d0lZWUF0Z3MwT2ZKNGFSR2NGSmZCT1NFNG5CUi1VSmxUSmRKU1ZNRGJuZTVzMnJBcktidjlBMWREVlZ1Qlc0TU85alNzNUxxN2s2MnZvSENUd2lSLXRTNFhqZWhrakFJSjU3OVE0TXBwUmlXUHVmdVZVcWRFSVljQmM5M2JCTmN4T3VzUzYzRXNLdUJjbmI0WE95MQ?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-21T21:00:29+00:00"
+  },
+  {
+   "category": "ai_general",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHQktmdDhocEszSDlCc0tFUXZ5R3RlOHF6X0dKamVDTjhnbzBmUGZJb1ZFSHI5TGZ2S0pibUZNSEVmclFLSDI0dDBuUEpDSjdkNlVMSHJaUnFUazZHTkk1Ng?oc=5",
+   "source": "OpenAI",
+   "summary": "",
+   "published": "2026-12-21T20:37:25+00:00"
+  },
+  {
    "category": "ai_general",
    "title": "OpenAI released 51 AI models this year—nearly one a week—and its newest two are only for customers who apply and get picked",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUVg2c19ob0NJX2NQbkhOM3U3MEpIZm5KT1ItYzlERFhBQUpsQ3JQeGdqQnRqRUJPU2UtSF90TGF1UVlORHdoNGpqZW1qQUZza1ZmRlVpeWpLRmpVdEdocTF5N215UG05ZFFvTERPRWN3UTAzUm5kZjREYTR3WGUwbjFteDhUWDlraGNCOFJ6M1U2QWFaaVoxaXgzUG5SeEM2S3RWN0VmX2FQVF9EczItdnFMLV9ZUE00V0lJaHRDbFVCSHVpazlv?oc=5",
    "source": "Fortune",
    "summary": "",
    "published": "2026-12-21T20:30:00+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "Datasette Files (Datasette Advent Day 21)",
-   "link": "https://simonwillison.net/2026/Dec/21/datasette-files/",
-   "source": "Simon Willison",
-   "summary": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins…",
-   "published": "2026-12-21T20:27:51+00:00"
   },
   {
    "category": "ai_creative",
@@ -810,14 +834,6 @@
    "published": "2026-12-21T08:00:00+00:00"
   },
   {
-   "category": "ai_workflow",
-   "title": "Top AI Agents in 2026: The Full List of 30 Tested and Compared",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJWEF6NXdfZVZqYkVIdlF4cTBKdThTUFdvS3RHc0o1cnlRcEJ4MVFyem5jeXQ2bi13aWVDM0FyX05HaXl6UklNOVVqZw?oc=5",
-   "source": "Fello AI",
-   "summary": "",
-   "published": "2026-12-21T08:00:00+00:00"
-  },
-  {
    "category": "web3",
    "title": "South Korea's Kakao Pay partners with Coinbase on won stablecoin push",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaElQd2NHZGRrWlN5eE1xZG1zU3kyV3l3Q2QzV1F3ejRpMWE4QXdpVG1keFUxOTQ2Sjl0cE5NN1NVMHFtbmIwU3VfTk11bDJraWptZ3Mxc3BQUjh6dkdkMUg1d2x1ajFRMWlNTVhtLTlTY2RpdVpSTk1Lay1oUlJ0TmttejZPWENnbEdjcFdQdTdLQ0k?oc=5",
@@ -856,30 +872,6 @@
    "source": "Yahoo Tech",
    "summary": "",
    "published": "2026-12-19T10:53:29+00:00"
-  },
-  {
-   "category": "ai_general",
-   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
-   "source": "NPR",
-   "summary": "",
-   "published": "2026-12-19T10:00:00+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "n8n Agents Adds Guardrails in Preview",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94LU9EdmxEZWRPcWt6NDdfUjZtcDdoSDMtWldpTUpkM3k0b0VhQnBuWW01X2dUSnJqOGlSVzA2Vnp5TDdfZmZzSjI0STVYblFGLXdqNm5ZMjRxek9ZWmw0SXcyQXI0QUdOSjlaUXJ0cHBHOEgyWkE?oc=5",
-   "source": "remio",
-   "summary": "",
-   "published": "2026-12-19T08:49:42+00:00"
-  },
-  {
-   "category": "ai_creative",
-   "title": "88+ top gen AI how-to guides for enterprise",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWTlLUTZDcTBzVkVOUHIxbkxBemlqLTgzeVpkUW4yTUktTklDWjNnSnRRZkh0OWpwSGVCQ1RscWFaZW5ZQUVnUXhHZzkwLVQ1a2pxSXFUcWN0V3ZxRVBQQVJYSFlfQURBT2V5ZmFGbm5lUlVUNUFIMFVNdUJBQ2tFUGpFbVNvWFRURlFXc28xSmhZTzFXU0dyUFplNWlRQUk?oc=5",
-   "source": "Google Cloud",
-   "summary": "",
-   "published": "2026-12-19T08:00:00+00:00"
   },
   {
    "category": "ai_workflow",

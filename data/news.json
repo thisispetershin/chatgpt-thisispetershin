@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-26T21:59:36.798513+00:00",
+ "updated": "2026-12-27T05:57:24.901717+00:00",
  "items": [
+  {
+   "category": "ai_creative",
+   "title": "The State of AI Video Generation in Late 2026: Tools, Costs and Workflows, Tested for $18",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZEd4RmxzYUpRX2RZclRvcUhlSVBhZS1CMEtZNjQ2bGFaLXcwY09aMGl3UlByd2dtLXZmR0xibFZ1YWdUTG81WVhibW9MN2VBSUgzMnRVWmxZdDRHNmJGb2NHMkZWXzJxb25oVnBKbjFWeS1ic2hGTWxXZ0ZMZFpRS243OUVNeHFWN3FWRm0zQUZ6S0tzUUN3Xy1BVEwzc0JnV0w2clBySDVPa1FWTHc?oc=5",
+   "source": "HackerNoon",
+   "summary": "",
+   "published": "2026-12-27T01:29:12+00:00"
+  },
   {
    "category": "web3",
    "title": "US crypto regulation: The year in review and what’s at stake in 2027",
@@ -56,14 +64,6 @@
    "source": "The Hype Magazine",
    "summary": "",
    "published": "2026-12-26T14:05:45+00:00"
-  },
-  {
-   "category": "web3",
-   "title": "Bitmine Is Done Buying Ethereum. That's Why I'm Not Buying Bitmine.",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT1lZRjFGNWFPdzJRbUtycGlpTS1XUWh2N1llcF90Y3VBUnV2ejhDc1ZFX3lnRjBjRU0yclBOWV9sQ0VlZHJReGxxOHFNdnFlNmFVMWNNZmx1WEhoRi1Ib09YczRSLVpuYnE5dVlXSE0zMEt6VFpKSVJwdmpuNkM1QVFHbW5WaDhZRnhsNWxNZFhHMnFYc3RR?oc=5",
-   "source": "Nasdaq",
-   "summary": "",
-   "published": "2026-12-26T13:28:00+00:00"
   },
   {
    "category": "web3",
@@ -282,6 +282,14 @@
    "published": "2026-12-24T18:57:16+00:00"
   },
   {
+   "category": "ai_workflow",
+   "title": "Are AI agents handling your personal finances? Here’s what security experts want you to know",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUHRna2ZqUFlGaDNxYVZTb2JSNVdkV2owejNNODZYNnZKYXU5d2lzNTdrR0o0aTBJLXU4dl8yMjlOTFBMZl82cmZNc3BxY2VYcXBMQXA1cGl1bzZIRzBRV2tMOVNmM2JWdTRoZ1VtQWVtY2N6VlhuQmNPSzVZUjZkMkhTWGo1c1pBYzV3UEoxMy1wZWl1VU8xM290VjB5MTBxX291ajJQcWJDYTFzNVNQbzlIUmdQUk1FWU9FTA?oc=5",
+   "source": "Fast Company",
+   "summary": "",
+   "published": "2026-12-24T18:05:17+00:00"
+  },
+  {
    "category": "web3",
    "title": "The Best AI Large Language Models of 2026",
    "link": "https://decrypt.co/385403/best-ai-large-language-models-2026",
@@ -322,12 +330,28 @@
    "published": "2026-12-24T17:31:54+00:00"
   },
   {
+   "category": "ai_workflow",
+   "title": "Hostinger AI automation apps: How to manage n8n in the Hostinger dashboard",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOUhvZmNRMjhRQlprSFc0ZzRMNWMzV081b1JtbE1ESEw5TzNFb3FvY3pTQjNXLWhkbVE0XzdnTmUyWUNjUERiVHFwOS1BQ2lSRTRJN0tIM29BZW0zN1dfVDdwemhOQkItZnU3a0RIdnYxWWY3dmNJRXItak9LdDY3Y0w0VDFmckozS2dlZ0ZPMUJmWGgwQVQ0bkhuNml3YnUxOXAyU01JZEJ5azlXcDVJ?oc=5",
+   "source": "Hostinger",
+   "summary": "",
+   "published": "2026-12-24T16:09:58+00:00"
+  },
+  {
    "category": "web3",
    "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
    "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
    "source": "Decrypt",
    "summary": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech.",
    "published": "2026-12-24T16:01:02+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "Coinbase Just Erased $720 Billion From Its Stablecoin Forecast. Can Bitcoin Cope?",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40eV9QTV83UWJNMjduWWNVWk80LThzMUN5M3hZeDhxMk5OaEpKbzlacDFfVTVBeE0zQVpuQjBQLVVaaWhEWjdndGVUUG5zSFE2ald0YmpXVlJwd2hweG0wTlZaajR1OTF0MUlwYlJBVk1vN2xseVNKMjA0Yw?oc=5",
+   "source": "BeInCrypto",
+   "summary": "",
+   "published": "2026-12-24T14:41:46+00:00"
   },
   {
    "category": "web3",
@@ -362,28 +386,20 @@
    "published": "2026-12-24T10:14:44+00:00"
   },
   {
-   "category": "web3",
-   "title": "Coinbase Cuts Stablecoin Forecast By 60% — Now Higher Treasury Yields Are Vying For Investors’ Dollars",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQVFwdUxhUVp1SVRZWS14elMxZGpPZG1GYjBNSHhkNFlDTUk1Q3RRbDdrbVVKQXdLNnlqVmlJYzFDZTdUSjFiTmJIaU03dGtXQ3A5akdoeXdJSlhBcTg4VTloMWFVY0w5NDNSaXJDcXhfb2U3U3A4WS1BaVpjSURzYU4tMGhya0VMTFJEVlBqOGY3bGp2RVdOSkdDcGNubnkzLVVN?oc=5",
-   "source": "Yahoo Finance",
-   "summary": "",
-   "published": "2026-12-24T09:34:08+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "Hostinger AI automation apps: How to manage n8n in the Hostinger dashboard",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOUhvZmNRMjhRQlprSFc0ZzRMNWMzV081b1JtbE1ESEw5TzNFb3FvY3pTQjNXLWhkbVE0XzdnTmUyWUNjUERiVHFwOS1BQ2lSRTRJN0tIM29BZW0zN1dfVDdwemhOQkItZnU3a0RIdnYxWWY3dmNJRXItak9LdDY3Y0w0VDFmckozS2dlZ0ZPMUJmWGgwQVQ0bkhuNml3YnUxOXAyU01JZEJ5azlXcDVJ?oc=5",
-   "source": "Hostinger",
-   "summary": "",
-   "published": "2026-12-24T09:03:43+00:00"
-  },
-  {
    "category": "ai_workflow",
    "title": "I manage up to 8 AI agents all day at my startup. The constant context switching is taking a toll.",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRHF3Q3RCY1J5UEk2WkxTYll0ZmVtc29HaTFrb0ZFWHJBcFg1cWZGOEtnYmh2bVYweEV2UmJkUHkzTEhPRWNCNWxham4zdm9JM2Z0VFplZ2I5Zi1xY2M4SEp1OTFTZUlCRzFGaEE2TG9pRGJMWjBPQ2xQT19yVHk4SzBn?oc=5",
    "source": "Business Insider",
    "summary": "",
    "published": "2026-12-24T08:37:00+00:00"
+  },
+  {
+   "category": "ai_creative",
+   "title": "Top 13 Use Cases of Generative AI in Education",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YY0V1eXRoZS14c3IxU2pJV081WDFTOUhTVHR1QlIxOV9ZUU10eFZQdTlOdTFHbU5BZkg3bFNoRkRkcGdhdlJMX3Y3ZjJMQnJkc044cVBhaFl1bElUMFE?oc=5",
+   "source": "AIMultiple",
+   "summary": "",
+   "published": "2026-12-24T08:00:00+00:00"
   },
   {
    "category": "ai_workflow",
@@ -442,6 +458,14 @@
    "published": "2026-12-23T20:01:02+00:00"
   },
   {
+   "category": "ai_general",
+   "title": "A Sonnet for Another Machine",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaXZCS0lfNWdPUlhEVHJvbjdQUVhfVUR0SlU3bUpWb1RqMHNIMi0wLXg4YWFLZHFacWp6RDZvVTVzV1FCaDBLeVM0X013Y1Z3bmZ2UW1JLVR3S0lUUk4tU1BtanJFbG9iYlZn?oc=5",
+   "source": "OpenAI",
+   "summary": "",
+   "published": "2026-12-23T16:17:42+00:00"
+  },
+  {
    "category": "ai_workflow",
    "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZlJBZVdSelJJc0c3LVV2TGdydWtqNEIwa0FnZkdYVEdGNXFrZDI1ZmV1SGVfdjJoY0M1TzRobU9JYy1pS2V0QllIRWpkd1R2RGwwUXdfVVZDMXh3VEZ5eW5hbXlWUDFUa3U3eDRERkhxZFM1M0xrM2dUdXJuTzJBTjU1U202T3laYUJ4dkJHa3NJaW9YSk9PWEhfQ0pZdWVOaGVHb0VNODQ?oc=5",
@@ -456,6 +480,22 @@
    "source": "Daytona Beach News-Journal",
    "summary": "",
    "published": "2026-12-23T15:14:04+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "MoonPay Launches Stablecoin Visa Card For Businesses",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUXhSZi1Ld01uUVRpMGlnY3dmaEN3UWxxQ1otdEg5bWhfNER5d25rS0FCWmFrdG1CSXRFaGJYd2J1R2JVQUhGYldSNFZqVEpsTGdxcExxQkg1eW9DREVwcGdGaWFVSkE1clJMVW5kcUtjMW5zb2tsamxiMW5KZjBkcFQwOWdWVmh3Y1UtbU84bVNBeGw1MWE5Xy1tY0d5SkZweHpYcQ?oc=5",
+   "source": "Yahoo Finance",
+   "summary": "",
+   "published": "2026-12-23T14:57:00+00:00"
+  },
+  {
+   "category": "ai_creative",
+   "title": "Epic Games is all in on AI, but its new terms ban generative AI training on Fortnite code and content starting 2027",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNekE1aGhDNURLa1ptWC1wTUkxLUZMNW5wSGVDMnZ6NHcyWEpFdU44NmtGdFZ4R0pFanBWbWtfWXA2MHBoVHpkMTBsZUlhYjJMNzNremtkQ1BGejI3NnRfTlZZc2l5aWNBZXp3ZW91TUpiN0VmeFR6WXlmQkhnTzF5a1RsWWwwODhZY3pTWDAzZTh3ZVBlN2U0N0tIbVpzMVo3ZTJQemxLRjNHVWxSeE1GU01pc3hzS0MwR3I1dG9sTFM3NUgwNEsybERfVEJ0LUFNQV95RTNMakwzQWVDMFBnc3ZDZkRHQkJRdUVYcTh5alAxckg2T2c?oc=5",
+   "source": "TweakTown",
+   "summary": "",
+   "published": "2026-12-23T14:50:02+00:00"
   },
   {
    "category": "web3",
@@ -488,14 +528,6 @@
    "source": "Magzter",
    "summary": "",
    "published": "2026-12-23T12:53:42+00:00"
-  },
-  {
-   "category": "ai_creative",
-   "title": "2027 to see key AI copyright battles in US courts over fair use",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRUhjZTY3X0NhRjJEX0VXd0MzOV85eGdnR05QdHp1djEwbVotR3F4MmhzYlZENlR6UzJSMllaS3hsRHhkSGxDWUt5SGNKdEVDaUZBQjR5cEt1M1NHdC1TWGZZcFFwX3FKZkFtS3c3VFNqUXc4QlNyaVZFdGZmaEd2dUpydnJsdi0ySU8zNVNKcnEyT2NubFgyd1liU196eTg3QUhrdnpyT281VWtLaTVmWklPNGxsZWVrX2VIVzlNekVZbjlj0gHEAUFVX3lxTE1rTjl3V19aeDA0MkRWaTVnbzY4MkF3U2czeXRteFBqb240aC1yTXQ1bmNVYUpJVVlmRHVzQ1NPSVNabmtwN1B5YUh1aWpqc1kzZHRzVVBPMDNGY0YyWHplYjEtdFlQRGNGeDE0aFRMTTN2Zkd0TkNCMWY0ZEVuaGdfcmphYUdZaXRDY0plTWwyYmdqRndTSEhpZWZwOERISlJLa1ljckFMeElQTUFRZTFLVUxURjVhXzlWNEs5U1hMNXZPbVo?oc=5",
-   "source": "South China Morning Post",
-   "summary": "",
-   "published": "2026-12-23T11:57:51+00:00"
   },
   {
    "category": "web3",
@@ -602,14 +634,6 @@
    "published": "2026-12-22T21:37:06+00:00"
   },
   {
-   "category": "ai_general",
-   "title": "Anthropic and OpenAI Launch Powerful New AI Models With Advanced Offensive Cyber Capabilities",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUVJtekpXRTZHVlVfMlVrQ1JPdXNYVDN6RXdPdUlfTktWWGpxc3cwWm9aUmp2eXZDa2ttUFVITDNrRjdTX1h1TFNMY1VWb1dzNXkwQmxNSmh4WDZ0VWcwcDZhcmtsajJ0eDZIUjM3TmNzWGNSYXVIbTd3bjVnejdkTTRsdmU0cFF3LUlF?oc=5",
-   "source": "LinkedIn",
-   "summary": "",
-   "published": "2026-12-22T21:00:03+00:00"
-  },
-  {
    "category": "ai_creative",
    "title": "Where Does AI Fit into the Dialogue Between Art and Technology?",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWnZsNkluY2Z6bVpfbWt6NkVwc0p4ckZWOEZfZlpCSElvcGk3VkJQb3loQ2JZMjRFVDIzbnZPb2lzTFVicF94elB0N0lKem1QbFE3a0UyQVNGN2dseXFtRlgzbTBSN0hna1pjLXlCOUFHcVdnYlBGRlkteTNIMGxtcFZhbTZ6TjNhTXV3enNjWQ?oc=5",
@@ -632,14 +656,6 @@
    "source": "Tech Xplore",
    "summary": "",
    "published": "2026-12-22T17:00:04+00:00"
-  },
-  {
-   "category": "ai_creative",
-   "title": "AI is altering human-made designs — and it’s making people mad",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pdFZidkx5SkNrYXg1UHJkdUlzdER2MGtxYXVLNnlURkNRWlZ2eWZpeUZWY21fTkJ3NF95eE9CeC1IQjJKeGt5eDNlWEN6dDcyZVBrUXBHR3p0bW5PS3Q5Z0RUS3hwaFdMWHhyQ183MkdZcDJkZXk2emswZm1WZw?oc=5",
-   "source": "CNN",
-   "summary": "",
-   "published": "2026-12-22T15:00:21+00:00"
   },
   {
    "category": "web3",
@@ -672,14 +688,6 @@
    "source": "CNBC",
    "summary": "",
    "published": "2026-12-22T12:00:01+00:00"
-  },
-  {
-   "category": "ai_creative",
-   "title": "Who Decides What A.I. Music Is?",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFpDWU9pMWc4eFVpQ2hTeGxjN05RaV9VLWJRSmd4NktkRmJGNnZRYWhXSVdGUG5oZGJueEo1Wk5sMzlnTDd6UjBuaHBGVGdLOGNmUEVyWjdsZ0VLbGJWcUUyRGZtaEVNTm5xTjlubFBhWjJVdTl2bzdfZHdIMnlxNFBWQ2g?oc=5",
-   "source": "The New York Times",
-   "summary": "",
-   "published": "2026-12-22T10:00:49+00:00"
   },
   {
    "category": "ai_general",
@@ -762,14 +770,6 @@
    "published": "2026-12-21T20:20:01+00:00"
   },
   {
-   "category": "ai_workflow",
-   "title": "AI Agents Don’t Clock Out: Rethinking Credentials for Every Action",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41Y3M5OHdHSHVWVl9MZDlqUEdDOS1tVVBTLTYtMkE4VkN3MkU2Z2c0aTZJdGtQMnV1X2FXSHRwdkVEYnNrTm9wUE5MeE9BVUxGYWd3eExOcWNiUWktX3VRWTNRSWhIbS1Mc3JaXzFJOXdGMERrWkx2NGI1UDk?oc=5",
-   "source": "Cisco Blogs",
-   "summary": "",
-   "published": "2026-12-21T19:53:49+00:00"
-  },
-  {
    "category": "ai_general",
    "title": "Anthropic Unveils AI Models After Claude Restrictions Spark Criticism",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSFVkN0p4VFZsX2ZDQzFVaDR2UHQ4cmxQS2RtYWZRd0hhMlZZSHlPMkdHdFZFMnhlZGZDWjJoSVhmZ2p6Ujl0czcwekJjTkRPTGw1elJjZW0xSzc0R3B3NVEwc1dJdmtoRHAzVXA4eG02RWdjU3BIMW1lVUhhNDNKSDVvb3p5TU1uV0FkZEwxeWluLWtZVmVOTE41TmpUZHVsRXpneGJUci1aRHlIQXFQTjRHSm93LWZBTFE5Yw?oc=5",
@@ -820,10 +820,10 @@
   {
    "category": "ai_creative",
    "title": "AI Website Generator Lets Entrepreneurs Turn Ideas Into Two Free Custom Website Designs, No Coding Required",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNT3JnTmJPU2R2SlFoWUNTeUxlTk5VOHJWVzFHcGlLOXoxajNaWEQ4Z1cwcVBLT2J1Z0xCZXNiTjJ0YzdSS05IQ3JQN0J6bmlxZEVtWXpCb3RsS2daWXNucDVTaHRLQVltTjhKV2Y0UlFWbnBSQ3BCX0gtMHFjSDIzRG9jZ0F3eElUYVFPenhiak9RNXh6VFhmSjBGRkZGRF9CS0RKaFNDbUV3cVN4eXNnYzI2SHdObFZ6VUM0T29ucWFCTmdCamJaeWRFYi1uaW1IaUVLS0xVNFR0T1hndDJUZXVkM3lGOGxkRG1pSUNrM2EySEFyTDBaREt3?oc=5",
-   "source": "The Courier-Journal",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPWU5QbzhEZGJ0NklvUjdjaGRUbGxycnpCUWxhd2RLZUJ2UFdmU2lEZ0ttOF9RNVJaeVVpYVhuckZXLW1uYnowWWJzT3NHS09pQVYySXBEU1dwLXhucTNSaVk4bmo0YjltV01HcWRLS1JVM1A3ckd3UDFwQkx4R3ZnbFR6QjBqYi1PNk5fSGxiZ2JBTTc1MkRZYUxHZC1ra1FMZVZBbEx0SDBGc2tWU0xUWkIyR1M4clpoY256RHpiU0RLaUZJNDdVaEk5cTNXTkJPTW9kNGZienMtZTJ4YWxTd3NFOGtIQldsRmNsNEZ5TnhzNHlsN0xHVXdxelk?oc=5",
+   "source": "The Des Moines Register",
    "summary": "",
-   "published": "2026-12-21T15:02:31+00:00"
+   "published": "2026-12-21T15:11:12+00:00"
   },
   {
    "category": "ai_general",
@@ -888,22 +888,6 @@
    "source": "Hugging Face",
    "summary": "",
    "published": "2026-12-17T17:52:43+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-   "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-   "source": "Hugging Face",
-   "summary": "",
-   "published": "2026-12-17T00:00:00+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "SmolSwarm: learning to collaborate through self-distillation",
-   "link": "https://huggingface.co/blog/smolswarm",
-   "source": "Hugging Face",
-   "summary": "",
-   "published": "2026-12-17T00:00:00+00:00"
   }
  ],
  "errors": [

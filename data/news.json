@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-27T05:57:24.901717+00:00",
+ "updated": "2026-12-27T13:33:16.936352+00:00",
  "items": [
+  {
+   "category": "ai_workflow",
+   "title": "Publishing Git repos with a static site generator",
+   "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+   "source": "Simon Willison",
+   "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which…",
+   "published": "2026-12-27T12:25:25+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+   "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
+   "published": "2026-12-27T12:00:00+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "Endings and Beginnings",
+   "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+   "source": "Simon Willison",
+   "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who…",
+   "published": "2026-12-27T11:54:04+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+   "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+   "source": "Simon Willison",
+   "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY…",
+   "published": "2026-12-27T10:05:56+00:00"
+  },
   {
    "category": "ai_creative",
    "title": "The State of AI Video Generation in Late 2026: Tools, Costs and Workflows, Tested for $18",
@@ -24,6 +56,14 @@
    "source": "Briefs Finance",
    "summary": "",
    "published": "2026-12-26T17:08:00+00:00"
+  },
+  {
+   "category": "ai_creative",
+   "title": "AI-aided mosaic design for Napa hotel project sparks debate",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uN3FHSkJLcmpYbDNrd3RnZ0dYa3F4MHFvWGhpanBaTjFpZ0ZDRnlQd19xWlJleUZwcEVGUUd5MnhrQktQcm9LSWtVRXI3dzhaTVhiVGc5OURFX3V6NnVnRXAxRFdZdXl1YmpzbjE0dDE?oc=5",
+   "source": "The Press Democrat",
+   "summary": "",
+   "published": "2026-12-26T17:01:53+00:00"
   },
   {
    "category": "web3",
@@ -52,7 +92,7 @@
   {
    "category": "ai_workflow",
    "title": "Every AI Tool You Need in 2027",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0ZzladUFlaFBLVTNUM2F2bWhzNVRoZTcyZkdvcWRDd2FGdzRzMVVBRHZaR0JMOFc0MkFwOEZKSThnQ2RCWnd1bnFFYzdrRDRkMndTZEVrZ3JYSFF4WFBOTUQ5VWI?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53Ym9RaFBRTFJvbUx2OGs2eTBCVk1qVGVRTVU2SjgyWHBaUUFLTUdGLXJJemdCcjFZWU55VEVWOXdnSjV4OXNlRm5lSzhTVlBJT0xlSVlwOTNuYWdBLTVBMm96MA?oc=5",
    "source": "Decrypt",
    "summary": "",
    "published": "2026-12-26T15:01:03+00:00"
@@ -67,19 +107,19 @@
   },
   {
    "category": "web3",
+   "title": "Bitmine Is Done Buying Ethereum. That's Why I'm Not Buying Bitmine.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa3BDdWVQcGt0Wk03THRRbWNWWFhwV3kwaU9iNDVaOURqQS1oaDN4OGdPc1VyRGNSWXBLVmE1STBmZGhRcGxTQktBcVctdDhnNmwxX0lPZTN5V0hONnJ0TDMxaklnMXhXRjhJQVI3VjVsT28zQ05OS0xUUFlZOXI5Vms2WGoySXRnNjM0cnR4Vmw4WnBIUXdoNlhmWEdSellv?oc=5",
+   "source": "Yahoo Finance",
+   "summary": "",
+   "published": "2026-12-26T13:28:02+00:00"
+  },
+  {
+   "category": "web3",
    "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
    "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
    "summary": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
    "published": "2026-12-26T12:00:00+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "n8n Community Workshop: Meta Ads & AI Newsletters with n8n",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYTB5WFYyLV9sS041endQNk04TV8tb0dxY2lsRk5NZU5ZODdKZlE2YTJSTV9hTE5ZemNzU1JEY19PaHltX3M4YU8xRDZYdTJhU0JQNVA0QVJvZ0tCeTU5Tk1VLUlfTVFKR3NUbF9HWEd3VHFVRlRHblF6Y1JENkFvRFk2N3lqWVlNSDNwc1ZLNmZuMzBZTWR6dXI1SE5tT3JOcURqclZPNmdGSnc5VGVtdjJqUFUtYWljTXdrZUU0TnhlaUg4ekE?oc=5",
-   "source": "Superpower Daily",
-   "summary": "",
-   "published": "2026-12-26T10:00:00+00:00"
   },
   {
    "category": "web3",
@@ -144,14 +184,6 @@
    "source": "Decrypt",
    "summary": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up.",
    "published": "2026-12-25T16:01:04+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "n8n patches CVE-2026-159204, a secret leak in AI nodes",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSWJQM3huMTBZNlpEQTk0ZTF6YWMyUEVHLThQTUttSkdWNjJOUVBMSEkzdFd4bzVpdWRuSXJ0SFphekJucGNzd1U5MEgtQVlqQk5JbEp3dXk2M2M0MWJtVGFUN3Z1MzltY1VPcWdqSG54cGY5NVNraE90T0E0R0lxYm55WUM1NXBvRjB1YXpZYmR6T25pVG1hZUl5WlVIaFJ4?oc=5",
-   "source": "Observatorio Blockchain",
-   "summary": "",
-   "published": "2026-12-25T16:00:00+00:00"
   },
   {
    "category": "ai_workflow",
@@ -227,19 +259,19 @@
   },
   {
    "category": "ai_creative",
-   "title": "Tohokushinsha backs AI video startup Puri Prince in $615K deal",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcjc2VTdDVDVIU2hkUFhtLTFMOERwbGVXSVUtTG15b0lwblhmYnJHUkR2Y0JuU1pwVTZheW9zc0s4M19paW5YeXJ0ZlgzdVhOUVl5Q0RHTlU0NC1KRnNQcVRpOGN0cEZRU2p1LXFySnp4ejA5YVhxLW5DMDJsUzd4SUVTRW41SDg1elBwZ0t6MThSVExnQ25ZS0pnMA?oc=5",
-   "source": "Dealroom",
-   "summary": "",
-   "published": "2026-12-25T06:40:51+00:00"
-  },
-  {
-   "category": "ai_creative",
    "title": "Luca Guadagnino's Open AI takedown 'Artificial' debuts in limited release with 'Coward' and Robert Eggers 'Werwulf' new indie films opening. Read more below.",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObGZ5eHl4TmdBTGVVRWpZbE9NWExqdXBjOEE2NkJlUWs3Wm9ROXBfSVh5cDVET0JMQjJtdDI0WEVsR1dLcFN0VlB0eHpBcDA4WHJsYmlWLUJrMXVnR1lENEhYdUtubWkxS2dPalpPcndiaDBpUlZKcnZIeGRqcllFaEhrZG5qanhyRVMyTFpaeEp3RTY3bDB4VUstaXdFaG0xRC1hN1lMTFlhUDEtMnJROWJJUjNqYkdNOXFNdkloNEZDUjNTczZGMzc3Y0ZRS0wzaHNRaTl3?oc=5",
    "source": "Facebook",
    "summary": "",
    "published": "2026-12-25T05:00:09+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "n8n Community Workshop: Meta Ads & AI Newsletters with n8n",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYTB5WFYyLV9sS041endQNk04TV8tb0dxY2lsRk5NZU5ZODdKZlE2YTJSTV9hTE5ZemNzU1JEY19PaHltX3M4YU8xRDZYdTJhU0JQNVA0QVJvZ0tCeTU5Tk1VLUlfTVFKR3NUbF9HWEd3VHFVRlRHblF6Y1JENkFvRFk2N3lqWVlNSDNwc1ZLNmZuMzBZTWR6dXI1SE5tT3JOcURqclZPNmdGSnc5VGVtdjJqUFUtYWljTXdrZUU0TnhlaUg4ekE?oc=5",
+   "source": "Superpower Daily",
+   "summary": "",
+   "published": "2026-12-25T03:30:57+00:00"
   },
   {
    "category": "web3",
@@ -266,6 +298,14 @@
    "published": "2026-12-24T22:58:15+00:00"
   },
   {
+   "category": "web3",
+   "title": "Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb1pWak52OXFBUFZvU2dYN2VtelVkVTZoNnYyVmRwczBmbktoanlPdy15N3NBMUVuYXVNakk4RDRqR21ORGpkWDVoV1ZYc3RiSktTdnV1bmtSR0xwU1BxQ1RIMHdzNXlGUk9GbkhSdzJMVmUyNzUxSTVJVENaem9BWEdvUTVVMmRpeUc3TFE4ZzkySmtLSXByZjcweEhVTkRocDFPQURwejB3dTZUSlJERFpBdUkxanVOVm5sOEgxMA?oc=5",
+   "source": "Nasdaq",
+   "summary": "",
+   "published": "2026-12-24T22:41:00+00:00"
+  },
+  {
    "category": "ai_workflow",
    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONkw3bVVoVDlLdGxqT0JJN01JWnZ5YXFiZVdoNmZBNVNuS2hzMzBhSTQwOVZNY3ltUGswUXQyX1R3OUkyUm5qOUp2UC1RaHFIckJZeGJHZ1p5UG1sRWZoeTFzZTlTUmJTYS1hNm9SR1o3UVA1VzdvX2JxSXQ4Wnoyb3RfZmUxWFdKeFZKSjJUYWE?oc=5",
@@ -280,14 +320,6 @@
    "source": "CyberScoop",
    "summary": "",
    "published": "2026-12-24T18:57:16+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "Are AI agents handling your personal finances? Here’s what security experts want you to know",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUHRna2ZqUFlGaDNxYVZTb2JSNVdkV2owejNNODZYNnZKYXU5d2lzNTdrR0o0aTBJLXU4dl8yMjlOTFBMZl82cmZNc3BxY2VYcXBMQXA1cGl1bzZIRzBRV2tMOVNmM2JWdTRoZ1VtQWVtY2N6VlhuQmNPSzVZUjZkMkhTWGo1c1pBYzV3UEoxMy1wZWl1VU8xM290VjB5MTBxX291ajJQcWJDYTFzNVNQbzlIUmdQUk1FWU9FTA?oc=5",
-   "source": "Fast Company",
-   "summary": "",
-   "published": "2026-12-24T18:05:17+00:00"
   },
   {
    "category": "web3",
@@ -320,22 +352,6 @@
    "source": "CBC",
    "summary": "",
    "published": "2026-12-24T17:32:46+00:00"
-  },
-  {
-   "category": "web3",
-   "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-   "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "summary": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
-   "published": "2026-12-24T17:31:54+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "Hostinger AI automation apps: How to manage n8n in the Hostinger dashboard",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOUhvZmNRMjhRQlprSFc0ZzRMNWMzV081b1JtbE1ESEw5TzNFb3FvY3pTQjNXLWhkbVE0XzdnTmUyWUNjUERiVHFwOS1BQ2lSRTRJN0tIM29BZW0zN1dfVDdwemhOQkItZnU3a0RIdnYxWWY3dmNJRXItak9LdDY3Y0w0VDFmckozS2dlZ0ZPMUJmWGgwQVQ0bkhuNml3YnUxOXAyU01JZEJ5azlXcDVJ?oc=5",
-   "source": "Hostinger",
-   "summary": "",
-   "published": "2026-12-24T16:09:58+00:00"
   },
   {
    "category": "web3",
@@ -458,12 +474,12 @@
    "published": "2026-12-23T20:01:02+00:00"
   },
   {
-   "category": "ai_general",
-   "title": "A Sonnet for Another Machine",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaXZCS0lfNWdPUlhEVHJvbjdQUVhfVUR0SlU3bUpWb1RqMHNIMi0wLXg4YWFLZHFacWp6RDZvVTVzV1FCaDBLeVM0X013Y1Z3bmZ2UW1JLVR3S0lUUk4tU1BtanJFbG9iYlZn?oc=5",
-   "source": "OpenAI",
+   "category": "ai_workflow",
+   "title": "Markeltree LLC Introduces MVP Development, AI Chatbot and Custom Software Development Services",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTDBEalNORU5CcEVjQ01KcHRGREVMRVRqOVc4bThiREd0U3p6V2VhWmdVdm1tMXZ5ZWc5NTZSLUZxUS11c0RGS05sRDNqRDdCeHk0aERvZnR4VVVzd012S29OR0puVGpMNGtXZHNLMUd1c1diMURzNElZdjBqU2lJVGlZR3hod05NaTZXQjdQSHpzb082R1l5WHhRQ0RyX2lXY3Bkd0tYSVNqZjdONkF1RGZsOWhYLWxBcXhfTWpaSXhNdHZEck1mNzB5MHpteDFnZlFsSGIyN1E4dDRvT004NWl4OFc?oc=5",
+   "source": "Florida Today",
    "summary": "",
-   "published": "2026-12-23T16:17:42+00:00"
+   "published": "2026-12-23T15:30:03+00:00"
   },
   {
    "category": "ai_workflow",
@@ -474,44 +490,12 @@
    "published": "2026-12-23T15:23:49+00:00"
   },
   {
-   "category": "ai_workflow",
-   "title": "Markeltree LLC Introduces MVP Development, AI Chatbot and Custom Software Development Services",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQWpkTXEtTVFqcXJocXdDTlI4U3pKek84SFhOa0dwZ3R4aDkwR3kzcndlVUUyM0dxZUNWak9qSmNWSmNhQnRLcW5SZkpvSnB6ZHNDUmxpdjZ2ZFF4S3FnTkYyU0pHTHV6LTNVVjNiWjJMQm1Gb3ljZU0za1pkaFVsaUxOYnRKS0lNbVRkR29xbUtGa1JPTzF4YzA3b2NuUmJLNmVFa3NsZEYxRUNWb0JEVWp5dWJPQXNJbF9VZnlIZnNmbjc4UWtRbE1fWDN3RjFZNkhWSEtVTm81ZkxOY1lFaXlibXZQZkg2MDYyNA?oc=5",
-   "source": "Daytona Beach News-Journal",
-   "summary": "",
-   "published": "2026-12-23T15:14:04+00:00"
-  },
-  {
-   "category": "web3",
-   "title": "MoonPay Launches Stablecoin Visa Card For Businesses",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUXhSZi1Ld01uUVRpMGlnY3dmaEN3UWxxQ1otdEg5bWhfNER5d25rS0FCWmFrdG1CSXRFaGJYd2J1R2JVQUhGYldSNFZqVEpsTGdxcExxQkg1eW9DREVwcGdGaWFVSkE1clJMVW5kcUtjMW5zb2tsamxiMW5KZjBkcFQwOWdWVmh3Y1UtbU84bVNBeGw1MWE5Xy1tY0d5SkZweHpYcQ?oc=5",
-   "source": "Yahoo Finance",
-   "summary": "",
-   "published": "2026-12-23T14:57:00+00:00"
-  },
-  {
-   "category": "ai_creative",
-   "title": "Epic Games is all in on AI, but its new terms ban generative AI training on Fortnite code and content starting 2027",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNekE1aGhDNURLa1ptWC1wTUkxLUZMNW5wSGVDMnZ6NHcyWEpFdU44NmtGdFZ4R0pFanBWbWtfWXA2MHBoVHpkMTBsZUlhYjJMNzNremtkQ1BGejI3NnRfTlZZc2l5aWNBZXp3ZW91TUpiN0VmeFR6WXlmQkhnTzF5a1RsWWwwODhZY3pTWDAzZTh3ZVBlN2U0N0tIbVpzMVo3ZTJQemxLRjNHVWxSeE1GU01pc3hzS0MwR3I1dG9sTFM3NUgwNEsybERfVEJ0LUFNQV95RTNMakwzQWVDMFBnc3ZDZkRHQkJRdUVYcTh5alAxckg2T2c?oc=5",
-   "source": "TweakTown",
-   "summary": "",
-   "published": "2026-12-23T14:50:02+00:00"
-  },
-  {
    "category": "web3",
    "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
    "link": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
    "source": "Decrypt",
    "summary": "A tokenized stock's swap quote can differ from the share price on screen. Here's why—and how it works, from issuer to solver to wallet.",
    "published": "2026-12-23T14:34:13+00:00"
-  },
-  {
-   "category": "web3",
-   "title": "Stablecoin issuer failure process lacks key details: panelists",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ0x2TXBUUGpfc2NpRnNuWnFXM2NoY0U2ZlZGMG5CamZhV2VkeVB3NzNTcGxyamNmMzktV0RMRGIwaFZqdm1VWDR3bUFVd3pjY0I4YTRHSkpyTUotYlZXa0JMVk83QnN1VEJjN3lVdEZHR1dXNFM1cXQ1bDVuanpDUDd5ZE9jVFpnWUxZZEJCbnhRbkFkUHVGNzhtbmIwVjdTLW5jbQ?oc=5",
-   "source": "Banking Dive",
-   "summary": "",
-   "published": "2026-12-23T14:32:46+00:00"
   },
   {
    "category": "web3",
@@ -579,6 +563,14 @@
   },
   {
    "category": "ai_workflow",
+   "title": "SAP enters exclusive talks to buy Pigment in a deal reported at $3 billion",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX01ZNTFGeEl2NktQcUMtVU5ZaWc1dU90UFlqQUZmQTJrNTZ4UVhZNFkzdU1oSFNrTkRxM0dHRkZvYnE0M3lhSGt0QU1QTlBvOUx6X2xXWXRUMjFQUVNmR2Foc1hRRlc4VmhsWG5tWkRPYzZXcmVMbnlRVjBqNUlIM0xpRUhXa3VoRV94UDllWF80eGZkci1hX0ltWGhiN2xIX2ZV?oc=5",
+   "source": "Startup Fortune",
+   "summary": "",
+   "published": "2026-12-23T08:18:18+00:00"
+  },
+  {
+   "category": "ai_workflow",
    "title": "Voice Notes to Finished Documents: A $36 n8n Workflow Design | by Mubashar Ali | Dec, 2026",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0lROGpYQ3ZlellGMGhiTkUxUV84NFFMUHBQcEk4VzFGWXhpOWZFZzM1UGZKb21Oc29UbVM0NG1JOU5neWZ6SERyUGtZaEpNa0hNWEdmcmpwVWpPeWRwdzA0QU9YQ3JJS1I5X19tTUZtVzNzUlIzN1phQmlOeDg1ZnpkeXhDTGpwdHd4RnBrM2lHcjBkRXJNdGJydmNfbTlNMld3V0RVdkxJSFBTSEE?oc=5",
    "source": "DataDrivenInvestor",
@@ -603,22 +595,6 @@
   },
   {
    "category": "ai_workflow",
-   "title": "llm-anthropic 0.32",
-   "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
-   "source": "Simon Willison",
-   "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
-   "published": "2026-12-22T23:53:09+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "asgi-gzip 0.4",
-   "link": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
-   "source": "Simon Willison",
-   "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent…",
-   "published": "2026-12-22T23:49:26+00:00"
-  },
-  {
-   "category": "ai_workflow",
    "title": "AI agents are getting weird",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yZUJPUm5DMEVjVWdZaW5FeExDcEFXZm1ldmtkNGY3enpwMVFNSXZBQXlNQm5UZUxSYjdiQ1U1LWU1V0ltUkFiekRXTHM5c2xoZm9DTU5aWHpsMm1CX0FQbkFGSDhaZm1vWUd2TTdnSWJtTDNoQ2hXQTZ3?oc=5",
    "source": "Semafor",
@@ -632,6 +608,14 @@
    "source": "Jon Peddie Research",
    "summary": "",
    "published": "2026-12-22T21:37:06+00:00"
+  },
+  {
+   "category": "ai_general",
+   "title": "Anthropic and OpenAI Launch Powerful New AI Models With Advanced Offensive Cyber Capabilities",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUVJtekpXRTZHVlVfMlVrQ1JPdXNYVDN6RXdPdUlfTktWWGpxc3cwWm9aUmp2eXZDa2ttUFVITDNrRjdTX1h1TFNMY1VWb1dzNXkwQmxNSmh4WDZ0VWcwcDZhcmtsajJ0eDZIUjM3TmNzWGNSYXVIbTd3bjVnejdkTTRsdmU0cFF3LUlF?oc=5",
+   "source": "LinkedIn",
+   "summary": "",
+   "published": "2026-12-22T21:00:03+00:00"
   },
   {
    "category": "ai_creative",
@@ -656,6 +640,14 @@
    "source": "Tech Xplore",
    "summary": "",
    "published": "2026-12-22T17:00:04+00:00"
+  },
+  {
+   "category": "ai_creative",
+   "title": "AI is altering human-made designs — and it’s making people mad",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pdFZidkx5SkNrYXg1UHJkdUlzdER2MGtxYXVLNnlURkNRWlZ2eWZpeUZWY21fTkJ3NF95eE9CeC1IQjJKeGt5eDNlWEN6dDcyZVBrUXBHR3p0bW5PS3Q5Z0RUS3hwaFdMWHhyQ183MkdZcDJkZXk2emswZm1WZw?oc=5",
+   "source": "CNN",
+   "summary": "",
+   "published": "2026-12-22T15:00:21+00:00"
   },
   {
    "category": "web3",
@@ -722,14 +714,6 @@
    "published": "2026-12-22T00:45:57+00:00"
   },
   {
-   "category": "ai_workflow",
-   "title": "Quoting Artificial Analysis",
-   "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-   "source": "Simon Willison",
-   "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max)…",
-   "published": "2026-12-21T23:59:32+00:00"
-  },
-  {
    "category": "ai_general",
    "title": "Anthropic releases Claude Opus 5.6 after delaying it over biological weapons concerns",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcjZacXNsaFlTUHJWNmk3YXY5a2JXa2dTa0w1UWJoZ1ktblJlNW5BR0VWQVJvREZUb05FSTBoYzRRVko1VGxicFNMZ2lOSUd4cWpnUHJQSk15NERJaTZSV2ZKdjJ6aFB2Y3BxR3lUZHc4Q1ZfVFItRDgyTnZpbmJBcnFpb3JPUUpzMDFyZU5EY3BRYWdoWHdfNmdwZjA0ZjBIYWROOWVBcUNTTDQ3MnV5T0ZZNG1ReGM?oc=5",
@@ -744,6 +728,14 @@
    "source": "infoq.com",
    "summary": "",
    "published": "2026-12-21T22:12:22+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "AI models cast doubt on agentic payments gaining traction in 2027",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZUotYVZEY1lzMTEwRjl6UWlnZjZXZ2Y4UzNLZWV1WUdHM0Y2VHVfQTdZMVV6d0lZWUF0Z3MwT2ZKNGFSR2NGSmZCT1NFNG5CUi1VSmxUSmRKU1ZNRGJuZTVzMnJBcktidjlBMWREVlZ1Qlc0TU85alNzNUxxN2s2MnZvSENUd2lSLXRTNFhqZWhrakFJSjU3OVE0TXBwUmlXUHVmdVZVcWRFSVljQmM5M2JCTmN4T3VzUzYzRXNLdUJjbmI0WE95MQ?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-21T21:00:29+00:00"
   },
   {
    "category": "ai_general",
@@ -768,6 +760,14 @@
    "source": "Phys.org",
    "summary": "",
    "published": "2026-12-21T20:20:01+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "AI Agents Don’t Clock Out: Rethinking Credentials for Every Action",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41Y3M5OHdHSHVWVl9MZDlqUEdDOS1tVVBTLTYtMkE4VkN3MkU2Z2c0aTZJdGtQMnV1X2FXSHRwdkVEYnNrTm9wUE5MeE9BVUxGYWd3eExOcWNiUWktX3VRWTNRSWhIbS1Mc3JaXzFJOXdGMERrWkx2NGI1UDk?oc=5",
+   "source": "Cisco Blogs",
+   "summary": "",
+   "published": "2026-12-21T19:53:49+00:00"
   },
   {
    "category": "ai_general",
@@ -820,10 +820,10 @@
   {
    "category": "ai_creative",
    "title": "AI Website Generator Lets Entrepreneurs Turn Ideas Into Two Free Custom Website Designs, No Coding Required",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPWU5QbzhEZGJ0NklvUjdjaGRUbGxycnpCUWxhd2RLZUJ2UFdmU2lEZ0ttOF9RNVJaeVVpYVhuckZXLW1uYnowWWJzT3NHS09pQVYySXBEU1dwLXhucTNSaVk4bmo0YjltV01HcWRLS1JVM1A3ckd3UDFwQkx4R3ZnbFR6QjBqYi1PNk5fSGxiZ2JBTTc1MkRZYUxHZC1ra1FMZVZBbEx0SDBGc2tWU0xUWkIyR1M4clpoY256RHpiU0RLaUZJNDdVaEk5cTNXTkJPTW9kNGZienMtZTJ4YWxTd3NFOGtIQldsRmNsNEZ5TnhzNHlsN0xHVXdxelk?oc=5",
-   "source": "The Des Moines Register",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNT3JnTmJPU2R2SlFoWUNTeUxlTk5VOHJWVzFHcGlLOXoxajNaWEQ4Z1cwcVBLT2J1Z0xCZXNiTjJ0YzdSS05IQ3JQN0J6bmlxZEVtWXpCb3RsS2daWXNucDVTaHRLQVltTjhKV2Y0UlFWbnBSQ3BCX0gtMHFjSDIzRG9jZ0F3eElUYVFPenhiak9RNXh6VFhmSjBGRkZGRF9CS0RKaFNDbUV3cVN4eXNnYzI2SHdObFZ6VUM0T29ucWFCTmdCamJaeWRFYi1uaW1IaUVLS0xVNFR0T1hndDJUZXVkM3lGOGxkRG1pSUNrM2EySEFyTDBaREt3?oc=5",
+   "source": "The Courier-Journal",
    "summary": "",
-   "published": "2026-12-21T15:11:12+00:00"
+   "published": "2026-12-21T15:02:31+00:00"
   },
   {
    "category": "ai_general",

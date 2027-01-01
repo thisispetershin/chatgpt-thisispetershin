@@ -1,6 +1,46 @@
 {
- "updated": "2027-01-01T17:34:02.028327+00:00",
+ "updated": "2027-01-01T23:49:43.792014+00:00",
  "items": [
+  {
+   "category": "ai_workflow",
+   "title": "Zapier breach puts any API key typed into a Zap step at risk",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRFFoLU05b0JqTUpTN05qX0NtaE9rQXpnMFF0WndPTTFkcEJuWXd6Z2F1MmVaWkZ3RlJyMUo4T1piRDJielVmZnZYSWdoNHd6b002OFVoSjVGbkQyTjJqVGFUeGF3SWZxWDRrWFZCVk5tUUNyQzZXcHZtLVk0UkZUaENQbHM1bXdGVU9WWG9LaXRfdw?oc=5",
+   "source": "Startup Fortune",
+   "summary": "",
+   "published": "2027-01-01T23:18:10+00:00"
+  },
+  {
+   "category": "ai_creative",
+   "title": "Best AI Music Generators 2027: Ranked, Tested & Compared",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yaW1BVlR5QVh0SFVDYi12bkh3RWRKbGt3azg4NURoNWlwYmNLc1J3MkVmQmdEVkZ5Y0YtcWI5UkstN2hJenh3VFZmdnY1WGo0b19CazZqaXk?oc=5",
+   "source": "Fello AI",
+   "summary": "",
+   "published": "2027-01-01T20:52:19+00:00"
+  },
+  {
+   "category": "ai_general",
+   "title": "Claude 6 Release Date: When Will Claude Opus 6 and Fable 6 Come Out?",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBDOTIyU1lXSE9mNHVFNWJ6QnJFMWwwV3lxa1VlcUxaUHdVTF80MnBRcl84YmlDMnM5WTZKaE1XU0FYTTA?oc=5",
+   "source": "Fello AI",
+   "summary": "",
+   "published": "2027-01-01T20:28:14+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "Bitcoin and Ethereum in January 2027: 4 Dates to Watch",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JYUhEbjFtVTFJY3dKdnBCZzN0QklsWjV1R0tMejBtS3Y0c0hKUzFzT245elNjZjhfVy0yMEpfS01UR0R4Tm5tTU5UR3pkVGJkZ1Y1Z1R1bUlIYkhKbnJzRTlzdG42WXZ5VmJv?oc=5",
+   "source": "BeInCrypto",
+   "summary": "",
+   "published": "2027-01-01T18:47:23+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+   "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+   "source": "Decrypt",
+   "summary": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and why it may be happening now.",
+   "published": "2027-01-01T18:01:03+00:00"
+  },
   {
    "category": "web3",
    "title": "Where crypto’s biggest predictions went wrong in 2026",
@@ -99,27 +139,11 @@
   },
   {
    "category": "ai_workflow",
-   "title": "Zapier says intruder queried customer records for four months via Looker",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ21oUUo4TkhuVzVDRTVNbmJ6NW5Dak9BMDRRYmxpSjZJemR5ZU1Kb2ZqLXY3STktcW0xbzE5SlFHSm0zck5JOGdaZG1Fem1tWURocWd5UDBTd0FlZXZVenZtSWctaFpORWZfcUZuN0s3VFEyMF9iTURBZ0RSQ096UFBBRlRkZ0tpM0xEdlJFN2lqcFJRNHpqWg?oc=5",
-   "source": "MLQ.ai",
-   "summary": "",
-   "published": "2027-01-01T10:25:58+00:00"
-  },
-  {
-   "category": "ai_workflow",
    "title": "Zapier breach gave an intruder four months in customer records",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NMmt4MDRjWmNldGFVZ0RsTjVDOFpLUHdlRFBWbjRINXdLanJsakFTTzlCWnVqdHV0LUVlbURRcE13T3dickh5ekRiRjV2ekU3SnN4eGRQN0FLRmhHNUMyb0V1V3lyU2syOU1pTkVxdkpEUXBJN0E?oc=5",
    "source": "The Next Web",
    "summary": "",
    "published": "2027-01-01T10:03:47+00:00"
-  },
-  {
-   "category": "web3",
-   "title": "Stablecoin Regulation: What the UK’s New Rules Mean for Issuers",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOczl6YTZtVTdLbzlXUXFZblE0T1VldUh4aU5yWFB0WHE2Sk5rR0tyRHQ5TC1haHBsVy10cDhvQU1YblNnMWU5cld3SzZKZ2xLTUtOeEljUUp2N0xGaXUxd0VYU1N2WjRmTmZiMUNNNU81Wm1BWGsyeE83RmgwNDJjR1JYNjVkYTc2SENnVFQxQngxU2NDT0hndjAwam9BR1EzNVVB?oc=5",
-   "source": "orfonline.org",
-   "summary": "",
-   "published": "2027-01-01T08:33:31+00:00"
   },
   {
    "category": "ai_workflow",
@@ -275,14 +299,6 @@
   },
   {
    "category": "ai_workflow",
-   "title": "Why AI agents need real-time data",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zN2dMOWp1VWdPZkV1TGtjd3NCcXNaa0dnYXdTSG1jUjVuM0hjUGdoMmpyUFh1eVE2X0dEd3pzYmZfZ3pwQXc5Q1hWZ2dqVmhDN2JQa05jUU9BM2xjYXhjMDNNOXVYVDZ5cVpUZUxn?oc=5",
-   "source": "The Next Web",
-   "summary": "",
-   "published": "2026-12-31T12:25:47+00:00"
-  },
-  {
-   "category": "ai_workflow",
    "title": "How to send Webflow form submissions to HubSpot via Zapier without losing data",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONWlJMklGYnJCRVpXYmZoU1hzN0ZBSDVNRUhtZ2pnV2FHNlRBcW1fbW9ZQjJuT09DWUtRalBxWlBSbGgyLUhTanJWeGFRSHpONXozTmpYcG9ubW9wSkVCeHJjaERQc2l4VnlVRW5WRWJTTlBlVmlreEFNQkdTYWlqY05mbzlqZG9LaVRtY0JtOGotRDhPM0dJOUZqX05MOTNJMmVVNktOM3ZvbExUZXFJTDFzWQ?oc=5",
    "source": "CMS Critic",
@@ -336,6 +352,14 @@
    "source": "ABC News - Breaking News, Latest News and Videos",
    "summary": "",
    "published": "2026-12-31T02:07:51+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "link": "https://huggingface.co/blog/agentic-resource-discovery",
+   "source": "Hugging Face",
+   "summary": "",
+   "published": "2026-12-31T00:00:00+00:00"
   },
   {
    "category": "ai_creative",
@@ -507,6 +531,14 @@
   },
   {
    "category": "ai_creative",
+   "title": "6 Best AI Music Video Generator Tools in 2026",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVHZOMTl1V1JJRUNjVkFSa3l5RzBWWTZmRFlBMmJhZE1OTzl4cllJVE8wTW1tRlhxa0Q3Q2NUZ0N3X0FUdjVXU0VMYUNaRHgxelkzUF9RZ0pLUHI4QmNLZ2lOOEJFbWVLWFlwdGFRM3pzSHdxTjI5T0RJVkUtNWRIbHNZMnJnUkc1REE?oc=5",
+   "source": "Space Coast Daily",
+   "summary": "",
+   "published": "2026-12-30T08:00:00+00:00"
+  },
+  {
+   "category": "ai_creative",
    "title": "AI music is ushering in a new era of ‘digital Blackface’",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVUF5NE9RZW5LY2YxaU5JWEJmeXo1YW4zbG5VUWFPWk1kaDZpU21YTzZ6RzZTY0pJTXpPMmh3eVRfVUI2X3JmUko5cm56WTJ6OGFXLUdsTTJub2l4WTgwVFBVMmEwMHU0bzdMdXByUU02ZmNMa3RRcmlMdzNRWm5Kbzh0R2Myc1NlTXFCU0FGSXVoY1lKZXRUcmxGOFc5Q3VLX2xnb1YzYnhNcEJkdnRhZl9odUxYazQ?oc=5",
    "source": "Dazed",
@@ -520,6 +552,14 @@
    "source": "Breakingviews",
    "summary": "",
    "published": "2026-12-30T07:13:52+00:00"
+  },
+  {
+   "category": "ai_creative",
+   "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12MDNzQjFKc01EUlRPb2NteUpCQ2puM3gxYnlVcWtBYlMzQ3p0bmRQZGd1UmNkaXBPMTJ3cnZIaHdqdC1MOEg3SXlyT1dleUdPNThpTzZHTjFjSnM?oc=5",
+   "source": "BBC",
+   "summary": "",
+   "published": "2026-12-30T07:09:20+00:00"
   },
   {
    "category": "ai_workflow",
@@ -554,14 +594,6 @@
    "published": "2026-12-30T01:19:23+00:00"
   },
   {
-   "category": "ai_workflow",
-   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-   "link": "https://huggingface.co/blog/agentic-resource-discovery",
-   "source": "Hugging Face",
-   "summary": "",
-   "published": "2026-12-30T00:00:00+00:00"
-  },
-  {
    "category": "ai_creative",
    "title": "Timur Bekmambetov Launches Stanislavsky AI Filmmaking Platform",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc3laMlpvcTl5TkliXzlaaFgyYkRrMmNNTUFhdXBYcjNVX0ZtZlRZX2FtZU5SblRFY2xzdm5kWGZOTWliQzhVSWZSWEVNMmRkd1lSX3A4ZGllREJfeFNNWWt6QnpZMVVRWkhtWmlaZDExWGxGejNzWmd6dzRscUdkLTJQcWdwTXpuVmRLMDduLVk?oc=5",
@@ -570,12 +602,12 @@
    "published": "2026-12-29T23:30:00+00:00"
   },
   {
-   "category": "web3",
-   "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
-   "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
-   "source": "Decrypt",
-   "summary": "Analytics firm BitOK traced 340 test operations and at least 57 Coinbase accounts behind the Christmas Day exploit. The exchange has not said how much it lost.",
-   "published": "2026-12-29T21:36:03+00:00"
+   "category": "ai_workflow",
+   "title": "78% of respondents with AI agents in production say at least one can take a sensitive action without human approval",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQ2R3LVJldmtzMVdRbXRrMmZPbG83YllHLTVqZ0lCd0dqTm0wbHc3dnpEdUxDMnJ6Z2lpNUZ2aEt4QW12bmNCaXZBc1dpUzlyVGp1WlB2WkpsaXZCczBpWVZhZTNHTngtT1FSeFNtYk5Qa0t0QTR2SlBON2ZTM1dka25tVVR2VGo5Y1QzT3FLakJEcnhrdy1nQzJGSnFTNHQ0WTduX21ZWl9IWFl4bUtMS1lOTzhBMWlOQWg5YmNMNncyWFVCZVhpWkJYQ19iYm9PV0hCakE3SWFwa0ZsZTZHTg?oc=5",
+   "source": "VentureBeat",
+   "summary": "",
+   "published": "2026-12-29T22:31:43+00:00"
   },
   {
    "category": "ai_general",
@@ -643,27 +675,11 @@
   },
   {
    "category": "ai_general",
-   "title": "Claude 6 Release Date: When Will Claude Opus 6 and Fable 6 Come Out?",
-   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBDOTIyU1lXSE9mNHVFNWJ6QnJFMWwwV3lxa1VlcUxaUHdVTF80MnBRcl84YmlDMnM5WTZKaE1XU0FYTTA?oc=5",
-   "source": "Fello AI",
-   "summary": "",
-   "published": "2026-12-29T08:00:00+00:00"
-  },
-  {
-   "category": "ai_general",
    "title": "7 Researchers Say OpenAI, Anthropic Lowered Safety Bar",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS2diR1hzRVVmaWtQanJHWWFjVWwzcmJuVHhTSE81YkVhOExkV2c2QXVjQlIyYUF2TDR1LTl6R1R3RVlFclB0TERMeU9BX3FLV3Y5cGhPV0RueDN0aTNXRHdzeDVtVXBUVldMMDJMbDhTVlJoaXY0bXl2Mnl2ZU44THJCV0pLWGt1aUNETWp1SzJfcW0tNU1WekxnWmluX2hVUnpINFoyVQ?oc=5",
    "source": "shattered.io",
    "summary": "",
    "published": "2026-12-29T00:49:12+00:00"
-  },
-  {
-   "category": "ai_creative",
-   "title": "YouTube Creators Are Turning ‘No AI’ Into a Selling Point",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51RWo2OFJDUlI2OExyeHdUTVJVcVBud0pMR3llRWUxUm9tdVBrTUJCTndKVjRFdnJOakNiMUNscjFFeXRJdHc1dnNoeHRnOXFPUUFjM3ZNTlE2WXJjcFhmOWo0Y3FWWTFYNFFkVmdR?oc=5",
-   "source": "WeRSM",
-   "summary": "",
-   "published": "2026-12-28T23:24:56+00:00"
   },
   {
    "category": "ai_general",
@@ -728,14 +744,6 @@
    "source": "Creative Bloq",
    "summary": "",
    "published": "2026-12-28T10:00:00+00:00"
-  },
-  {
-   "category": "ai_creative",
-   "title": "Best AI Music Generators 2026: Ranked, Tested & Compared",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yaW1BVlR5QVh0SFVDYi12bkh3RWRKbGt3azg4NURoNWlwYmNLc1J3MkVmQmdEVkZ5Y0YtcWI5UkstN2hJenh3VFZmdnY1WGo0b19CazZqaXk?oc=5",
-   "source": "Fello AI",
-   "summary": "",
-   "published": "2026-12-28T08:00:00+00:00"
   },
   {
    "category": "ai_creative",
@@ -856,14 +864,6 @@
    "source": "Simon Willison",
    "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are…",
    "published": "2026-12-26T05:10:47+00:00"
-  },
-  {
-   "category": "ai_creative",
-   "title": "Tohokushinsha backs AI video startup Puri Prince in $615K deal",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcjc2VTdDVDVIU2hkUFhtLTFMOERwbGVXSVUtTG15b0lwblhmYnJHUkR2Y0JuU1pwVTZheW9zc0s4M19paW5YeXJ0ZlgzdVhOUVl5Q0RHTlU0NC1KRnNQcVRpOGN0cEZRU2p1LXFySnp4ejA5YVhxLW5DMDJsUzd4SUVTRW41SDg1elBwZ0t6MThSVExnQ25ZS0pnMA?oc=5",
-   "source": "Dealroom",
-   "summary": "",
-   "published": "2026-12-25T19:21:50+00:00"
   },
   {
    "category": "ai_workflow",

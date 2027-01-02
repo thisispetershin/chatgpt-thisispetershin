@@ -1,6 +1,30 @@
 {
- "updated": "2027-01-01T23:49:43.792014+00:00",
+ "updated": "2027-01-02T06:40:43.267521+00:00",
  "items": [
+  {
+   "category": "ai_general",
+   "title": "OpenAI releases AI agent wedding photos and investigation findings",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5",
+   "source": "Mashable",
+   "summary": "",
+   "published": "2027-01-02T01:27:06+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "Zapier Says Looker Access Exposed Customer Data for Four Months",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbE4xTk1qRFNpRTJZb0M0NjNfbGdQc3dZUGp5ZzhJX3hqbmcyUENaNE92TXhGZzRFLW9HTDV6ZXhNYVE0NFJ6V1NwWEYwOXlISV9tdzlxaVVPaDNqMk9GZFhSVkhibnI0SUYwN0k3T2ZoR1FJbGxQeDh5YnA4UG8wcUFNR29aMDhYMi1SWndONEJOODk4?oc=5",
+   "source": "AI Weekly",
+   "summary": "",
+   "published": "2027-01-02T00:31:31+00:00"
+  },
+  {
+   "category": "ai_workflow",
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "source": "Simon Willison",
+   "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been…",
+   "published": "2027-01-01T23:58:18+00:00"
+  },
   {
    "category": "ai_workflow",
    "title": "Zapier breach puts any API key typed into a Zap step at risk",
@@ -27,19 +51,19 @@
   },
   {
    "category": "web3",
-   "title": "Bitcoin and Ethereum in January 2027: 4 Dates to Watch",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JYUhEbjFtVTFJY3dKdnBCZzN0QklsWjV1R0tMejBtS3Y0c0hKUzFzT245elNjZjhfVy0yMEpfS01UR0R4Tm5tTU5UR3pkVGJkZ1Y1Z1R1bUlIYkhKbnJzRTlzdG42WXZ5VmJv?oc=5",
-   "source": "BeInCrypto",
-   "summary": "",
-   "published": "2027-01-01T18:47:23+00:00"
-  },
-  {
-   "category": "web3",
    "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
    "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
    "source": "Decrypt",
    "summary": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and why it may be happening now.",
    "published": "2027-01-01T18:01:03+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "Could Ethereum Reach $2,000 After Reclaiming Its 50-Day Average?",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRkFWVkIyYm9KT2lLUFdMRGFLMDZ2YklpTG9nQy1XeWFFcEFQSk16TExXUi1SUG1CaTVzOEdnbFlJNzN2SmxZdDctQTVRZThMSUZMVVFhc2dUcHFPWHo5RmNkX3Z5a1dKVUZwSl83cjM2SlF3WWREcXhVb0FaOGwzR3VXZDhOeWlsYTlmMnBmdkVWVGQ2MTFCYUlCbXdTTmpycEY4NkQtcmNmblN4emlkT3V2Z1lNZFZVVC1KRQ?oc=5",
+   "source": "24/7 Wall St.",
+   "summary": "",
+   "published": "2027-01-01T17:57:00+00:00"
   },
   {
    "category": "web3",
@@ -128,14 +152,6 @@
    "source": "TechRadar",
    "summary": "",
    "published": "2027-01-01T11:00:00+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "Zapier data breach, which API keys and tokens to rotate now",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQzRDb3I1eWNadE0yQnUyTjdxc3BqYlMycHRHZFdnV0NybjFEREFsNWNBNFItaS1NaTNtdU9tY1doSkNPV0FZZTVDcWVURkpWNXl5Z3l0bGpObmRjNHFTVVhwQ2JOWENoaU1sSjJ2SnF1b3VlOGl4NXpZUjdrcEJzT2pkOENsZ3VicGtiWWZKdVF4dw?oc=5",
-   "source": "Pasquale Pillitteri",
-   "summary": "",
-   "published": "2027-01-01T10:38:30+00:00"
   },
   {
    "category": "ai_workflow",
@@ -376,6 +392,14 @@
    "source": "PYMNTS.com",
    "summary": "",
    "published": "2026-12-30T21:09:51+00:00"
+  },
+  {
+   "category": "web3",
+   "title": "Why Stablecoin Winners Will Build Before Final Rules",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMTU3S1lZLXZrZzN5YmNFS3BDSXFzYXkwZU16UHU5WE80R2wySjFJbWxXMnkzejVLM1lZa3VPTkN0UGdRQTVtaFk0LWZuY2ZLMkpkNnQydFB1Z0NWVUE3ZWpseS1JUC1tQkVDUUZ6cUFPWk5oYXk1aU03RHZnV1hCUXlwNHlCeTNEczkzYk55aFZkeUZLVzNEV0E1dGJjWkRnOXJJSl9uTzBrZzRjUHJjblllZ2NaY2ROVENGRmlodTN0bktlMnc?oc=5",
+   "source": "FTI Consulting",
+   "summary": "",
+   "published": "2026-12-30T21:04:54+00:00"
   },
   {
    "category": "web3",
@@ -682,6 +706,14 @@
    "published": "2026-12-29T00:49:12+00:00"
   },
   {
+   "category": "ai_workflow",
+   "title": "UK watchdog tells consumers not to share bank details with AI agents",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVUxuSlJnS1lQNkg1X2FFNUJNVUVlUi1NbktOMUZvR3U2blFrRW5BZ1JkSVhRdk01cGhDUUdMYlgtSEZqbzVybC1TZjJxZWsyQXNWbHo1cEFhd1hzQ3VRVGJIQzFpRE5RR0lCVWZtWjRhNTI3dDYwTFZPQzFDemlKaUJ5Mk1oS21NZFUtRDlFM3dlbGNzekl6eDFJc1UxcHhZdlB6RGkyY1VXdjJrbFlGQkN3Z2xkNm9NUFE?oc=5",
+   "source": "Reuters",
+   "summary": "",
+   "published": "2026-12-29T00:09:17+00:00"
+  },
+  {
    "category": "ai_general",
    "title": "Can a word-guessing game keep AI under control?",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUVFoQmlMS1BJRnZZeXZhdG9UQmYyc1BmdldyLVVsejFzYzhaNkJaRUM5Z2NwRnFqLU0xNDlicGQ0ZmhmUzliLUhpbHl1XzhrOHBzbldWX3VBUlNKYWFDa0JrUHhNQmc2dWZGNFl2MDBUSUdOZk9ZVThGelR4TnZWNmI5SjlObjA5UlZWUWxCa19PbFpRU0pIZHVUdjNtTV9rMHdOQWFsdVVNTmhhNjFmY0ptRm83bjFic2h2cnJPQkxtb2RONFE?oc=5",
@@ -690,20 +722,20 @@
    "published": "2026-12-28T21:27:00+00:00"
   },
   {
+   "category": "ai_creative",
+   "title": "Vanita Leo Takes a Stand Against AI Music, Pledges More Live Instrumentation",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOVpPOXZnQUFGWmlxYVBEdGZTODRDd3NWbFJqR2J0U1BtRmh2WWRPVlpCUUVQTnFmV21OZ1ZzRk9YZUI1ZUs4Tkx3V3h3eE40NzFFQW02MzJlWjRONlBkQjFIVEhZNWFUTE93RmdYc2E4WE5aRG9peDVGYXItQ0RLcnE5WWF5bEdoQkRTY1Z0czNmd2RaNXZaag?oc=5",
+   "source": "Tejano Nation",
+   "summary": "",
+   "published": "2026-12-28T21:04:48+00:00"
+  },
+  {
    "category": "ai_general",
    "title": "Anthropic Narrowed Security Rules About 8 Days Before Claude Opus 4 Launch",
    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxON25NN3NaR0g0U0hmMEpZZk1DTVR3NHNSaW9RSTNVU2dSMGZud0I1RkZZYTU3SlFwaUFrSUh4VC1uMS1fdkpVMlZvUnYtUFowSnlYNTNic1VoVnFyd0kzc1ZwaFNkT19jeS14OE1kU01jelRxMDdiUm02OFpidE93eWZpY19ZcmNkaXJSUWxDRklXTU9wZjVoYjkyRjVtZUx4Nk5ZT3c0YjI3eDRmc1Z2VkpWd2lvVWxlMUl0V2ZUZjJVMjYybTA0SEN2V3RnS1lRLWtJVjE4U1ctdVpLa2UtMGNYbzIzVjdxTHNKeUlzWUE?oc=5",
    "source": "Forbes Middle East",
    "summary": "",
    "published": "2026-12-28T19:48:04+00:00"
-  },
-  {
-   "category": "ai_general",
-   "title": "Court filings reveal claims of rushed AI safety reviews at OpenAI",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQk5TZU1RbGxGZDVwUG85YW9UdU5BNzJqNVNSU1NmckdiUGs3cFRkbG5tbW9sdTFlSlh3LUw4Y2gyZndmNFhfdGIxNTNoZFN3am9JdUJveGNZQ3ZvNDk4Yy1wR0Rsb25YbVpONWQ5WG1kZEs5LS13TEhraHF2b3ROWGl0RHFNZV9sdk1ZSThJNA?oc=5",
-   "source": "Latest news from Azerbaijan",
-   "summary": "",
-   "published": "2026-12-28T19:10:38+00:00"
   },
   {
    "category": "ai_general",
@@ -762,14 +794,6 @@
    "published": "2026-12-28T05:01:00+00:00"
   },
   {
-   "category": "web3",
-   "title": "Could Stablecoins Be Taking Demand Away From XRP, Stellar and Ethereum?",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPN2NITVgtV1lDbi01LUxqeGJ4RGxFemE2elItc3VrQmlFdVhJdzBkWjNLRGxpSjNBYTBRdEJJTE52NkdtbW5mamlxbkF5bUd0TmRSQ0RfdDZjNEZWeUVWY3lkVmxlVHVEajV5c2EwVWRCNk5ZbEtqakVodlJRMzdfRElhUDNMUzdMTUFNV2xpcHBvd3BnMGExTlhHdUxxN1UxVGthbVhaVndmTTBEb1R3VnpOTk83YVhYdzlVT0pjazQ3T3MwYXlJ?oc=5",
-   "source": "24/7 Wall St.",
-   "summary": "",
-   "published": "2026-12-28T02:23:00+00:00"
-  },
-  {
    "category": "ai_general",
    "title": "Three Major AI Companies Release 40 Models Combined in 2026; U.S. Government Directive Halts Service, Safety Regulation Debate Reignites at Year-End",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96M1RDRGEtQl9hZk9obFlqVElDRXFYQXNBNTZiQ3hFcVhnX0FqZGhMRjU2LWdCZHJfWVljX1Jta05fTmxmTnRUZXpRUUVSUE51OE5jNEg0V25hcWRuU3Q0QW9hd2RXT2tIdTJFWTBLX2paRlNzOGc?oc=5",
@@ -795,27 +819,11 @@
   },
   {
    "category": "ai_workflow",
-   "title": "AI agents killed the software seat’s dominance. Now someone has to define “resolved”",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbkRZMEs5SmlsVzlZSGt6YTNZMjctRmxDajUzU0ZWdkw0OE9XbFhVT3pUT0RuRURuc3VUZnZUUzBaV05xTlZVaG54Tm9aNnZCT3B4YVg3R3JiOS1zV3ViNTllaERWeUZ6Q1NPWV9DWmYyZWZzQjRUdlkydUlaS3BCS0poWHo2WUQyTHlJdWl0RlFIZ1pkV2c?oc=5",
-   "source": "Fortune",
-   "summary": "",
-   "published": "2026-12-27T11:30:00+00:00"
-  },
-  {
-   "category": "ai_workflow",
    "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
    "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
    "source": "Simon Willison",
    "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY…",
    "published": "2026-12-27T10:05:56+00:00"
-  },
-  {
-   "category": "ai_creative",
-   "title": "The State of AI Video Generation in Late 2026: Tools, Costs and Workflows, Tested for $18",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZEd4RmxzYUpRX2RZclRvcUhlSVBhZS1CMEtZNjQ2bGFaLXcwY09aMGl3UlByd2dtLXZmR0xibFZ1YWdUTG81WVhibW9MN2VBSUgzMnRVWmxZdDRHNmJGb2NHMkZWXzJxb25oVnBKbjFWeS1ic2hGTWxXZ0ZMZFpRS243OUVNeHFWN3FWRm0zQUZ6S0tzUUN3Xy1BVEwzc0JnV0w2clBySDVPa1FWTHc?oc=5",
-   "source": "HackerNoon",
-   "summary": "",
-   "published": "2026-12-27T01:29:12+00:00"
   },
   {
    "category": "ai_creative",
@@ -864,14 +872,6 @@
    "source": "Simon Willison",
    "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are…",
    "published": "2026-12-26T05:10:47+00:00"
-  },
-  {
-   "category": "ai_workflow",
-   "title": "Pelican brass band Christmas carols",
-   "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
-   "source": "Simon Willison",
-   "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the…",
-   "published": "2026-12-25T15:45:33+00:00"
   }
  ],
  "errors": [
